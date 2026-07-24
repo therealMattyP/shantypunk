@@ -1,0 +1,17 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Archway\variant_v2__Arch_Massing_Controller__ColumnsEnable.obj
+# Units	meters
+
+o Archway_01.lxp (mesh)
+mtllib variant_v2__Arch_Massing_Controller__ColumnsEnable.mtl
+
+o column_Mass_01
+mtllib variant_v2__Arch_Massing_Controller__ColumnsEnable.mtl
+
+o Bridge_Massing_Top
+mtllib variant_v2__Arch_Massing_Controller__ColumnsEnable.mtl
+
+o boolean_Cylinder_Sub
+mtllib variant_v2__Arch_Massing_Controller__ColumnsEnable.mtl
+
+o ArchMass_Merged
+mtllib variant_v2__Arch_Massing_Controller__ColumnsEnable.mtl

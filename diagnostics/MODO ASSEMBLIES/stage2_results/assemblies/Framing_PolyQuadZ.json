@@ -1,0 +1,427 @@
+{
+  "harness_version": 2,
+  "index": 24,
+  "path": "Framing_PolyQuadZ.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "showpoly",
+      "user_name": "showpoly",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 302,
+        "polygons": 218,
+        "edges": 425,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "studspacing",
+      "user_name": "studspacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.40639999508857727,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.5079999938607216,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 266,
+        "polygons": 192,
+        "edges": 375,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 112.0,
+      "restored": true
+    },
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "studthickness",
+      "user_name": "studthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.19050000235438347,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 302,
+        "polygons": 218,
+        "edges": 425,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "studwidth",
+      "user_name": "studwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.1269999984651804,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 302,
+        "polygons": 218,
+        "edges": 425,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 133,
+  "item_types": {
+    "schmNode": 36,
+    "rotation": 9,
+    "scale": 9,
+    "translation": 9,
+    "cmLogic": 7,
+    "delete.meshop.item": 6,
+    "mesh": 6,
+    "polyop.selop": 6,
+    "shaderFolder": 5,
+    "stackOperator": 5,
+    "previous.selop": 4,
+    "backdropSchm": 3,
+    "cmMathBasic": 3,
+    "elbow": 3,
+    "groupLocator": 2,
+    "pmodel.mergePolygons.item": 2,
+    "pmodel.meshmerge": 2,
+    "assembly": 1,
+    "border.selop.item": 1,
+    "cmMeshInfo": 1,
+    "curve.sweep": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "index.selop.item": 1,
+    "locator": 1,
+    "mask": 1,
+    "pmodel.edgeToCurve.item": 1,
+    "poly.bevel.item": 1,
+    "poly.julienne.item": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "scene": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 6,
+      "vertices": 302,
+      "polygons": 218,
+      "edges": 425,
+      "bounding_box": [
+        [
+          -0.07620000094175339,
+          0.0,
+          -2.9337000846862793
+        ],
+        [
+          0.07620000094175339,
+          4.521200180053711,
+          2.9337000846862793
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh028",
+        "name": "framing_PolyQuad_Z.lxp (mesh)",
+        "vertices": 26,
+        "polygons": 13,
+        "edges": 13,
+        "bounding_box": [
+          [
+            0.0,
+            0.10159999877214432,
+            -2.4257001876831055
+          ],
+          [
+            0.0,
+            4.419600009918213,
+            2.4510998725891113
+          ]
+        ]
+      },
+      {
+        "id": "polyOriginalZ",
+        "name": "polyOriginalZ",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.0,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      },
+      {
+        "id": "Studs_Y",
+        "name": "Studs_Y",
+        "vertices": 104,
+        "polygons": 78,
+        "edges": 156,
+        "bounding_box": [
+          [
+            -0.05080000311136246,
+            0.10159999877214432,
+            -2.5019001960754395
+          ],
+          [
+            0.05080000311136246,
+            4.419600009918213,
+            2.5272998809814453
+          ]
+        ]
+      },
+      {
+        "id": "Border_Studs_X",
+        "name": "Border_Studs_X",
+        "vertices": 16,
+        "polygons": 12,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      },
+      {
+        "id": "Border_Studs_Y",
+        "name": "Border_Studs_Y",
+        "vertices": 16,
+        "polygons": 12,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.10159999877214432,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.419600009918213,
+            2.9337000846862793
+          ]
+        ]
+      },
+      {
+        "id": "FrameOut",
+        "name": "FrameOut",
+        "vertices": 136,
+        "polygons": 102,
+        "edges": 204,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            0.0,
+            -2.9337000846862793
+          ],
+          [
+            0.07620000094175339,
+            4.521200180053711,
+            2.9337000846862793
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 4,
+  "controls": [
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "showpoly",
+      "user_name": "showpoly",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "studspacing",
+      "user_name": "studspacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.40639999508857727,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "studthickness",
+      "user_name": "studthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "FramingPolyQuadZ",
+      "item_name": "FramingPolyQuadZ",
+      "item_type": "locator",
+      "channel": "studwidth",
+      "user_name": "studwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Framing_PolyQuadZ\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 580
+  },
+  "responsive_control_count": 1,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "FramingPolyQuadZ",
+    "item_name": "FramingPolyQuadZ",
+    "item_type": "locator",
+    "channel": "studspacing",
+    "user_name": "studspacing",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.40639999508857727,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 2,
+    "variant": 0.5079999938607216,
+    "responded": true,
+    "response_score": 112.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Framing_PolyQuadZ\\variant_v2__FramingPolyQuadZ__studspacing.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 790
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.298
+}

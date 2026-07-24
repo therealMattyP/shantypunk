@@ -1,0 +1,1488 @@
+{
+  "harness_version": 2,
+  "index": 39,
+  "path": "Stone_Tile_Path.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "deleterandomtiles",
+      "user_name": "deleterandomtiles",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.22499999403953552,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.2812499925494194,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22025,
+        "polygons": 15942,
+        "edges": 33263,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 472.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "offsetYdistance",
+      "user_name": "offsetYdistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03175000101327896,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.0396875012665987,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16084,
+        "edges": 33489,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "offsetYrandom",
+      "user_name": "offsetYrandom",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": -0.6449999809265137,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": -0.8062499761581421,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16084,
+        "edges": 33489,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "pathslicehorizontalcount",
+      "user_name": "pathslicehorizontalcount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 2,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 3,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 26923,
+        "polygons": 20296,
+        "edges": 41516,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.982523441314697,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 17033.004055976868,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "pathsteps",
+      "user_name": "pathsteps",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 24,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 25,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22784,
+        "polygons": 16633,
+        "edges": 34484,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986649036407471,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2199.000069618225,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "pathwidth",
+      "user_name": "pathwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.486400127410889,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 6.858000159263611,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16100,
+        "edges": 33491,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.982874393463135,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 18.00370502471924,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandom",
+      "user_name": "rotaterandom",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0.0317499996162951,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22093,
+        "polygons": 16056,
+        "edges": 33417,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 136.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandompercent",
+      "user_name": "rotaterandompercent",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.47999998927116394,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.5999999865889549,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22009,
+        "polygons": 15970,
+        "edges": 33251,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 472.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandomY",
+      "user_name": "rotaterandomY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16084,
+        "edges": 33489,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandomYpercent",
+      "user_name": "rotaterandomYpercent",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.10499999672174454,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.13124999590218067,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16084,
+        "edges": 33489,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "scaleXZdistance",
+      "user_name": "scaleXZdistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.16509999334812164,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": -0.20637499168515205,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16108,
+        "edges": 33497,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 32.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "scaleXZrandompercent",
+      "user_name": "scaleXZrandompercent",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.2200000286102295,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 1.5250000357627869,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16084,
+        "edges": 33489,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "scaleXZrandomsize",
+      "user_name": "scaleXZrandomsize",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.20000000298023224,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.2500000037252903,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22129,
+        "polygons": 16084,
+        "edges": 33489,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "terrainmorph",
+      "user_name": "terrainmorph",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.3250000476837158,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 1.6562500596046448,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22313,
+        "polygons": 16288,
+        "edges": 33865,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            7.451969623565674,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 765.4653902053833,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "tileshatterrandom",
+      "user_name": "tileshatterrandom",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.30000001192092896,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0.3750000149011612,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 23505,
+        "polygons": 17141,
+        "edges": 35618,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            5.986579418182373,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 4562.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "tilethickness",
+      "user_name": "tilethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 0.09525000117719173,
+      "metrics": {
+        "mesh_count": 14,
+        "vertices": 22069,
+        "polygons": 16030,
+        "edges": 33371,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            6.005127906799316,
+            28.346399307250977
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 232.01854848861694,
+      "restored": true
+    }
+  ],
+  "item_count": 421,
+  "item_types": {
+    "schmNode": 131,
+    "rotation": 25,
+    "scale": 25,
+    "translation": 25,
+    "pmodel.polygonTagSelOp.item": 16,
+    "delete.meshop.item": 15,
+    "mesh": 14,
+    "stackOperator": 14,
+    "previous.selop": 10,
+    "shSelectByRandomN.item": 10,
+    "backdropSchm": 9,
+    "convert.selop.item": 9,
+    "pmodel.meshmerge": 8,
+    "edge.bevel.item": 6,
+    "groupLocator": 5,
+    "mask": 5,
+    "poly.smshift.item": 5,
+    "shaderFolder": 5,
+    "advancedMaterial": 4,
+    "edge.slide.item": 4,
+    "pmodel.materialTag.item": 4,
+    "pmodel.splitEdges.item": 4,
+    "shSelectEdgeByLength.item": 4,
+    "boundaryedges.selop.item": 3,
+    "cmMathBasic": 3,
+    "shSelectByRandom.item": 3,
+    "shSelectRandomNParts.item": 3,
+    "shSelectVertexByEdgeCount.item": 3,
+    "surfaceConstraint.meshop.item": 3,
+    "vert.bevel.item": 3,
+    "xfrm.jitter.item": 3,
+    "assignselectionset.meshop.item": 2,
+    "cRebuild.mOp": 2,
+    "curve.sweep": 2,
+    "setvmap.weight.item": 2,
+    "shActionTransformMOP.item": 2,
+    "shSelectPolyNonAdjacent.item": 2,
+    "vert.extrude.item": 2,
+    "xfrm.push.item": 2,
+    "assembly": 1,
+    "border.selop.item": 1,
+    "curvePtGen": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.weight": 1,
+    "locator": 1,
+    "morphDeform": 1,
+    "pMod.random": 1,
+    "pmodel.edge.subdivide": 1,
+    "pmodel.invertPolys.item": 1,
+    "pmodel.mergePolygons.item": 1,
+    "poly.loopSlice.item": 1,
+    "poly.spikey.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "replicator": 1,
+    "scene": 1,
+    "setvmap.create.item": 1,
+    "shSelectByNormal.item": 1,
+    "shSelectPolyByVertCount.item": 1,
+    "shSelectRandomParts.item": 1,
+    "subdivide.tool.item": 1,
+    "useselectionset.selop.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 14,
+      "vertices": 22129,
+      "polygons": 16084,
+      "edges": 33489,
+      "bounding_box": [
+        [
+          -23.77440071105957,
+          -5.791200160980225,
+          -15.849599838256836
+        ],
+        [
+          20.421600341796875,
+          5.986579418182373,
+          28.346399307250977
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh037",
+        "name": "tiles_Shattered",
+        "vertices": 4230,
+        "polygons": 3243,
+        "edges": 6345,
+        "bounding_box": [
+          [
+            -17.333877563476562,
+            -0.1903255730867386,
+            -10.249271392822266
+          ],
+          [
+            3.0933218002319336,
+            5.986579418182373,
+            24.199678421020508
+          ]
+        ]
+      },
+      {
+        "id": "mesh004",
+        "name": "path_Curve01",
+        "vertices": 52,
+        "polygons": 1,
+        "edges": 51,
+        "bounding_box": [
+          [
+            -17.373600006103516,
+            -0.10556565970182419,
+            -12.192000389099121
+          ],
+          [
+            0.3591279983520508,
+            5.859247207641602,
+            21.967479705810547
+          ]
+        ]
+      },
+      {
+        "id": "mesh070",
+        "name": "tiles_Shattered_2",
+        "vertices": 4230,
+        "polygons": 3243,
+        "edges": 6345,
+        "bounding_box": [
+          [
+            -17.333877563476562,
+            -0.1903255730867386,
+            -10.249271392822266
+          ],
+          [
+            3.0933218002319336,
+            5.986579418182373,
+            24.199678421020508
+          ]
+        ]
+      },
+      {
+        "id": "mesh034",
+        "name": "tileCornerCracked",
+        "vertices": 624,
+        "polygons": 674,
+        "edges": 1248,
+        "bounding_box": [
+          [
+            -11.587508201599121,
+            -0.12153949588537216,
+            -12.12302303314209
+          ],
+          [
+            2.662522077560425,
+            5.567629814147949,
+            24.356203079223633
+          ]
+        ]
+      },
+      {
+        "id": "mesh100",
+        "name": "Path_Output",
+        "vertices": 5782,
+        "polygons": 4885,
+        "edges": 9515,
+        "bounding_box": [
+          [
+            -17.361526489257812,
+            -0.1903255730867386,
+            -12.12302303314209
+          ],
+          [
+            3.0933218002319336,
+            5.986579418182373,
+            24.613155364990234
+          ]
+        ]
+      },
+      {
+        "id": "mesh080",
+        "name": "terrain",
+        "vertices": 4220,
+        "polygons": 1024,
+        "edges": 4096,
+        "bounding_box": [
+          [
+            -21.031200408935547,
+            -0.10870122164487839,
+            -13.411199569702148
+          ],
+          [
+            17.983200073242188,
+            5.865024566650391,
+            25.908000946044922
+          ]
+        ]
+      },
+      {
+        "id": "mesh057",
+        "name": "tiles_Normal",
+        "vertices": 928,
+        "polygons": 968,
+        "edges": 1922,
+        "bounding_box": [
+          [
+            -17.361526489257812,
+            -0.10171567648649216,
+            -5.836096286773682
+          ],
+          [
+            2.9257311820983887,
+            5.97271203994751,
+            24.613155364990234
+          ]
+        ]
+      },
+      {
+        "id": "mesh183",
+        "name": "edgingBricks",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.15240000188350677,
+            0.0,
+            -0.5000002980232239
+          ],
+          [
+            0.15240000188350677,
+            0.20319999754428864,
+            0.5000002980232239
+          ]
+        ]
+      },
+      {
+        "id": "mesh161",
+        "name": "edgingCurves",
+        "vertices": 40,
+        "polygons": 2,
+        "edges": 38,
+        "bounding_box": [
+          [
+            -13.528949737548828,
+            -0.10963480174541473,
+            -8.38322925567627
+          ],
+          [
+            3.1040821075439453,
+            5.731710910797119,
+            24.6358642578125
+          ]
+        ]
+      },
+      {
+        "id": "mesh141",
+        "name": "Tile_Shattered Other",
+        "vertices": 93,
+        "polygons": 41,
+        "edges": 137,
+        "bounding_box": [
+          [
+            -17.473033905029297,
+            -0.10182791948318481,
+            -12.25991153717041
+          ],
+          [
+            3.1014459133148193,
+            5.862532138824463,
+            24.7080020904541
+          ]
+        ]
+      },
+      {
+        "id": "mesh016",
+        "name": "01_Path_Mesh",
+        "vertices": 100,
+        "polygons": 72,
+        "edges": 171,
+        "bounding_box": [
+          [
+            -17.473033905029297,
+            -0.10182791948318481,
+            -12.395734786987305
+          ],
+          [
+            3.1014459133148193,
+            5.862532138824463,
+            24.7080020904541
+          ]
+        ]
+      },
+      {
+        "id": "mesh019",
+        "name": "Path_SubCornerChips",
+        "vertices": 98,
+        "polygons": 58,
+        "edges": 161,
+        "bounding_box": [
+          [
+            -17.473033905029297,
+            -0.10182791948318481,
+            -12.25991153717041
+          ],
+          [
+            3.1014459133148193,
+            5.862532138824463,
+            24.7080020904541
+          ]
+        ]
+      },
+      {
+        "id": "mesh212",
+        "name": "EdgingBricks_Output",
+        "vertices": 1704,
+        "polygons": 1846,
+        "edges": 3408,
+        "bounding_box": [
+          [
+            -14.04333209991455,
+            -0.2819340229034424,
+            -8.882305145263672
+          ],
+          [
+            3.1100566387176514,
+            5.958543300628662,
+            24.63111686706543
+          ]
+        ]
+      },
+      {
+        "id": "mesh025",
+        "name": "alignment",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            -5.791200160980225,
+            28.346399307250977
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 16,
+  "controls": [
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "deleterandomtiles",
+      "user_name": "deleterandomtiles",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.22499999403953552,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "offsetYdistance",
+      "user_name": "offsetYdistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03175000101327896,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "offsetYrandom",
+      "user_name": "offsetYrandom",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": -0.6449999809265137,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "pathslicehorizontalcount",
+      "user_name": "pathslicehorizontalcount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 2,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "pathsteps",
+      "user_name": "pathsteps",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 24,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "pathwidth",
+      "user_name": "pathwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.486400127410889,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandom",
+      "user_name": "rotaterandom",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandompercent",
+      "user_name": "rotaterandompercent",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.47999998927116394,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandomY",
+      "user_name": "rotaterandomY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "rotaterandomYpercent",
+      "user_name": "rotaterandomYpercent",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.10499999672174454,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "scaleXZdistance",
+      "user_name": "scaleXZdistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.16509999334812164,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "scaleXZrandompercent",
+      "user_name": "scaleXZrandompercent",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.2200000286102295,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "scaleXZrandomsize",
+      "user_name": "scaleXZrandomsize",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.20000000298023224,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "terrainmorph",
+      "user_name": "terrainmorph",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.3250000476837158,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "tileshatterrandom",
+      "user_name": "tileshatterrandom",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.30000001192092896,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator031",
+      "item_name": "path_Controller",
+      "item_type": "locator",
+      "channel": "tilethickness",
+      "user_name": "tilethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 4,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Stone_Tile_Path\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 87837,
+    "cached": true
+  },
+  "baseline_before_export": {
+    "totals": {
+      "mesh_count": 14,
+      "vertices": 22129,
+      "polygons": 16084,
+      "edges": 33489,
+      "bounding_box": [
+        [
+          -23.77440071105957,
+          -5.791200160980225,
+          -15.849599838256836
+        ],
+        [
+          20.421600341796875,
+          5.986579418182373,
+          28.346399307250977
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh037",
+        "name": "tiles_Shattered",
+        "vertices": 4230,
+        "polygons": 3243,
+        "edges": 6345,
+        "bounding_box": [
+          [
+            -17.333877563476562,
+            -0.1903255730867386,
+            -10.249271392822266
+          ],
+          [
+            3.0933218002319336,
+            5.986579418182373,
+            24.199678421020508
+          ]
+        ]
+      },
+      {
+        "id": "mesh004",
+        "name": "path_Curve01",
+        "vertices": 52,
+        "polygons": 1,
+        "edges": 51,
+        "bounding_box": [
+          [
+            -17.373600006103516,
+            -0.10556565970182419,
+            -12.192000389099121
+          ],
+          [
+            0.3591279983520508,
+            5.859247207641602,
+            21.967479705810547
+          ]
+        ]
+      },
+      {
+        "id": "mesh070",
+        "name": "tiles_Shattered_2",
+        "vertices": 4230,
+        "polygons": 3243,
+        "edges": 6345,
+        "bounding_box": [
+          [
+            -17.333877563476562,
+            -0.1903255730867386,
+            -10.249271392822266
+          ],
+          [
+            3.0933218002319336,
+            5.986579418182373,
+            24.199678421020508
+          ]
+        ]
+      },
+      {
+        "id": "mesh034",
+        "name": "tileCornerCracked",
+        "vertices": 624,
+        "polygons": 674,
+        "edges": 1248,
+        "bounding_box": [
+          [
+            -11.587508201599121,
+            -0.12153949588537216,
+            -12.12302303314209
+          ],
+          [
+            2.662522077560425,
+            5.567629814147949,
+            24.356203079223633
+          ]
+        ]
+      },
+      {
+        "id": "mesh100",
+        "name": "Path_Output",
+        "vertices": 5782,
+        "polygons": 4885,
+        "edges": 9515,
+        "bounding_box": [
+          [
+            -17.361526489257812,
+            -0.1903255730867386,
+            -12.12302303314209
+          ],
+          [
+            3.0933218002319336,
+            5.986579418182373,
+            24.613155364990234
+          ]
+        ]
+      },
+      {
+        "id": "mesh080",
+        "name": "terrain",
+        "vertices": 4220,
+        "polygons": 1024,
+        "edges": 4096,
+        "bounding_box": [
+          [
+            -21.031200408935547,
+            -0.10870122164487839,
+            -13.411199569702148
+          ],
+          [
+            17.983200073242188,
+            5.865024566650391,
+            25.908000946044922
+          ]
+        ]
+      },
+      {
+        "id": "mesh057",
+        "name": "tiles_Normal",
+        "vertices": 928,
+        "polygons": 968,
+        "edges": 1922,
+        "bounding_box": [
+          [
+            -17.361526489257812,
+            -0.10171567648649216,
+            -5.836096286773682
+          ],
+          [
+            2.9257311820983887,
+            5.97271203994751,
+            24.613155364990234
+          ]
+        ]
+      },
+      {
+        "id": "mesh183",
+        "name": "edgingBricks",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.15240000188350677,
+            0.0,
+            -0.5000002980232239
+          ],
+          [
+            0.15240000188350677,
+            0.20319999754428864,
+            0.5000002980232239
+          ]
+        ]
+      },
+      {
+        "id": "mesh161",
+        "name": "edgingCurves",
+        "vertices": 40,
+        "polygons": 2,
+        "edges": 38,
+        "bounding_box": [
+          [
+            -13.528949737548828,
+            -0.10963480174541473,
+            -8.38322925567627
+          ],
+          [
+            3.1040821075439453,
+            5.731710910797119,
+            24.6358642578125
+          ]
+        ]
+      },
+      {
+        "id": "mesh141",
+        "name": "Tile_Shattered Other",
+        "vertices": 93,
+        "polygons": 41,
+        "edges": 137,
+        "bounding_box": [
+          [
+            -17.473033905029297,
+            -0.10182791948318481,
+            -12.25991153717041
+          ],
+          [
+            3.1014459133148193,
+            5.862532138824463,
+            24.7080020904541
+          ]
+        ]
+      },
+      {
+        "id": "mesh016",
+        "name": "01_Path_Mesh",
+        "vertices": 100,
+        "polygons": 72,
+        "edges": 171,
+        "bounding_box": [
+          [
+            -17.473033905029297,
+            -0.10182791948318481,
+            -12.395734786987305
+          ],
+          [
+            3.1014459133148193,
+            5.862532138824463,
+            24.7080020904541
+          ]
+        ]
+      },
+      {
+        "id": "mesh019",
+        "name": "Path_SubCornerChips",
+        "vertices": 98,
+        "polygons": 58,
+        "edges": 161,
+        "bounding_box": [
+          [
+            -17.473033905029297,
+            -0.10182791948318481,
+            -12.25991153717041
+          ],
+          [
+            3.1014459133148193,
+            5.862532138824463,
+            24.7080020904541
+          ]
+        ]
+      },
+      {
+        "id": "mesh212",
+        "name": "EdgingBricks_Output",
+        "vertices": 1704,
+        "polygons": 1846,
+        "edges": 3408,
+        "bounding_box": [
+          [
+            -14.04333209991455,
+            -0.2819340229034424,
+            -8.882305145263672
+          ],
+          [
+            3.1100566387176514,
+            5.958543300628662,
+            24.63111686706543
+          ]
+        ]
+      },
+      {
+        "id": "mesh025",
+        "name": "alignment",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -23.77440071105957,
+            -5.791200160980225,
+            -15.849599838256836
+          ],
+          [
+            20.421600341796875,
+            -5.791200160980225,
+            28.346399307250977
+          ]
+        ]
+      }
+    ]
+  },
+  "responsive_control_count": 10,
+  "mutation_error_count": 0,
+  "restore_failure_count": 1,
+  "strongest_response": {
+    "item_id": "locator031",
+    "item_name": "path_Controller",
+    "item_type": "locator",
+    "channel": "pathslicehorizontalcount",
+    "user_name": "pathslicehorizontalcount",
+    "channel_type": 1,
+    "storage_type": "integer",
+    "eval_type": "integer",
+    "original": 2,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 4,
+    "variant": 3,
+    "responded": true,
+    "response_score": 17033.004055976868,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Stone_Tile_Path\\variant_v2__path_Controller__pathslicehorizontalcount.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 88467,
+    "cached": true
+  },
+  "close_error": null,
+  "elapsed_seconds": 4.583
+}

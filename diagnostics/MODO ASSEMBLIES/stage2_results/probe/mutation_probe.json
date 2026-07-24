@@ -1,0 +1,75 @@
+{
+  "target": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\mp_Assemblies\\BlockStrip_FromCurve.lxp",
+  "channel": "BlockLength",
+  "original": 0.9143999814987183,
+  "baseline": [
+    {
+      "id": "mesh027",
+      "name": "curve_Input",
+      "vertices": 264,
+      "polygons": 286,
+      "edges": 528,
+      "bounding_box": [
+        [
+          -0.5280407667160034,
+          3.084916353225708,
+          -5.123106956481934
+        ],
+        [
+          0.5287147760391235,
+          3.573578119277954,
+          4.205187797546387
+        ]
+      ]
+    }
+  ],
+  "baseline_export": {
+    "error": "RuntimeError: command failed: Scene save was unsuccessful -- Not Found\nFile \"D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\probe\\baseline.obj\" not written. (80000017)"
+  },
+  "variant": 1.1429999768733978,
+  "changed": [
+    {
+      "id": "mesh027",
+      "name": "curve_Input",
+      "vertices": 264,
+      "polygons": 286,
+      "edges": 528,
+      "bounding_box": [
+        [
+          -0.5274770855903625,
+          3.0849132537841797,
+          -5.123106956481934
+        ],
+        [
+          0.5286880135536194,
+          3.573509931564331,
+          4.205187797546387
+        ]
+      ]
+    }
+  ],
+  "changed_export": {
+    "error": "RuntimeError: command failed: Scene save was unsuccessful -- Not Found\nFile \"D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\probe\\BlockLength_125pct.obj\" not written. (80000017)"
+  },
+  "restored": [
+    {
+      "id": "mesh027",
+      "name": "curve_Input",
+      "vertices": 264,
+      "polygons": 286,
+      "edges": 528,
+      "bounding_box": [
+        [
+          -0.5280407667160034,
+          3.084916353225708,
+          -5.123106956481934
+        ],
+        [
+          0.5287147760391235,
+          3.573578119277954,
+          4.205187797546387
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "harness_version": 2,
+  "index": 6,
+  "path": "Archway.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchEdges",
+      "user_name": "ArchEdges",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 24,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 25,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 190,
+        "polygons": 111,
+        "edges": 285,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            -1.2167942523956299,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            5.218400001525879,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 24.002405762672424,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchHeight",
+      "user_name": "ArchHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 3.0480000376701355,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 182,
+        "polygons": 107,
+        "edges": 273,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            -1.5240000486373901,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            5.218400001525879,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.30480003356933594,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchLower",
+      "user_name": "ArchLower",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 194,
+        "polygons": 113,
+        "edges": 291,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            -1.1191999912261963,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            5.218400001525879,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 36.10000002384186,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchWidth",
+      "user_name": "ArchWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 3.0480000376701355,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 182,
+        "polygons": 107,
+        "edges": 273,
+        "bounding_box": [
+          [
+            -4.876800060272217,
+            -1.2192000150680542,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            5.218400001525879,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.15240001678466797,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "BridgeHeight",
+      "user_name": "BridgeHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.7799999713897705,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 3.474999964237213,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 182,
+        "polygons": 107,
+        "edges": 273,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            -1.2192000150680542,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            5.913399696350098,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.6949996948242188,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "BridgeLength",
+      "user_name": "BridgeLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.486400127410889,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 6.858000159263611,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 182,
+        "polygons": 107,
+        "edges": 273,
+        "bounding_box": [
+          [
+            -5.7530999183654785,
+            -1.2192000150680542,
+            -2.4384000301361084
+          ],
+          [
+            3.42900013923645,
+            5.218400001525879,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.7144999504089355,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "BridgeWidth",
+      "user_name": "BridgeWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 3.0480000376701355,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 182,
+        "polygons": 107,
+        "edges": 273,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            -1.2192000150680542,
+            -3.0480000972747803
+          ],
+          [
+            2.7432000637054443,
+            5.218400001525879,
+            3.0480000972747803
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.2192001342773438,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ColumnHeight",
+      "user_name": "ColumnHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 3.0480000376701355,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 182,
+        "polygons": 107,
+        "edges": 273,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            -1.2192000150680542,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            5.828000068664551,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.6096000671386719,
+      "restored": true
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ColumnsEnable",
+      "user_name": "ColumnsEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 150,
+        "polygons": 83,
+        "edges": 225,
+        "bounding_box": [
+          [
+            -2.7432000637054443,
+            -1.2192000150680542,
+            -2.4384000301361084
+          ],
+          [
+            2.7432000637054443,
+            2.7799999713897705,
+            2.4384000301361084
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 108.41960000991821,
+      "restored": true
+    }
+  ],
+  "item_count": 97,
+  "item_types": {
+    "schmNode": 24,
+    "cmMathBasic": 9,
+    "rotation": 8,
+    "scale": 8,
+    "translation": 8,
+    "backdropSchm": 6,
+    "mesh": 5,
+    "shaderFolder": 5,
+    "stackOperator": 5,
+    "groupLocator": 2,
+    "pmodel.meshmerge": 2,
+    "prim.cube.item": 2,
+    "assembly": 1,
+    "boolean.meshop.item": 1,
+    "cmLogic": 1,
+    "effector.clone.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "locator": 1,
+    "mask": 1,
+    "occlusion": 1,
+    "pmodel.mirror": 1,
+    "polyRender": 1,
+    "prim.cylinder.item": 1,
+    "scene": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 5,
+      "vertices": 182,
+      "polygons": 107,
+      "edges": 273,
+      "bounding_box": [
+        [
+          -4.724400043487549,
+          -1.2192000150680542,
+          -2.4384000301361084
+        ],
+        [
+          2.7432000637054443,
+          5.218400001525879,
+          2.4384000301361084
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh2006",
+        "name": "Archway_01.lxp (mesh)",
+        "vertices": 50,
+        "polygons": 31,
+        "edges": 75,
+        "bounding_box": [
+          [
+            -2.7432000637054443,
+            0.0,
+            -1.2192000150680542
+          ],
+          [
+            2.7432000637054443,
+            5.218400001525879,
+            1.2192000150680542
+          ]
+        ]
+      },
+      {
+        "id": "column_Mass_01",
+        "name": "column_Mass_01",
+        "vertices": 16,
+        "polygons": 12,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -4.724400043487549,
+            0.0,
+            -1.2192000150680542
+          ],
+          [
+            0.7620000243186951,
+            2.4384000301361084,
+            1.2192000150680542
+          ]
+        ]
+      },
+      {
+        "id": "Bridge_Massing_Top",
+        "name": "Bridge_Massing_Top",
+        "vertices": 34,
+        "polygons": 19,
+        "edges": 51,
+        "bounding_box": [
+          [
+            -2.7432000637054443,
+            0.0,
+            -1.2192000150680542
+          ],
+          [
+            2.7432000637054443,
+            2.7799999713897705,
+            1.2192000150680542
+          ]
+        ]
+      },
+      {
+        "id": "boolean_Cylinder_Sub",
+        "name": "boolean_Cylinder_Sub",
+        "vertices": 48,
+        "polygons": 26,
+        "edges": 72,
+        "bounding_box": [
+          [
+            -1.2192000150680542,
+            -1.2192000150680542,
+            -2.4384000301361084
+          ],
+          [
+            1.2192000150680542,
+            1.2192000150680542,
+            2.4384000301361084
+          ]
+        ]
+      },
+      {
+        "id": "ArchMass_Merged",
+        "name": "ArchMass_Merged",
+        "vertices": 34,
+        "polygons": 19,
+        "edges": 51,
+        "bounding_box": [
+          [
+            -2.7432000637054443,
+            0.0,
+            -1.2192000150680542
+          ],
+          [
+            2.7432000637054443,
+            2.7799999713897705,
+            1.2192000150680542
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 9,
+  "controls": [
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchEdges",
+      "user_name": "ArchEdges",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 24,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchHeight",
+      "user_name": "ArchHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchLower",
+      "user_name": "ArchLower",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ArchWidth",
+      "user_name": "ArchWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "BridgeHeight",
+      "user_name": "BridgeHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.7799999713897705,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "BridgeLength",
+      "user_name": "BridgeLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.486400127410889,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "BridgeWidth",
+      "user_name": "BridgeWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ColumnHeight",
+      "user_name": "ColumnHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.4384000301361084,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Arch_Massing_Controller",
+      "item_name": "Arch_Massing_Controller",
+      "item_type": "locator",
+      "channel": "ColumnsEnable",
+      "user_name": "ColumnsEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Archway\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 379
+  },
+  "responsive_control_count": 9,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "Arch_Massing_Controller",
+    "item_name": "Arch_Massing_Controller",
+    "item_type": "locator",
+    "channel": "ColumnsEnable",
+    "user_name": "ColumnsEnable",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 2,
+    "reverse_links": 0,
+    "index": 9,
+    "variant": 0,
+    "responded": true,
+    "response_score": 108.41960000991821,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Archway\\variant_v2__Arch_Massing_Controller__ColumnsEnable.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 613
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.355
+}

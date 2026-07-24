@@ -1,0 +1,2956 @@
+{
+  "harness_version": 2,
+  "index": 4,
+  "path": "Arch_Pilaster_001.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockclone",
+      "user_name": "bigblockclone",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10468,
+        "polygons": 10506,
+        "edges": 20433,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 175.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockcloneamount",
+      "user_name": "bigblockcloneamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 5,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 6,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockoffset",
+      "user_name": "bigblockoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockscaleX",
+      "user_name": "bigblockscaleX",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 2.430000066757202,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 3.0375000834465027,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockscaleZ",
+      "user_name": "bigblockscaleZ",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 2.765000104904175,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 3.4562501311302185,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "BigStones",
+      "user_name": "BigStones",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 11409,
+        "polygons": 11645,
+        "edges": 22490,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            4.12705659866333,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 4312.284184932709,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigstoneX",
+      "user_name": "bigstoneX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2160249948501587,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1.5200312435626984,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigstoneY",
+      "user_name": "bigstoneY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.7905750274658203,
+      "forward_links": 7,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.9882187843322754,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10344,
+        "polygons": 10501,
+        "edges": 20372,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.4941093921661377,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 15.098821878433228,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigstoneZ",
+      "user_name": "bigstoneZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.4382749795913696,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 1.797843724489212,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "booleanmassingoutermultiplier",
+      "user_name": "booleanmassingoutermultiplier",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "booleanmassingsteps",
+      "user_name": "booleanmassingsteps",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 50,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 51,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10357,
+        "polygons": 10504,
+        "edges": 20385,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 14.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickchamfer",
+      "user_name": "brickchamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00723899994045496,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.0090487499255687,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitteroffsetX",
+      "user_name": "brickjitteroffsetX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitteroffsetY",
+      "user_name": "brickjitteroffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitteroffsetZ",
+      "user_name": "brickjitteroffsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterrotX",
+      "user_name": "brickjitterrotX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterrotY",
+      "user_name": "brickjitterrotY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterrotZ",
+      "user_name": "brickjitterrotZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterscaleX",
+      "user_name": "brickjitterscaleX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.007619999814778566,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 0.009524999768473208,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterscaleY",
+      "user_name": "brickjitterscaleY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 20,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterscaleZ",
+      "user_name": "brickjitterscaleZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 21,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickoffset",
+      "user_name": "brickoffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.02500000037252903,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 22,
+      "variant": 0.03125000046566129,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "Bricks",
+      "user_name": "Bricks",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 23,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 32843,
+        "polygons": 33435,
+        "edges": 65314,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 90360.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickX",
+      "user_name": "brickX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.36195001006126404,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 24,
+      "variant": 0.45243751257658005,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickY",
+      "user_name": "brickY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.227012500166893,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 25,
+      "variant": 0.28376562520861626,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 8817,
+        "polygons": 8933,
+        "edges": 17306,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 6176.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickZ",
+      "user_name": "brickZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.415924996137619,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 26,
+      "variant": 0.5199062451720238,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "clone",
+      "user_name": "clone",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 27,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "edgechamfer",
+      "user_name": "edgechamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.031241999939084053,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 28,
+      "variant": 0.039052499923855066,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "end",
+      "user_name": "end",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 29,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "endoffset",
+      "user_name": "endoffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.9700000286102295,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 30,
+      "variant": 1.2125000357627869,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "mid",
+      "user_name": "mid",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 31,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "overrideInstances",
+      "user_name": "overrideInstances",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 32,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "randomseed",
+      "user_name": "randomseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 33,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "rotaterandom",
+      "user_name": "rotaterandom",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.326450228691101,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 34,
+      "variant": 1.6580627858638763,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "rotaterandomx2",
+      "user_name": "rotaterandomx2",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.2723450660705566,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 35,
+      "variant": 1.5904313325881958,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "scalerandomXZ",
+      "user_name": "scalerandomXZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0541000366210938,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 36,
+      "variant": 1.3176250457763672,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "start",
+      "user_name": "start",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 37,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "startoffset",
+      "user_name": "startoffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 38,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stoneamount",
+      "user_name": "stoneamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 28,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 39,
+      "variant": 29,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10433,
+        "polygons": 10585,
+        "edges": 20534,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.8384573459625244,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 320.00441431999207,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stonethickness",
+      "user_name": "stonethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.367000013589859,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 40,
+      "variant": 0.45875001698732376,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stonethicknessmultiplier",
+      "user_name": "stonethicknessmultiplier",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 41,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stonewidth",
+      "user_name": "stonewidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6859999895095825,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 42,
+      "variant": 0.8574999868869781,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.928617238998413,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.08574557304382324,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "sweepmethod",
+      "user_name": "sweepmethod",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 43,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 8113,
+        "polygons": 8149,
+        "edges": 16010,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.6837449073791504,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 8960.159126758575,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "usermidspacingadjust",
+      "user_name": "usermidspacingadjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.02133600041270256,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 44,
+      "variant": -0.0266700005158782,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "userscale",
+      "user_name": "userscale",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 45,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 32,
+        "vertices": 10353,
+        "polygons": 10501,
+        "edges": 20378,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            -0.39528751373291016,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            3.84287166595459,
+            9.753600120544434
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 591,
+  "item_types": {
+    "schmNode": 172,
+    "rotation": 63,
+    "scale": 63,
+    "translation": 63,
+    "mesh": 32,
+    "stackOperator": 30,
+    "pmodel.meshmerge": 21,
+    "backdropSchm": 12,
+    "groupLocator": 9,
+    "cmMathBasic": 8,
+    "prim.cube.item": 8,
+    "poly.smshift.item": 7,
+    "cmCurveToArray": 6,
+    "replicator": 6,
+    "edge.chamfer.item": 5,
+    "effector.clone.item": 5,
+    "pmodel.linear": 5,
+    "pmodel.splitEdges.item": 5,
+    "shaderFolder": 5,
+    "curveParam": 4,
+    "curvePtGen": 4,
+    "mask": 4,
+    "poly.julienne.item": 4,
+    "xfrm.jitter.item": 4,
+    "pMod.generator": 3,
+    "advancedMaterial": 2,
+    "curve.sweep": 2,
+    "curveWinding.meshop.item": 2,
+    "pMod.basic": 2,
+    "previous.selop": 2,
+    "setvmap.remap": 2,
+    "setvmap.weight.item": 2,
+    "shSelectByNormal.item": 2,
+    "xfrm.push.item": 2,
+    "assembly": 1,
+    "border.selop.item": 1,
+    "cmLogic": 1,
+    "cmMatrixConstruct": 1,
+    "cmMeshInfo": 1,
+    "cRebuild.mOp": 1,
+    "edge.extrude.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.operator": 1,
+    "growshrink.selop.item": 1,
+    "locator": 1,
+    "pMod.random": 1,
+    "pmodel.createPolygons": 1,
+    "pmodel.createVertex": 1,
+    "pmodel.falloffSelOp": 1,
+    "pmodel.invertPolys.item": 1,
+    "poly.loopSlice.item": 1,
+    "poly.setType.meshop.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "setvmap.create.item": 1,
+    "shSelectByRandomN.item": 1,
+    "shSelectEdgeByLength.item": 1,
+    "shSelectNGons.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 32,
+      "vertices": 10353,
+      "polygons": 10501,
+      "edges": 20378,
+      "bounding_box": [
+        [
+          -29.41320037841797,
+          -0.39528751373291016,
+          -75.89520263671875
+        ],
+        [
+          35.966400146484375,
+          3.84287166595459,
+          9.753600120544434
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh035",
+        "name": "mp_CurvesToStones.lxp (mesh)",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -1.5,
+            0.0,
+            0.0
+          ],
+          [
+            1.5,
+            3.500000238418579,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Brick_A",
+        "name": "Brick_A",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.18097500503063202,
+            -0.1135062500834465,
+            -0.2079624980688095
+          ],
+          [
+            0.18097500503063202,
+            0.1135062500834465,
+            0.2079624980688095
+          ]
+        ]
+      },
+      {
+        "id": "alignmentMesh",
+        "name": "alignmentMesh",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -3.784600019454956,
+            0.0,
+            -0.938212513923645
+          ],
+          [
+            3.784600019454956,
+            0.0,
+            0.938212513923645
+          ]
+        ]
+      },
+      {
+        "id": "Brick_B",
+        "name": "Brick_B",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.18097500503063202,
+            -0.1135062500834465,
+            -0.2079624980688095
+          ],
+          [
+            0.18097500503063202,
+            0.1135062500834465,
+            0.2079624980688095
+          ]
+        ]
+      },
+      {
+        "id": "Curve_A",
+        "name": "Curve_A",
+        "vertices": 26,
+        "polygons": 2,
+        "edges": 8,
+        "bounding_box": [
+          [
+            -1.5,
+            0.0,
+            -0.831849992275238
+          ],
+          [
+            1.5,
+            3.500000238418579,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "CurveB",
+        "name": "CurveB",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "jitterSweepMethod",
+        "name": "jitterSweepMethod",
+        "vertices": 672,
+        "polygons": 728,
+        "edges": 1344,
+        "bounding_box": [
+          [
+            -1.8429999351501465,
+            0.0,
+            -0.1835000067949295
+          ],
+          [
+            1.8429999351501465,
+            3.8408010005950928,
+            0.1835000067949295
+          ]
+        ]
+      },
+      {
+        "id": "curveSweepMesh",
+        "name": "curveSweepMesh",
+        "vertices": 224,
+        "polygons": 168,
+        "edges": 336,
+        "bounding_box": [
+          [
+            -1.8429999351501465,
+            0.0,
+            -0.1835000067949295
+          ],
+          [
+            1.8429999351501465,
+            3.84287166595459,
+            0.1835000067949295
+          ]
+        ]
+      },
+      {
+        "id": "geometry_Mesh",
+        "name": "geometry_Mesh",
+        "vertices": 672,
+        "polygons": 728,
+        "edges": 1344,
+        "bounding_box": [
+          [
+            -1.8429999351501465,
+            0.0,
+            -0.1835000067949295
+          ],
+          [
+            1.8429999351501465,
+            3.8408010005950928,
+            0.1835000067949295
+          ]
+        ]
+      },
+      {
+        "id": "CurvesToStonesOutputMesh",
+        "name": "CurvesToStones Output Mesh",
+        "vertices": 672,
+        "polygons": 728,
+        "edges": 1344,
+        "bounding_box": [
+          [
+            -1.8429999351501465,
+            0.0,
+            -0.1835000067949295
+          ],
+          [
+            1.8429999351501465,
+            3.8408010005950928,
+            0.1835000067949295
+          ]
+        ]
+      },
+      {
+        "id": "brickMethod",
+        "name": "brickMethod",
+        "vertices": 7488,
+        "polygons": 7644,
+        "edges": 14976,
+        "bounding_box": [
+          [
+            -1.6885321140289307,
+            -0.1152431070804596,
+            -1.0415494441986084
+          ],
+          [
+            1.6882586479187012,
+            3.6837449073791504,
+            0.20969943702220917
+          ]
+        ]
+      },
+      {
+        "id": "mp_CurvesToStoneslxpmesh",
+        "name": "mp_CurvesToStones.lxp (mesh) (2)",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "CreateVertex",
+        "name": "CreateVertex",
+        "vertices": 1,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Boolean_Subtract_Out",
+        "name": "Boolean_Subtract_Out",
+        "vertices": 204,
+        "polygons": 158,
+        "edges": 360,
+        "bounding_box": [
+          [
+            -1.6809749603271484,
+            -0.18097500503063202,
+            -1.73989999294281
+          ],
+          [
+            1.6809749603271484,
+            3.679837226867676,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "big_stone_tripleZ_2",
+        "name": "big_stone_tripleZ_2",
+        "vertices": 72,
+        "polygons": 78,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.6080124974250793,
+            -0.39528751373291016,
+            -0.7191374897956848
+          ],
+          [
+            0.6080124974250793,
+            0.39528751373291016,
+            0.7191374897956848
+          ]
+        ]
+      },
+      {
+        "id": "big_stone_01",
+        "name": "big_stone_01",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.6080124974250793,
+            -0.39528751373291016,
+            -0.7191374897956848
+          ],
+          [
+            0.6080124974250793,
+            0.39528751373291016,
+            0.7191374897956848
+          ]
+        ]
+      },
+      {
+        "id": "big_stone_tripleZ",
+        "name": "big_stone_tripleZ",
+        "vertices": 72,
+        "polygons": 78,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.6080124974250793,
+            -0.39528751373291016,
+            -0.7191374897956848
+          ],
+          [
+            0.6080124974250793,
+            0.39528751373291016,
+            0.7191374897956848
+          ]
+        ]
+      },
+      {
+        "id": "big_stone_doubleX",
+        "name": "big_stone_doubleX",
+        "vertices": 48,
+        "polygons": 52,
+        "edges": 96,
+        "bounding_box": [
+          [
+            -0.6080124974250793,
+            -0.39528751373291016,
+            -0.7191374897956848
+          ],
+          [
+            0.6080124974250793,
+            0.39528751373291016,
+            0.7191374897956848
+          ]
+        ]
+      },
+      {
+        "id": "big_stone_doubleZ",
+        "name": "big_stone_doubleZ",
+        "vertices": 48,
+        "polygons": 52,
+        "edges": 96,
+        "bounding_box": [
+          [
+            -0.6080124974250793,
+            -0.39528751373291016,
+            -0.7191374897956848
+          ],
+          [
+            0.6080124974250793,
+            0.39528751373291016,
+            0.7191374897956848
+          ]
+        ]
+      },
+      {
+        "id": "curveRebuilt",
+        "name": "curveRebuilt",
+        "vertices": 12,
+        "polygons": 1,
+        "edges": 11,
+        "bounding_box": [
+          [
+            -1.5,
+            0.0,
+            0.0
+          ],
+          [
+            1.5,
+            3.462489366531372,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "cpg_Merged",
+        "name": "cpg_Merged",
+        "vertices": 11,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            -1.5004010200500488,
+            0.13482676446437836,
+            0.0
+          ],
+          [
+            1.5025568008422852,
+            3.4837136268615723,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "BigStones",
+        "name": "BigStones",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "userInput_Start",
+        "name": "userInput_Start",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "userInput_End",
+        "name": "userInput_End",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "userInput_Mid",
+        "name": "userInput_Mid",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "CurvesForUI",
+        "name": "CurvesForUI",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -1.5,
+            0.0,
+            0.0
+          ],
+          [
+            1.5,
+            3.500000238418579,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ui_Mid_Mesh",
+        "name": "ui_Mid_Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bigstonecurve",
+        "name": "bigstone curve",
+        "vertices": 12,
+        "polygons": 1,
+        "edges": 11,
+        "bounding_box": [
+          [
+            -1.5,
+            0.0,
+            0.0
+          ],
+          [
+            1.5,
+            3.462489366531372,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ui_Start_Mesh",
+        "name": "ui_Start_Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "uiEnd_Mesh",
+        "name": "uiEnd_Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ground",
+        "name": "ground",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -29.41320037841797,
+            0.30480000376701355,
+            -75.89520263671875
+          ],
+          [
+            35.966400146484375,
+            0.30480000376701355,
+            9.753600120544434
+          ]
+        ]
+      },
+      {
+        "id": "mesh482",
+        "name": "archCUrve",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -1.5,
+            0.0,
+            0.0
+          ],
+          [
+            1.5,
+            3.500000238418579,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 45,
+  "controls": [
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockclone",
+      "user_name": "bigblockclone",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockcloneamount",
+      "user_name": "bigblockcloneamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 5,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockoffset",
+      "user_name": "bigblockoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockscaleX",
+      "user_name": "bigblockscaleX",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 2.430000066757202,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigblockscaleZ",
+      "user_name": "bigblockscaleZ",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 2.765000104904175,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "BigStones",
+      "user_name": "BigStones",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigstoneX",
+      "user_name": "bigstoneX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2160249948501587,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigstoneY",
+      "user_name": "bigstoneY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.7905750274658203,
+      "forward_links": 7,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "bigstoneZ",
+      "user_name": "bigstoneZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.4382749795913696,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "booleanmassingoutermultiplier",
+      "user_name": "booleanmassingoutermultiplier",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "booleanmassingsteps",
+      "user_name": "booleanmassingsteps",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 50,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickchamfer",
+      "user_name": "brickchamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00723899994045496,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitteroffsetX",
+      "user_name": "brickjitteroffsetX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitteroffsetY",
+      "user_name": "brickjitteroffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitteroffsetZ",
+      "user_name": "brickjitteroffsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterrotX",
+      "user_name": "brickjitterrotX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterrotY",
+      "user_name": "brickjitterrotY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterrotZ",
+      "user_name": "brickjitterrotZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterscaleX",
+      "user_name": "brickjitterscaleX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.007619999814778566,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterscaleY",
+      "user_name": "brickjitterscaleY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickjitterscaleZ",
+      "user_name": "brickjitterscaleZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickoffset",
+      "user_name": "brickoffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.02500000037252903,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "Bricks",
+      "user_name": "Bricks",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickX",
+      "user_name": "brickX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.36195001006126404,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickY",
+      "user_name": "brickY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.227012500166893,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "brickZ",
+      "user_name": "brickZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.415924996137619,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "clone",
+      "user_name": "clone",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "edgechamfer",
+      "user_name": "edgechamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.031241999939084053,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "end",
+      "user_name": "end",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "endoffset",
+      "user_name": "endoffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.9700000286102295,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "mid",
+      "user_name": "mid",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "overrideInstances",
+      "user_name": "overrideInstances",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "randomseed",
+      "user_name": "randomseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "rotaterandom",
+      "user_name": "rotaterandom",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.326450228691101,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "rotaterandomx2",
+      "user_name": "rotaterandomx2",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.2723450660705566,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "scalerandomXZ",
+      "user_name": "scalerandomXZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0541000366210938,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "start",
+      "user_name": "start",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "startoffset",
+      "user_name": "startoffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stoneamount",
+      "user_name": "stoneamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 28,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stonethickness",
+      "user_name": "stonethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.367000013589859,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stonethicknessmultiplier",
+      "user_name": "stonethicknessmultiplier",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "stonewidth",
+      "user_name": "stonewidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6859999895095825,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "sweepmethod",
+      "user_name": "sweepmethod",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "usermidspacingadjust",
+      "user_name": "usermidspacingadjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.02133600041270256,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "StoneStackerController",
+      "item_name": "Stone Stacker Controller",
+      "item_type": "locator",
+      "channel": "userscale",
+      "user_name": "userscale",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 3,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Arch_Pilaster_001\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 2242
+  },
+  "responsive_control_count": 9,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "StoneStackerController",
+    "item_name": "Stone Stacker Controller",
+    "item_type": "locator",
+    "channel": "Bricks",
+    "user_name": "Bricks",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 0,
+    "forward_links": 2,
+    "reverse_links": 0,
+    "index": 23,
+    "variant": 1,
+    "responded": true,
+    "response_score": 90360.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Arch_Pilaster_001\\variant_v2__Stone_Stacker_Controller__Bricks.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 3331
+  },
+  "close_error": null,
+  "elapsed_seconds": 12.365
+}

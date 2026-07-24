@@ -1,0 +1,582 @@
+{
+  "harness_version": 2,
+  "index": 36,
+  "path": "Seating Gen.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideBendController",
+      "user_name": "HideBendController",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.6572250127792358,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideFalloff",
+      "user_name": "HideFalloff",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.6572250127792358,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideSourceCurve",
+      "user_name": "HideSourceCurve",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.6572250127792358,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideTiers",
+      "user_name": "HideTiers",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.6572250127792358,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "OffsetY",
+      "user_name": "OffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.45719999074935913,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.5714999884366989,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.5429250001907349,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            4.000499725341797,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.9143998622894287,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "OffsetZ",
+      "user_name": "OffsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -1.3842999935150146,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": -1.7303749918937683,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.774319648742676,
+            -0.6572250127792358,
+            -18.006376266479492
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2.6397838592529297,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "SeatSpacingAdd",
+      "user_name": "SeatSpacingAdd",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08889999985694885,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0.11112499982118607,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.6572250127792358,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "SeatTierThicken",
+      "user_name": "SeatTierThicken",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -1.1144249439239502,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": -1.3930311799049377,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 8275,
+        "polygons": 8175,
+        "edges": 16394,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.9358312487602234,
+            -15.410816192626953
+          ],
+          [
+            8.43280029296875,
+            3.200399875640869,
+            4.622799873352051
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.27860623598098755,
+      "restored": true
+    }
+  ],
+  "item_count": 129,
+  "item_types": {
+    "schmNode": 26,
+    "mask": 17,
+    "advancedMaterial": 13,
+    "rotation": 11,
+    "scale": 11,
+    "translation": 11,
+    "shaderFolder": 5,
+    "cmLogic": 4,
+    "mesh": 4,
+    "imageMap": 3,
+    "cmMathBasic": 2,
+    "groupLocator": 2,
+    "locator": 2,
+    "stackOperator": 2,
+    "assembly": 1,
+    "cmMathMulti": 1,
+    "cmMeshInfo": 1,
+    "curve.sweep": 1,
+    "curvePtGen": 1,
+    "effector.clone.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.linear": 1,
+    "genInfluence": 1,
+    "pmodel.linear": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "replicator": 1,
+    "scene": 1,
+    "videoStill": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 4,
+      "vertices": 8275,
+      "polygons": 8175,
+      "edges": 16394,
+      "bounding_box": [
+        [
+          -6.730095863342285,
+          -0.6572250127792358,
+          -15.410816192626953
+        ],
+        [
+          8.43280029296875,
+          3.200399875640869,
+          4.622799873352051
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh1203",
+        "name": "Seat Tiers",
+        "vertices": 416,
+        "polygons": 400,
+        "edges": 800,
+        "bounding_box": [
+          [
+            -6.730095863342285,
+            -0.6572250127792358,
+            -15.410816192626953
+          ],
+          [
+            6.431443214416504,
+            3.200399875640869,
+            -3.4063680171966553
+          ]
+        ]
+      },
+      {
+        "id": "mesh028",
+        "name": "seat",
+        "vertices": 7831,
+        "polygons": 7766,
+        "edges": 15574,
+        "bounding_box": [
+          [
+            -0.421766996383667,
+            -1.734723475976807e-18,
+            -0.4367462396621704
+          ],
+          [
+            0.4284684658050537,
+            1.2007710933685303,
+            0.4440043568611145
+          ]
+        ]
+      },
+      {
+        "id": "mesh1124",
+        "name": "Curve Seat Gen",
+        "vertices": 24,
+        "polygons": 8,
+        "edges": 16,
+        "bounding_box": [
+          [
+            -6.55319881439209,
+            0.0,
+            -14.718667984008789
+          ],
+          [
+            6.248401641845703,
+            3.200399875640869,
+            -4.075531005859375
+          ]
+        ]
+      },
+      {
+        "id": "mesh061",
+        "name": "alignment",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -6.553199768066406,
+            1.4223999977111816,
+            -6.451600074768066
+          ],
+          [
+            8.43280029296875,
+            1.4223999977111816,
+            4.622799873352051
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 8,
+  "controls": [
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideBendController",
+      "user_name": "HideBendController",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideFalloff",
+      "user_name": "HideFalloff",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideSourceCurve",
+      "user_name": "HideSourceCurve",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "HideTiers",
+      "user_name": "HideTiers",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "OffsetY",
+      "user_name": "OffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.45719999074935913,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "OffsetZ",
+      "user_name": "OffsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -1.3842999935150146,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "SeatSpacingAdd",
+      "user_name": "SeatSpacingAdd",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08889999985694885,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator067",
+      "item_name": "Seat Gen Controller",
+      "item_type": "locator",
+      "channel": "SeatTierThicken",
+      "user_name": "SeatTierThicken",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -1.1144249439239502,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Seating_Gen\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1177036
+  },
+  "responsive_control_count": 3,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator067",
+    "item_name": "Seat Gen Controller",
+    "item_type": "locator",
+    "channel": "OffsetZ",
+    "user_name": "OffsetZ",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": -1.3842999935150146,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 6,
+    "variant": -1.7303749918937683,
+    "responded": true,
+    "response_score": 2.6397838592529297,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Seating_Gen\\variant_v2__Seat_Gen_Controller__OffsetZ.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1177181
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.501
+}

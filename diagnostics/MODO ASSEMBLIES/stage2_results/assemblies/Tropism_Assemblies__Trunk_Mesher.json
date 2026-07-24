@@ -1,0 +1,659 @@
+{
+  "harness_version": 2,
+  "index": 48,
+  "path": "Tropism Assemblies\\Trunk Mesher.lxp",
+  "expected_missing_kit": true,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "EndCaps",
+      "user_name": "EndCaps",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseFrequency",
+      "user_name": "NoiseFrequency",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 3,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 4,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseHeight",
+      "user_name": "NoiseHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.04762500058859587,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseOctaves",
+      "user_name": "NoiseOctaves",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 3.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 3.75,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseSeed",
+      "user_name": "NoiseSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "Sides",
+      "user_name": "Sides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 9,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 10,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10,
+        "polygons": 1,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.20986251533031464,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.20986251533031464,
+            0.0,
+            0.22066250443458557
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2.0282028317451477,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "SweepAuto",
+      "user_name": "SweepAuto",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "SweepAutoAngle",
+      "user_name": "SweepAutoAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.4678219556808472,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 1.834777444601059,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "SweepSteps",
+      "user_name": "SweepSteps",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 75,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 76,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "TrunkRadius",
+      "user_name": "TrunkRadius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.22066250443458557,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.27582813054323196,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.2716376781463623,
+            0.0,
+            -0.27582812309265137
+          ],
+          [
+            0.2716376781463623,
+            0.0,
+            0.25919365882873535
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.21565940976142883,
+      "restored": true
+    }
+  ],
+  "item_count": 84,
+  "item_types": {
+    "schmNode": 20,
+    "rotation": 10,
+    "scale": 10,
+    "translation": 10,
+    "shaderFolder": 5,
+    "mesh": 3,
+    "stackOperator": 3,
+    "backdropSchm": 2,
+    "groupLocator": 2,
+    "assembly": 1,
+    "blend.falloff": 1,
+    "cmLogic": 1,
+    "curve.sweep": 1,
+    "curveParam": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.constant": 1,
+    "locator": 1,
+    "mask": 1,
+    "pmodel.invertPolys.item": 1,
+    "pmodel.meshmerge": 1,
+    "polyRender": 1,
+    "prim.cylinder.item": 1,
+    "scene": 1,
+    "subdivide.tool.item": 1,
+    "txtrLocator": 1,
+    "val.Noise_Lump.RJJ": 1,
+    "xfrm.push.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 3,
+      "vertices": 9,
+      "polygons": 1,
+      "edges": 9,
+      "bounding_box": [
+        [
+          -0.21731014549732208,
+          0.0,
+          -0.22066250443458557
+        ],
+        [
+          0.21731014549732208,
+          0.0,
+          0.20735493302345276
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh155",
+        "name": "Trunk Mesher.lxp (mesh)",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "TrunkMesh",
+        "name": "Trunk Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "TrunkMesherShape",
+        "name": "Trunk Mesher Shape",
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.21731014549732208,
+            0.0,
+            -0.22066250443458557
+          ],
+          [
+            0.21731014549732208,
+            0.0,
+            0.20735493302345276
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 10,
+  "controls": [
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "EndCaps",
+      "user_name": "EndCaps",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseFrequency",
+      "user_name": "NoiseFrequency",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 3,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseHeight",
+      "user_name": "NoiseHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseOctaves",
+      "user_name": "NoiseOctaves",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 3.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "NoiseSeed",
+      "user_name": "NoiseSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "Sides",
+      "user_name": "Sides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 9,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "SweepAuto",
+      "user_name": "SweepAuto",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "SweepAutoAngle",
+      "user_name": "SweepAutoAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.4678219556808472,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "SweepSteps",
+      "user_name": "SweepSteps",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 75,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkMesherController",
+      "item_name": "Trunk Mesher Controller",
+      "item_type": "locator",
+      "channel": "TrunkRadius",
+      "user_name": "TrunkRadius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.22066250443458557,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Trunk_Mesher\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 307
+  },
+  "responsive_control_count": 2,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "TrunkMesherController",
+    "item_name": "Trunk Mesher Controller",
+    "item_type": "locator",
+    "channel": "Sides",
+    "user_name": "Sides",
+    "channel_type": 1,
+    "storage_type": "integer",
+    "eval_type": "integer",
+    "original": 9,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 6,
+    "variant": 10,
+    "responded": true,
+    "response_score": 2.0282028317451477,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Trunk_Mesher\\variant_v2__Trunk_Mesher_Controller__Sides.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 431
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.335
+}

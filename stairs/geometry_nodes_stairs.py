@@ -2,6 +2,10 @@
 
 Designed for Blender 4.0+. Run this file from Blender's Scripting workspace.
 The script uses the active mesh object, or creates one when necessary.
+
+Right/Left Stringer, Right/Left Sawtooth Support, and Riser Boards are
+independent per-side toggles; Post Size, Handrail Diameter, and Rail Height
+are exposed modifier inputs rather than fixed constants.
 """
 
 import bpy
@@ -115,9 +119,14 @@ def make_stair_node_group():
         description="Hide outside railings when stringers are switched off"
     )
     new_interface_socket(
-        group, "Stringers", "INPUT", "NodeSocketBool",
+        group, "Right Stringer", "INPUT", "NodeSocketBool",
         default_value=False, force_non_field=True,
-        description="Show two sloped stringers"
+        description="Show a sloped stringer on the right side when looking up the stairs"
+    )
+    new_interface_socket(
+        group, "Left Stringer", "INPUT", "NodeSocketBool",
+        default_value=False, force_non_field=True,
+        description="Show a sloped stringer on the left side when looking up the stairs"
     )
     new_interface_socket(
         group, "Stringer Thickness (in)", "INPUT", "NodeSocketFloat",
@@ -138,9 +147,14 @@ def make_stair_node_group():
         description="Pull both stringers inward from the tread edges toward center"
     )
     new_interface_socket(
-        group, "Sawtooth Supports", "INPUT", "NodeSocketBool",
+        group, "Right Sawtooth Support", "INPUT", "NodeSocketBool",
         default_value=False, force_non_field=True,
-        description="Show stepped supports on both sides"
+        description="Show a stepped support below the right tread edge"
+    )
+    new_interface_socket(
+        group, "Left Sawtooth Support", "INPUT", "NodeSocketBool",
+        default_value=False, force_non_field=True,
+        description="Show a stepped support below the left tread edge"
     )
     new_interface_socket(
         group, "Sawtooth Thickness (in)", "INPUT", "NodeSocketFloat",
@@ -153,6 +167,35 @@ def make_stair_node_group():
         default_value=11.25, min_value=0.01, max_value=1000.0,
         force_non_field=True,
         description="Vertical board width below the tread profile"
+    )
+    new_interface_socket(
+        group, "Riser Boards", "INPUT", "NodeSocketBool",
+        default_value=False, force_non_field=True,
+        description="Fill the vertical gap between treads with closed riser boards"
+    )
+    new_interface_socket(
+        group, "Riser Thickness (in)", "INPUT", "NodeSocketFloat",
+        default_value=1.0, min_value=0.01, max_value=12.0,
+        force_non_field=True,
+        description="Closed riser board thickness"
+    )
+    new_interface_socket(
+        group, "Post Size (in)", "INPUT", "NodeSocketFloat",
+        default_value=1.5, min_value=0.25, max_value=12.0,
+        force_non_field=True,
+        description="Square cross-section of each railing post"
+    )
+    new_interface_socket(
+        group, "Handrail Diameter (in)", "INPUT", "NodeSocketFloat",
+        default_value=1.5, min_value=0.25, max_value=12.0,
+        force_non_field=True,
+        description="Round handrail diameter"
+    )
+    new_interface_socket(
+        group, "Rail Height (in)", "INPUT", "NodeSocketFloat",
+        default_value=36.0, min_value=6.0, max_value=60.0,
+        force_non_field=True,
+        description="Guard/handrail height above each tread"
     )
 
     nodes = group.nodes
@@ -312,9 +355,12 @@ def make_stair_node_group():
     # ----------------------------- Railings ----------------------------
     rail_spacing = inch_converter("Railing Spacing (in)", -900, -620)
     three_inches = 0.0762
-    rail_height = 0.9144       # 36 inches above each tread.
-    post_size = 0.0381         # 1.5-inch square posts.
-    handrail_radius = 0.01905  # 1.5-inch diameter handrail.
+    post_size_in = inch_converter("Post Size (in)", -900, -1180)
+    handrail_diameter_in = inch_converter("Handrail Diameter (in)", -900, -1080)
+    handrail_radius_m = math_node("Handrail Radius", "MULTIPLY", -680, -1080)
+    handrail_radius_m.inputs[1].default_value = 0.5
+    links.new(handrail_diameter_in.outputs[0], handrail_radius_m.inputs[0])
+    rail_height_m = inch_converter("Rail Height (in)", -900, -980)
 
     step_length = nodes.new("ShaderNodeVectorMath")
     step_length.name = "Distance Between Treads"
@@ -367,7 +413,14 @@ def make_stair_node_group():
     outside_source.input_type = "FLOAT"
     outside_source.name = "Stringer or Tread Outside Position"
     outside_source.location = (300, -1030)
-    links.new(group_in.outputs["Stringers"], outside_source.inputs["Switch"])
+    any_stringer = nodes.new("FunctionNodeBooleanMath")
+    any_stringer.name = "Any Stringer"
+    any_stringer.label = "Any Stringer"
+    any_stringer.operation = "OR"
+    any_stringer.location = (90, -1120)
+    links.new(group_in.outputs["Right Stringer"], any_stringer.inputs[0])
+    links.new(group_in.outputs["Left Stringer"], any_stringer.inputs[1])
+    links.new(any_stringer.outputs["Boolean"], outside_source.inputs["Switch"])
     links.new(outside_tread_x.outputs[0], outside_source.inputs["False"])
     links.new(outside_stringer_clearance_x.outputs[0], outside_source.inputs["True"])
     rail_position = nodes.new("GeometryNodeSwitch")
@@ -384,15 +437,15 @@ def make_stair_node_group():
     post_bottom_offset = math_node("Post Center Height", "MULTIPLY", 40, -1070)
     post_bottom_offset.inputs[1].default_value = 0.5
     post_height_plus_tread = math_node("Post plus Tread", "ADD", -170, -1070)
-    post_height_plus_tread.inputs[0].default_value = rail_height
+    links.new(rail_height_m.outputs[0], post_height_plus_tread.inputs[0])
     links.new(thickness_inches.outputs[0], post_height_plus_tread.inputs[1])
     links.new(post_height_plus_tread.outputs[0], post_bottom_offset.inputs[0])
 
     post_size_vector = nodes.new("ShaderNodeCombineXYZ")
     post_size_vector.location = (250, -1080)
-    post_size_vector.inputs["X"].default_value = post_size
-    post_size_vector.inputs["Y"].default_value = post_size
-    post_size_vector.inputs["Z"].default_value = rail_height
+    links.new(post_size_in.outputs[0], post_size_vector.inputs["X"])
+    links.new(post_size_in.outputs[0], post_size_vector.inputs["Y"])
+    links.new(rail_height_m.outputs[0], post_size_vector.inputs["Z"])
     post_cube = nodes.new("GeometryNodeMeshCube")
     post_cube.location = (460, -1070)
     links.new(post_size_vector.outputs["Vector"], post_cube.inputs["Size"])
@@ -421,7 +474,7 @@ def make_stair_node_group():
     links.new(post_b.outputs["Geometry"], place_posts_b.inputs["Instance"])
 
     rail_base_z = math_node("Handrail Start Height", "ADD", 250, -650)
-    rail_base_z.inputs[0].default_value = rail_height
+    links.new(rail_height_m.outputs[0], rail_base_z.inputs[0])
     half_tread_thickness = math_node("Half Tread Thickness", "MULTIPLY", 40, -620)
     half_tread_thickness.inputs[1].default_value = 0.5
     links.new(thickness_inches.outputs[0], half_tread_thickness.inputs[0])
@@ -458,7 +511,7 @@ def make_stair_node_group():
     rail_profile.mode = "RADIUS"
     rail_profile.location = (880, -420)
     rail_profile.inputs["Resolution"].default_value = 8
-    rail_profile.inputs["Radius"].default_value = handrail_radius
+    links.new(handrail_radius_m.outputs[0], rail_profile.inputs["Radius"])
     rail_mesh = nodes.new("GeometryNodeCurveToMesh")
     rail_mesh.location = (1090, -520)
     links.new(rail_curve.outputs["Curve"], rail_mesh.inputs["Curve"])
@@ -475,8 +528,8 @@ def make_stair_node_group():
     # Lower end posts extend all the way to the ground at the first tread.
     ground_post_size = nodes.new("ShaderNodeCombineXYZ")
     ground_post_size.location = (1090, -1160)
-    ground_post_size.inputs["X"].default_value = post_size
-    ground_post_size.inputs["Y"].default_value = post_size
+    links.new(post_size_in.outputs[0], ground_post_size.inputs["X"])
+    links.new(post_size_in.outputs[0], ground_post_size.inputs["Y"])
     links.new(rail_base_z.outputs[0], ground_post_size.inputs["Z"])
     ground_post_cube = nodes.new("GeometryNodeMeshCube")
     ground_post_cube.location = (1300, -1160)
@@ -600,7 +653,7 @@ def make_stair_node_group():
     outside_allowed = nodes.new("FunctionNodeBooleanMath")
     outside_allowed.operation = "OR"
     outside_allowed.location = (2570, -570)
-    links.new(group_in.outputs["Stringers"], outside_allowed.inputs[0])
+    links.new(any_stringer.outputs["Boolean"], outside_allowed.inputs[0])
     links.new(not_require.outputs["Boolean"], outside_allowed.inputs[1])
     placement_allowed = nodes.new("FunctionNodeBooleanMath")
     placement_allowed.operation = "OR"
@@ -669,11 +722,12 @@ def make_stair_node_group():
     links.new(stringer_center_z.outputs[0], stringer_pos_b.inputs["Z"])
     stringer_a = transformed_copy("Right Stringer", stringer_cube.outputs["Mesh"], stringer_pos_a.outputs["Vector"], stringer_rotation.outputs["Vector"], 690, -1370)
     stringer_b = transformed_copy("Left Stringer", stringer_cube.outputs["Mesh"], stringer_pos_b.outputs["Vector"], stringer_rotation.outputs["Vector"], 690, -1220)
+    stringer_switch_a = geometry_switch("Right Stringer On Off", "Right Stringer", stringer_a.outputs["Geometry"], 920, -1370)
+    stringer_switch_b = geometry_switch("Left Stringer On Off", "Left Stringer", stringer_b.outputs["Geometry"], 920, -1220)
     stringer_join = nodes.new("GeometryNodeJoinGeometry")
-    stringer_join.location = (920, -1300)
-    links.new(stringer_a.outputs["Geometry"], stringer_join.inputs["Geometry"])
-    links.new(stringer_b.outputs["Geometry"], stringer_join.inputs["Geometry"])
-    stringer_switch = geometry_switch("Stringers On Off", "Stringers", stringer_join.outputs["Geometry"], 1150, -1300)
+    stringer_join.location = (1150, -1300)
+    links.new(stringer_switch_a.outputs["Output"], stringer_join.inputs["Geometry"])
+    links.new(stringer_switch_b.outputs["Output"], stringer_join.inputs["Geometry"])
 
     # -------------------------- Sawtooth supports ----------------------
     saw_thickness = inch_converter("Sawtooth Thickness (in)", -900, -1740)
@@ -717,22 +771,69 @@ def make_stair_node_group():
     links.new(negative_saw_x.outputs[0], saw_pos_b.inputs["X"])
     saw_a = transformed_copy("Right Sawtooth", saw_instances.outputs["Instances"], saw_pos_a.outputs["Vector"], None, 720, -1900)
     saw_b = transformed_copy("Left Sawtooth", saw_instances.outputs["Instances"], saw_pos_b.outputs["Vector"], None, 720, -2070)
+    saw_switch_a = geometry_switch("Right Sawtooth On Off", "Right Sawtooth Support", saw_a.outputs["Geometry"], 950, -1900)
+    saw_switch_b = geometry_switch("Left Sawtooth On Off", "Left Sawtooth Support", saw_b.outputs["Geometry"], 950, -2070)
     saw_join = nodes.new("GeometryNodeJoinGeometry")
-    saw_join.location = (950, -1980)
-    links.new(saw_a.outputs["Geometry"], saw_join.inputs["Geometry"])
-    links.new(saw_b.outputs["Geometry"], saw_join.inputs["Geometry"])
-    saw_switch = geometry_switch("Sawtooth On Off", "Sawtooth Supports", saw_join.outputs["Geometry"], 1180, -1980)
+    saw_join.location = (1180, -1980)
+    links.new(saw_switch_a.outputs["Output"], saw_join.inputs["Geometry"])
+    links.new(saw_switch_b.outputs["Output"], saw_join.inputs["Geometry"])
+
+    # --------------------------- Closed risers --------------------------
+    riser_thickness = inch_converter("Riser Thickness (in)", -900, -1940)
+    half_run = math_node("Half Run", "MULTIPLY", -620, -1780)
+    half_run.inputs[1].default_value = 0.5
+    links.new(run_inches.outputs[0], half_run.inputs[0])
+    half_rise = math_node("Half Rise", "MULTIPLY", -620, -1860)
+    half_rise.inputs[1].default_value = 0.5
+    links.new(rise_inches.outputs[0], half_rise.inputs[0])
+    riser_height = math_node("Riser Board Height", "SUBTRACT", -620, -1700)
+    links.new(rise_inches.outputs[0], riser_height.inputs[0])
+    links.new(thickness_inches.outputs[0], riser_height.inputs[1])
+    riser_size = nodes.new("ShaderNodeCombineXYZ")
+    riser_size.location = (-400, -1780)
+    links.new(group_in.outputs["Width"], riser_size.inputs["X"])
+    links.new(riser_thickness.outputs[0], riser_size.inputs["Y"])
+    links.new(riser_height.outputs[0], riser_size.inputs["Z"])
+    riser_cube = nodes.new("GeometryNodeMeshCube")
+    riser_cube.location = (-180, -1780)
+    links.new(riser_size.outputs["Vector"], riser_cube.inputs["Size"])
+    riser_start = nodes.new("ShaderNodeCombineXYZ")
+    riser_start.location = (-180, -1900)
+    links.new(half_run.outputs[0], riser_start.inputs["Y"])
+    links.new(half_rise.outputs[0], riser_start.inputs["Z"])
+    riser_points = nodes.new("GeometryNodeMeshLine")
+    riser_points.mode = "OFFSET"
+    riser_points.location = (40, -1830)
+    links.new(count_minus_one.outputs[0], riser_points.inputs["Count"])
+    links.new(riser_start.outputs["Vector"], riser_points.inputs["Start Location"])
+    links.new(step_offset.outputs["Vector"], riser_points.inputs["Offset"])
+    riser_instances = nodes.new("GeometryNodeInstanceOnPoints")
+    riser_instances.location = (270, -1830)
+    links.new(riser_points.outputs["Mesh"], riser_instances.inputs["Points"])
+    links.new(riser_cube.outputs["Mesh"], riser_instances.inputs["Instance"])
+    riser_switch = geometry_switch("Riser Boards On Off", "Riser Boards", riser_instances.outputs["Instances"], 500, -1830)
 
     final_join = nodes.new("GeometryNodeJoinGeometry")
     final_join.name = "Assemble Stair System"
     final_join.location = (1960, 100)
     links.new(realize.outputs["Geometry"], final_join.inputs["Geometry"])
     links.new(railing_switch.outputs["Output"], final_join.inputs["Geometry"])
-    links.new(stringer_switch.outputs["Output"], final_join.inputs["Geometry"])
-    links.new(saw_switch.outputs["Output"], final_join.inputs["Geometry"])
-    links.new(final_join.outputs["Geometry"], group_out.inputs["Geometry"])
+    links.new(stringer_join.outputs["Geometry"], final_join.inputs["Geometry"])
+    links.new(saw_join.outputs["Geometry"], final_join.inputs["Geometry"])
+    links.new(riser_switch.outputs["Output"], final_join.inputs["Geometry"])
 
-    group_out.location = (2180, 100)
+    # Railing posts, sawtooth supports, and riser boards are still un-realized
+    # Instance-on-Points output at this point. Blender's live viewport displays
+    # instances fine without this, but any reader of the actual mesh data
+    # (obj.to_mesh(), exporters, diagnostic tooling) sees them as empty unless
+    # they are realized before becoming the modifier's output geometry.
+    final_realize = nodes.new("GeometryNodeRealizeInstances")
+    final_realize.name = "Final Realize Instances"
+    final_realize.location = (2160, 100)
+    links.new(final_join.outputs["Geometry"], final_realize.inputs["Geometry"])
+    links.new(final_realize.outputs["Geometry"], group_out.inputs["Geometry"])
+
+    group_out.location = (2380, 100)
 
     # Keep the graph readable when opened in the Geometry Nodes editor.
     for node in nodes:

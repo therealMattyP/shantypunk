@@ -1,0 +1,1075 @@
+{
+  "harness_version": 2,
+  "index": 22,
+  "path": "dungeon_Bars.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barcounthorizontal",
+      "user_name": "barcounthorizontal",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 2,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 3,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 6636,
+        "polygons": 6108,
+        "edges": 12558,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 6102.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barcountvertical",
+      "user_name": "barcountvertical",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 7,
+      "forward_links": 9,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 8,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5676,
+        "polygons": 5208,
+        "edges": 10698,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.36924147605896,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.36924147605896,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2382.2509763240814,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barsides",
+      "user_name": "barsides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 6,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 7,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5714,
+        "polygons": 5336,
+        "edges": 10882,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2732.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barthickness",
+      "user_name": "barthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.055958740413188934,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.06994842551648617,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.07014206051826477
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.07014206051826477
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.028056830167770386,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "bulgebulgeside",
+      "user_name": "bulgebulgeside",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": -0.2029999941587448,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": -0.253749992698431,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.056085869669914246
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.05608586594462395
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 5.5555254220962524e-05,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "bulgetop",
+      "user_name": "bulgetop",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0020000000949949026,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.0025000001187436283,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "gridspacinghorizontal",
+      "user_name": "gridspacinghorizontal",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2793999910354614,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0.3492499887943268,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -1.0652124881744385,
+            -1.2472457885742188,
+            -0.05611364543437958
+          ],
+          [
+            1.0652124881744385,
+            1.2472457885742188,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.43306994438171387,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "gridspacingvertical",
+      "user_name": "gridspacingvertical",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.26352500915527344,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.3294062614440918,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.551199197769165,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.551199197769165,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.614891767501831,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "mountradiusmultiplier",
+      "user_name": "mountradiusmultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.2999999523162842,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 1.6249999403953552,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.06819970905780792
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.06819970905780792
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.02417212724685669,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "polygontype",
+      "user_name": "polygontype",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.05611364543437958
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "ringradiusmultiplier",
+      "user_name": "ringradiusmultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.0199999809265137,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 1.274999976158142,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5052,
+        "polygons": 4632,
+        "edges": 9516,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.07014206051826477
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.07014206051826477
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.028056830167770386,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "ringsegments",
+      "user_name": "ringsegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 8,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 9,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5313,
+        "polygons": 4893,
+        "edges": 10038,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.054559770971536636
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.054559770971536636
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1044.0031077489257,
+      "restored": true
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "ringsides",
+      "user_name": "ringsides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 9,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 10,
+      "metrics": {
+        "mesh_count": 17,
+        "vertices": 5284,
+        "polygons": 4864,
+        "edges": 9980,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.054559770971536636
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.054559770971536636
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 928.0031077489257,
+      "restored": true
+    }
+  ],
+  "item_count": 305,
+  "item_types": {
+    "schmNode": 76,
+    "cmMathBasic": 34,
+    "rotation": 31,
+    "scale": 31,
+    "translation": 31,
+    "mesh": 17,
+    "stackOperator": 17,
+    "pmodel.meshmerge": 11,
+    "prim.cylinder.item": 6,
+    "replicator": 6,
+    "effector.clone.item": 5,
+    "pmodel.mirror": 5,
+    "shaderFolder": 5,
+    "groupLocator": 4,
+    "backdropSchm": 3,
+    "mask": 3,
+    "pMod.generator": 3,
+    "advancedMaterial": 2,
+    "cmMath": 2,
+    "pmodel.materialTag.item": 2,
+    "assembly": 1,
+    "cmLogic": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "genInfluence": 1,
+    "locator": 1,
+    "poly.setType.meshop.item": 1,
+    "polyRender": 1,
+    "prim.toroid.item": 1,
+    "scene": 1,
+    "vert.merge.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 17,
+      "vertices": 5052,
+      "polygons": 4632,
+      "edges": 9516,
+      "bounding_box": [
+        [
+          -0.8521699905395508,
+          -1.2437533140182495,
+          -0.05611364543437958
+        ],
+        [
+          0.8521699905395508,
+          1.2437533140182495,
+          0.05611364543437958
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh579",
+        "name": "bars_Output",
+        "vertices": 1878,
+        "polygons": 1824,
+        "edges": 3648,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.05611364543437958
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.05611364543437958
+          ]
+        ]
+      },
+      {
+        "id": "mesh527",
+        "name": "bars_Merged",
+        "vertices": 438,
+        "polygons": 420,
+        "edges": 840,
+        "bounding_box": [
+          [
+            -0.8381999731063843,
+            -1.229783296585083,
+            -0.027979370206594467
+          ],
+          [
+            0.8381999731063843,
+            1.229783296585083,
+            0.027979370206594467
+          ]
+        ]
+      },
+      {
+        "id": "mesh361",
+        "name": "barEndsMerged_Horizontal",
+        "vertices": 72,
+        "polygons": 56,
+        "edges": 124,
+        "bounding_box": [
+          [
+            -0.3036308288574219,
+            -1.229783296585083,
+            -0.027979370206594467
+          ],
+          [
+            0.3036308288574219,
+            1.229783296585083,
+            0.027979370206594467
+          ]
+        ]
+      },
+      {
+        "id": "mesh350",
+        "name": "barsRep_Merged",
+        "vertices": 336,
+        "polygons": 168,
+        "edges": 504,
+        "bounding_box": [
+          [
+            -0.5587999820709229,
+            -1.07606041431427,
+            -0.027979370206594467
+          ],
+          [
+            0.5587999820709229,
+            1.07606041431427,
+            0.027979370206594467
+          ]
+        ]
+      },
+      {
+        "id": "mesh489",
+        "name": "bars_EndsVert_Merged",
+        "vertices": 252,
+        "polygons": 196,
+        "edges": 434,
+        "bounding_box": [
+          [
+            -0.8381999731063843,
+            -0.9503169655799866,
+            -0.024230845272541046
+          ],
+          [
+            0.8381999731063843,
+            0.9503169655799866,
+            0.024230845272541046
+          ]
+        ]
+      },
+      {
+        "id": "mesh499",
+        "name": "mountsVertical_Mesh",
+        "vertices": 336,
+        "polygons": 308,
+        "edges": 616,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -0.9768973588943481,
+            -0.04725014418363571
+          ],
+          [
+            0.8521699905395508,
+            0.9768973588943481,
+            0.04725014418363571
+          ]
+        ]
+      },
+      {
+        "id": "mesh537",
+        "name": "endMounts_merged",
+        "vertices": 432,
+        "polygons": 396,
+        "edges": 792,
+        "bounding_box": [
+          [
+            -0.8521699905395508,
+            -1.2437533140182495,
+            -0.054559770971536636
+          ],
+          [
+            0.8521699905395508,
+            1.2437533140182495,
+            0.054559770971536636
+          ]
+        ]
+      },
+      {
+        "id": "mesh218",
+        "name": "rings",
+        "vertices": 1008,
+        "polygons": 1008,
+        "edges": 2016,
+        "bounding_box": [
+          [
+            -0.30793893337249756,
+            -0.9794154167175293,
+            -0.05611364543437958
+          ],
+          [
+            0.30793893337249756,
+            0.9755976796150208,
+            0.05611364543437958
+          ]
+        ]
+      },
+      {
+        "id": "mesh068",
+        "name": "bars01_Modular",
+        "vertices": 24,
+        "polygons": 12,
+        "edges": 36,
+        "bounding_box": [
+          [
+            -0.2793999910354614,
+            -0.15372292697429657,
+            -0.027979370206594467
+          ],
+          [
+            0.2793999910354614,
+            0.15372292697429657,
+            0.027979370206594467
+          ]
+        ]
+      },
+      {
+        "id": "mesh226",
+        "name": "cylinder_ends_Mesh",
+        "vertices": 18,
+        "polygons": 14,
+        "edges": 31,
+        "bounding_box": [
+          [
+            -0.024230845272541046,
+            0.0,
+            -0.027979370206594467
+          ],
+          [
+            0.024230845272541046,
+            0.15372292697429657,
+            0.027979370206594467
+          ]
+        ]
+      },
+      {
+        "id": "mesh033",
+        "name": "cylinder vertical",
+        "vertices": 12,
+        "polygons": 6,
+        "edges": 18,
+        "bounding_box": [
+          [
+            -0.024230845272541046,
+            -0.15372292697429657,
+            -0.027979370206594467
+          ],
+          [
+            0.024230845272541046,
+            0.15372292697429657,
+            0.027979370206594467
+          ]
+        ]
+      },
+      {
+        "id": "mesh045",
+        "name": "cylinder horizontal",
+        "vertices": 12,
+        "polygons": 6,
+        "edges": 18,
+        "bounding_box": [
+          [
+            -0.2793999910354614,
+            -0.027979370206594467,
+            -0.024230845272541046
+          ],
+          [
+            0.2793999910354614,
+            0.027979370206594467,
+            0.024230845272541046
+          ]
+        ]
+      },
+      {
+        "id": "mesh400",
+        "name": "mount_horizontal",
+        "vertices": 24,
+        "polygons": 22,
+        "edges": 44,
+        "bounding_box": [
+          [
+            0.1257299929857254,
+            -0.054559770971536636,
+            -0.04725014418363571
+          ],
+          [
+            0.15366999804973602,
+            0.054559770971536636,
+            0.04725014418363571
+          ]
+        ]
+      },
+      {
+        "id": "mesh157",
+        "name": "mount_Vertical",
+        "vertices": 24,
+        "polygons": 22,
+        "edges": 44,
+        "bounding_box": [
+          [
+            -0.04725014418363571,
+            0.13975292444229126,
+            -0.054559770971536636
+          ],
+          [
+            0.04725014418363571,
+            0.16769292950630188,
+            0.054559770971536636
+          ]
+        ]
+      },
+      {
+        "id": "mesh208",
+        "name": "endsVertical_Merged",
+        "vertices": 96,
+        "polygons": 88,
+        "edges": 176,
+        "bounding_box": [
+          [
+            -0.32665014266967773,
+            -1.2437533140182495,
+            -0.054559770971536636
+          ],
+          [
+            0.32665014266967773,
+            1.2437533140182495,
+            0.054559770971536636
+          ]
+        ]
+      },
+      {
+        "id": "mesh413",
+        "name": "cylinder_EndHorizontal",
+        "vertices": 18,
+        "polygons": 14,
+        "edges": 31,
+        "bounding_box": [
+          [
+            -0.1396999955177307,
+            -0.027979370206594467,
+            -0.024230845272541046
+          ],
+          [
+            0.1396999955177307,
+            0.027979370206594467,
+            0.024230845272541046
+          ]
+        ]
+      },
+      {
+        "id": "mesh052",
+        "name": "torus",
+        "vertices": 72,
+        "polygons": 72,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.028538957238197327,
+            -0.05707791447639465,
+            -0.05611364543437958
+          ],
+          [
+            0.028538957238197327,
+            0.05326012894511223,
+            0.05611364543437958
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 13,
+  "controls": [
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barcounthorizontal",
+      "user_name": "barcounthorizontal",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 2,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barcountvertical",
+      "user_name": "barcountvertical",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 7,
+      "forward_links": 9,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barsides",
+      "user_name": "barsides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 6,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "barthickness",
+      "user_name": "barthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.055958740413188934,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "bulgebulgeside",
+      "user_name": "bulgebulgeside",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": -0.2029999941587448,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "bulgetop",
+      "user_name": "bulgetop",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0020000000949949026,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "gridspacinghorizontal",
+      "user_name": "gridspacinghorizontal",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2793999910354614,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "gridspacingvertical",
+      "user_name": "gridspacingvertical",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.26352500915527344,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "mountradiusmultiplier",
+      "user_name": "mountradiusmultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.2999999523162842,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "polygontype",
+      "user_name": "polygontype",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "ringradiusmultiplier",
+      "user_name": "ringradiusmultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.0199999809265137,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "ringsegments",
+      "user_name": "ringsegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 8,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator040",
+      "item_name": "Window Bars Controller",
+      "item_type": "locator",
+      "channel": "ringsides",
+      "user_name": "ringsides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 9,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\dungeon_Bars\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 920
+  },
+  "responsive_control_count": 11,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator040",
+    "item_name": "Window Bars Controller",
+    "item_type": "locator",
+    "channel": "barcounthorizontal",
+    "user_name": "barcounthorizontal",
+    "channel_type": 1,
+    "storage_type": "integer",
+    "eval_type": "integer",
+    "original": 2,
+    "forward_links": 3,
+    "reverse_links": 0,
+    "index": 1,
+    "variant": 3,
+    "responded": true,
+    "response_score": 6102.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\dungeon_Bars\\variant_v2__Window_Bars_Controller__barcounthorizontal.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1694
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.734
+}

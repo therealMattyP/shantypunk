@@ -1,0 +1,29 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Balcony_01\variant_v2__balcony__RailingSpacing1.obj
+# Units	meters
+
+o Balcony_01.lxp (mesh)
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o balcony_StartCube
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o balconyRailingPath
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o rail_Bottom
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o railMerge
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o balusterRep_Merged
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o balusterUnit
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o railings_Merged
+mtllib variant_v2__balcony__RailingSpacing1.mtl
+
+o balconyMerged
+mtllib variant_v2__balcony__RailingSpacing1.mtl

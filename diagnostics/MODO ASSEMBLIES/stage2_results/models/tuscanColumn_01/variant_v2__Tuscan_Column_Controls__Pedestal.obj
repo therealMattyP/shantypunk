@@ -1,0 +1,71 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\tuscanColumn_01\variant_v2__Tuscan_Column_Controls__Pedestal.obj
+# Units	meters
+
+o TuscanColumn_Out
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o cavetto
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o ovolo
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o CavettoCurve
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Ovolo
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o CymaRectaCurve
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Tuscan_Column_MergeFinal
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Base_torus
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Abacus
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Echinus
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Necking
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Shaft
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Pedestal
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Base_Plinth
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Frieze
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o bedMould
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o taenia_AssemblyOutput
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Architrave
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Corona_3
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Corona_Out
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o Corona_2
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o cymaRecta_Assembly
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl
+
+o cyma_Recta
+mtllib variant_v2__Tuscan_Column_Controls__Pedestal.mtl

@@ -1,0 +1,682 @@
+{
+  "harness_version": 2,
+  "index": 19,
+  "path": "CurvesToBooks.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "BookHeight",
+      "user_name": "BookHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.1968500018119812,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.2460625022649765,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "BookWidth",
+      "user_name": "BookWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.11800000071525574,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.14750000089406967,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "DeleteRandomBooks",
+      "user_name": "DeleteRandomBooks",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "DeleteRandomSeed",
+      "user_name": "DeleteRandomSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterBookHeightRange",
+      "user_name": "JitterBookHeightRange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.019050000235438347,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.023812500294297934,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterBookHeightSeed",
+      "user_name": "JitterBookHeightSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 389,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 390,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterBookOffsetDepth",
+      "user_name": "JitterBookOffsetDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0.04762500058859587,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterRange",
+      "user_name": "JitterRange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.019999999552965164,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.024999999441206455,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "PointWidth",
+      "user_name": "PointWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05649999901652336,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.0706249987706542,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "CurvestoBooks",
+      "item_name": "Curves to Books",
+      "item_type": "assembly",
+      "channel": "ValueA",
+      "user_name": "ValueA",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            0.0,
+            30.479999542236328
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 133,
+  "item_types": {
+    "schmNode": 45,
+    "translation": 10,
+    "rotation": 7,
+    "scale": 7,
+    "mesh": 5,
+    "shaderFolder": 5,
+    "mask": 4,
+    "stackOperator": 4,
+    "locator": 3,
+    "previous.selop": 3,
+    "shSelectByNormal.item": 3,
+    "xfrm.jitter.item": 3,
+    "advancedMaterial": 2,
+    "backdropSchm": 2,
+    "cmMathBasic": 2,
+    "curve.sweep": 2,
+    "groupLocator": 2,
+    "index.selop.item": 2,
+    "pmodel.materialTag.item": 2,
+    "pmodel.meshmerge": 2,
+    "assembly": 1,
+    "convert.selop.item": 1,
+    "cRebuild.mOp": 1,
+    "delete.meshop.item": 1,
+    "edge.chamfer.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "genInfluence": 1,
+    "pmodel.mergePolygons.item": 1,
+    "pmodel.splitEdges.item": 1,
+    "poly.bevel.item": 1,
+    "poly.extrude.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shSelectByRandom.item": 1,
+    "shSelectEdgeByAxis.item": 1,
+    "shSelectVertexByEdgeCount.item": 1,
+    "variationTexture": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 5,
+      "vertices": 4,
+      "polygons": 1,
+      "edges": 4,
+      "bounding_box": [
+        [
+          -45.720001220703125,
+          -15.239999771118164,
+          -45.720001220703125
+        ],
+        [
+          45.720001220703125,
+          0.0,
+          30.479999542236328
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh069",
+        "name": "CurvesToBooks.lxp (mesh)",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Curves_In",
+        "name": "Curves_In",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Books_Mesh",
+        "name": "Books_Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "AlignmentMesh",
+        "name": "Alignment Mesh",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -45.720001220703125,
+            -15.239999771118164,
+            -45.720001220703125
+          ],
+          [
+            45.720001220703125,
+            -15.239999771118164,
+            30.479999542236328
+          ]
+        ]
+      },
+      {
+        "id": "mesh241",
+        "name": "Curves Rebuilt",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 10,
+  "controls": [
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "BookHeight",
+      "user_name": "BookHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.1968500018119812,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "BookWidth",
+      "user_name": "BookWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.11800000071525574,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "DeleteRandomBooks",
+      "user_name": "DeleteRandomBooks",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "DeleteRandomSeed",
+      "user_name": "DeleteRandomSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterBookHeightRange",
+      "user_name": "JitterBookHeightRange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.019050000235438347,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterBookHeightSeed",
+      "user_name": "JitterBookHeightSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 389,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterBookOffsetDepth",
+      "user_name": "JitterBookOffsetDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "JitterRange",
+      "user_name": "JitterRange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.019999999552965164,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurveBookGenerator",
+      "item_name": "Curve Book Generator",
+      "item_type": "locator",
+      "channel": "PointWidth",
+      "user_name": "PointWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05649999901652336,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "CurvestoBooks",
+      "item_name": "Curves to Books",
+      "item_type": "assembly",
+      "channel": "ValueA",
+      "user_name": "ValueA",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\CurvesToBooks\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 556
+  },
+  "responsive_control_count": 0,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "variant_export": {
+    "status": "skipped",
+    "reason": "No tested control changed aggregate mesh metrics."
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.318
+}

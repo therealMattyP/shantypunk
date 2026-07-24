@@ -1,0 +1,2576 @@
+{
+  "harness_version": 2,
+  "index": 29,
+  "path": "mpStairs_UV.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterleft",
+      "user_name": "bannisterleft",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 7869,
+        "polygons": 7207,
+        "edges": 14601,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.521327018737793,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 19697.02627849579,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterright",
+      "user_name": "bannisterright",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 7869,
+        "polygons": 7207,
+        "edges": 14601,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.521327018737793,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 19697.02627849579,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterthicknessY",
+      "user_name": "bannisterthicknessY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.06350000202655792,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.0793750025331974,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.10477449744939804,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.007937498390674591,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterwidth",
+      "user_name": "bannisterwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.14922499656677246,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.18653124570846558,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bendangle",
+      "user_name": "bendangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.5707963705062866,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 1.9634954631328583,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bendradius",
+      "user_name": "bendradius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 3.714750051498413,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 4.643437564373016,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deleteback",
+      "user_name": "deleteback",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2273,
+        "edges": 4783,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 135.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deletebottom",
+      "user_name": "deletebottom",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2273,
+        "edges": 4783,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 135.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deleteleft",
+      "user_name": "deleteleft",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2096,
+        "polygons": 1514,
+        "edges": 3331,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3039.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deleteright",
+      "user_name": "deleteright",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2096,
+        "polygons": 1514,
+        "edges": 3331,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3039.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "enablebend",
+      "user_name": "enablebend",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "massingsliceamount",
+      "user_name": "massingsliceamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 3065,
+        "polygons": 2618,
+        "edges": 5401,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1104.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "openstairthickness",
+      "user_name": "openstairthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05079999938607216,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.0634999992325902,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "rise",
+      "user_name": "rise",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15716250240802765,
+      "forward_links": 26,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.19645312801003456,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            5.398733139038086,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.9036846160888672,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "run",
+      "user_name": "run",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.23177500069141388,
+      "forward_links": 20,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0.28971875086426735,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothcenter",
+      "user_name": "sawtoothcenter",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 3074,
+        "polygons": 2576,
+        "edges": 5363,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1033.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothendoffset",
+      "user_name": "sawtoothendoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01587500050663948,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 0.01984375063329935,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothfrontoffset",
+      "user_name": "sawtoothfrontoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03175000101327896,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 0.0396875012665987,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothleft",
+      "user_name": "sawtoothleft",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 3074,
+        "polygons": 2576,
+        "edges": 5363,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1033.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothoffset",
+      "user_name": "sawtoothoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.48260000348091125,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 20,
+      "variant": -0.6032500043511391,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothright",
+      "user_name": "sawtoothright",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 21,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 3074,
+        "polygons": 2576,
+        "edges": 5363,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1033.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtooththickness",
+      "user_name": "sawtooththickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 22,
+      "variant": 0.09525000117719173,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "slabbacksidepush",
+      "user_name": "slabbacksidepush",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 23,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "slabsliceamount",
+      "user_name": "slabsliceamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 4,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 24,
+      "variant": 5,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stairamount",
+      "user_name": "stairamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 23,
+      "forward_links": 14,
+      "reverse_links": 0,
+      "index": 25,
+      "variant": 24,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2971,
+        "polygons": 2506,
+        "edges": 5182,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.6522111892700195,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 679.1571626663208,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stairtype",
+      "user_name": "stairtype",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 26,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2881,
+        "polygons": 2089,
+        "edges": 4530,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 664.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stonesidesoffon",
+      "user_name": "stonesidesoffon",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 27,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 9137,
+        "polygons": 8966,
+        "edges": 17809,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 25932.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stonestepschamferoffset",
+      "user_name": "stonestepschamferoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 28,
+      "variant": 0.0317499996162951,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stonestepsplitnumber",
+      "user_name": "stonestepsplitnumber",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 7,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 29,
+      "variant": 8,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stringersliceamount",
+      "user_name": "stringersliceamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 12,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 30,
+      "variant": 13,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "StringersOffOn",
+      "user_name": "StringersOffOn",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 31,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 3085,
+        "polygons": 2626,
+        "edges": 5419,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1150.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stringerthickness",
+      "user_name": "stringerthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08017002046108246,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 32,
+      "variant": 0.10021252557635307,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "width",
+      "user_name": "width",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.549525022506714,
+      "forward_links": 8,
+      "reverse_links": 0,
+      "index": 33,
+      "variant": 3.1869062781333923,
+      "metrics": {
+        "mesh_count": 43,
+        "vertices": 2789,
+        "polygons": 2342,
+        "edges": 4849,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            -0.09683699905872345,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            4.495048522949219,
+            8.077199935913086
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 977,
+  "item_types": {
+    "schmNode": 292,
+    "translation": 89,
+    "rotation": 88,
+    "scale": 88,
+    "cmMathBasic": 85,
+    "mesh": 43,
+    "stackOperator": 37,
+    "cmLogic": 26,
+    "locator": 24,
+    "pmodel.meshmerge": 23,
+    "groupLocator": 15,
+    "pmodel.createPolygons": 13,
+    "delete.meshop.item": 12,
+    "effector.clone.item": 10,
+    "polyop.selop": 9,
+    "backdropSchm": 8,
+    "cmLocatorsToArray": 8,
+    "pmodel.linear": 8,
+    "poly.julienne.item": 8,
+    "poly.smshift.item": 8,
+    "genInfluence": 7,
+    "prim.cube.item": 7,
+    "pmodel.createVertex": 6,
+    "mask": 5,
+    "shaderFolder": 5,
+    "advancedMaterial": 4,
+    "cmParticlesToArray": 4,
+    "replicator": 4,
+    "curveBoolean.meshop.item": 3,
+    "pmodel.invertPolys.item": 3,
+    "curve.sweep": 2,
+    "edge.bevel.item": 2,
+    "index.selop.item": 2,
+    "pmodel.splitEdges.item": 2,
+    "poly.setType.meshop.item": 2,
+    "previous.selop": 2,
+    "surfaceConstraint.meshop.item": 2,
+    "assembly": 1,
+    "cmMeshInfo": 1,
+    "curveWinding.meshop.item": 1,
+    "deform.bend": 1,
+    "edge.chamfer.item": 1,
+    "effector.sweep.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "Expression": 1,
+    "imageMap": 1,
+    "noteSchm": 1,
+    "pattern.selop.item": 1,
+    "pmodel.mergePolygons.item": 1,
+    "poly.knife.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shSelectVertexByEdgeCount.item": 1,
+    "txtrLocator": 1,
+    "vert.merge.item": 1,
+    "videoStill": 1,
+    "xfrm.push.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 43,
+      "vertices": 2789,
+      "polygons": 2342,
+      "edges": 4849,
+      "bounding_box": [
+        [
+          -2.3875999450683594,
+          -0.09683699905872345,
+          -1.854200005531311
+        ],
+        [
+          7.594600200653076,
+          4.495048522949219,
+          8.077199935913086
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh028",
+        "name": "mpStairs",
+        "vertices": 646,
+        "polygons": 644,
+        "edges": 1288,
+        "bounding_box": [
+          [
+            -1.274762511253357,
+            0.0,
+            0.0
+          ],
+          [
+            1.274762511253357,
+            3.6147375106811523,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "Bend_Merge",
+        "name": "Bend_Merge",
+        "vertices": 646,
+        "polygons": 644,
+        "edges": 1288,
+        "bounding_box": [
+          [
+            -1.274762511253357,
+            0.0,
+            0.0
+          ],
+          [
+            1.274762511253357,
+            3.6147375106811523,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "massing",
+        "name": "massing",
+        "vertices": 646,
+        "polygons": 644,
+        "edges": 1288,
+        "bounding_box": [
+          [
+            -1.274762511253357,
+            0.0,
+            0.0
+          ],
+          [
+            1.274762511253357,
+            3.6147375106811523,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "stringer_Left",
+        "name": "stringer_Left",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "L123",
+        "name": "L123",
+        "vertices": 3,
+        "polygons": 1,
+        "edges": 2,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.6147375106811523,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "L34",
+        "name": "L34",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.15716250240802765,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "L45",
+        "name": "L45",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.15716250240802765,
+            0.0
+          ],
+          [
+            0.0,
+            0.15716250240802765,
+            0.23177500069141388
+          ]
+        ]
+      },
+      {
+        "id": "L345_Merged",
+        "name": "L345_Merged",
+        "vertices": 92,
+        "polygons": 46,
+        "edges": 46,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.6147375106811523,
+            5.330825328826904
+          ]
+        ]
+      },
+      {
+        "id": "LCurves_Merged",
+        "name": "LCurves_Merged",
+        "vertices": 48,
+        "polygons": 1,
+        "edges": 48,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.6147375106811523,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "stairSlab_Replicator_Merged",
+        "name": "stairSlab_Replicator_Merged",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "stair_Modular01",
+        "name": "stair_Modular01",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -1.274762511253357,
+            0.0,
+            -0.11588750034570694
+          ],
+          [
+            1.274762511253357,
+            0.15716250240802765,
+            0.11588750034570694
+          ]
+        ]
+      },
+      {
+        "id": "replicatorPolys",
+        "name": "replicatorPolys",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "baluster_Spiral",
+        "name": "baluster_Spiral",
+        "vertices": 212,
+        "polygons": 204,
+        "edges": 408,
+        "bounding_box": [
+          [
+            -0.05079999938607216,
+            -0.007397099398076534,
+            -0.05079999938607216
+          ],
+          [
+            0.05079999938607216,
+            0.8076246976852417,
+            0.05079999938607216
+          ]
+        ]
+      },
+      {
+        "id": "baluster_Classical",
+        "name": "baluster_Classical",
+        "vertices": 58,
+        "polygons": 1,
+        "edges": 57,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.10334624350070953,
+            0.6696075201034546,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bannister_Left",
+        "name": "bannister_Left",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bannister_Right",
+        "name": "bannister_Right",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "balustrade_Verts_bottomLeft",
+        "name": "balustrade_Verts_bottomLeft",
+        "vertices": 11,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            1.1731624603271484,
+            0.3143250048160553,
+            0.34766244888305664
+          ],
+          [
+            1.1731624603271484,
+            3.4575750827789307,
+            4.9831624031066895
+          ]
+        ]
+      },
+      {
+        "id": "balustrade_Verts_TopR",
+        "name": "balustrade_Verts_TopR",
+        "vertices": 23,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            -1.1731624603271484,
+            1.037473440170288,
+            0.11588752269744873
+          ],
+          [
+            -1.1731624603271484,
+            4.495048522949219,
+            5.214937686920166
+          ]
+        ]
+      },
+      {
+        "id": "balustrade_Verts_TopL",
+        "name": "balustrade_Verts_TopL",
+        "vertices": 23,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            1.1731624603271484,
+            1.037473440170288,
+            0.11588752269744873
+          ],
+          [
+            1.1731624603271484,
+            4.495048522949219,
+            5.214937686920166
+          ]
+        ]
+      },
+      {
+        "id": "balustrade_Verts_Merged",
+        "name": "balustrade_Verts_Merged",
+        "vertices": 23,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            1.1731624603271484,
+            1.037473440170288,
+            0.11588752269744873
+          ],
+          [
+            1.1731624603271484,
+            4.495048522949219,
+            5.214937686920166
+          ]
+        ]
+      },
+      {
+        "id": "bentBannisterPolys",
+        "name": "bentBannisterPolys",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bannister_PathL",
+        "name": "bannister_PathL",
+        "vertices": 23,
+        "polygons": 1,
+        "edges": 22,
+        "bounding_box": [
+          [
+            1.1731624603271484,
+            1.037473440170288,
+            0.11588752269744873
+          ],
+          [
+            1.1731624603271484,
+            4.495048522949219,
+            5.214937686920166
+          ]
+        ]
+      },
+      {
+        "id": "bannister_PathR",
+        "name": "bannister_PathR",
+        "vertices": 23,
+        "polygons": 1,
+        "edges": 22,
+        "bounding_box": [
+          [
+            -1.1731624603271484,
+            1.037473440170288,
+            0.11588752269744873
+          ],
+          [
+            -1.1731624603271484,
+            4.495048522949219,
+            5.214937686920166
+          ]
+        ]
+      },
+      {
+        "id": "bannister_Profile",
+        "name": "bannister_Profile",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            0.011113502085208893,
+            -0.09683699905872345,
+            0.0
+          ],
+          [
+            0.16033849120140076,
+            -0.03333699703216553,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "alignmentMesh",
+        "name": "alignmentMesh",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -2.3875999450683594,
+            0.0,
+            -1.854200005531311
+          ],
+          [
+            7.594600200653076,
+            0.0,
+            8.077199935913086
+          ]
+        ]
+      },
+      {
+        "id": "bannister_AlignmentPoly",
+        "name": "bannister_AlignmentPoly",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.06750000268220901,
+            0.0,
+            -0.06750000268220901
+          ],
+          [
+            0.06750000268220901,
+            0.0,
+            0.06750000268220901
+          ]
+        ]
+      },
+      {
+        "id": "balustrades_RepVertsMerged",
+        "name": "balustrades_RepVertsMerged",
+        "vertices": 22,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            -1.1731629371643066,
+            0.3143250048160553,
+            0.34766244888305664
+          ],
+          [
+            1.1731624603271484,
+            3.4575750827789307,
+            4.9831624031066895
+          ]
+        ]
+      },
+      {
+        "id": "balustradesMerged",
+        "name": "balustradesMerged",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bannistersMerged_Constraint",
+        "name": "bannistersMerged_Constraint",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bannister_Verts_Bottom_Right",
+        "name": "bannister_Verts_Bottom_Right",
+        "vertices": 11,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            -1.1731629371643066,
+            0.3143250048160553,
+            0.34766244888305664
+          ],
+          [
+            -1.1731624603271484,
+            3.4575750827789307,
+            4.9831624031066895
+          ]
+        ]
+      },
+      {
+        "id": "mp_StairMaster01lxpmesh",
+        "name": "mp_StairMaster01.lxp (mesh) (2)",
+        "vertices": 11,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            1.1731624603271484,
+            0.3143250048160553,
+            0.34766244888305664
+          ],
+          [
+            1.1731624603271484,
+            3.4575750827789307,
+            4.9831624031066895
+          ]
+        ]
+      },
+      {
+        "id": "stringer_Right",
+        "name": "stringer_Right",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "stringerB_Line_",
+        "name": "stringerB_Line_",
+        "vertices": 46,
+        "polygons": 23,
+        "edges": 45,
+        "bounding_box": [
+          [
+            0.0,
+            0.10636250674724579,
+            0.0
+          ],
+          [
+            0.0,
+            3.5639376640319824,
+            5.330825328826904
+          ]
+        ]
+      },
+      {
+        "id": "stringerEnd01",
+        "name": "stringerEnd01",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            3.4758312702178955,
+            5.330824851989746
+          ],
+          [
+            0.0,
+            3.6147375106811523,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "stringerB_LineBottom",
+        "name": "stringerB_LineBottom",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.1476375013589859
+          ],
+          [
+            0.0,
+            3.4758312702178955,
+            5.330824851989746
+          ]
+        ]
+      },
+      {
+        "id": "stringerB_Sliced",
+        "name": "stringerB_Sliced",
+        "vertices": 142,
+        "polygons": 117,
+        "edges": 257,
+        "bounding_box": [
+          [
+            -0.038100000470876694,
+            0.0,
+            0.0
+          ],
+          [
+            0.038100000470876694,
+            3.5639376640319824,
+            5.330825328826904
+          ]
+        ]
+      },
+      {
+        "id": "stringerB_Lines_Merged",
+        "name": "stringerB_Lines_Merged",
+        "vertices": 49,
+        "polygons": 1,
+        "edges": 48,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.5639376640319824,
+            5.330825328826904
+          ]
+        ]
+      },
+      {
+        "id": "stirngerB_Edge_BottomFront",
+        "name": "stirngerB_Edge_BottomFront",
+        "vertices": 3,
+        "polygons": 1,
+        "edges": 2,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.10636250674724579,
+            0.1476375013589859
+          ]
+        ]
+      },
+      {
+        "id": "runnerB_Verts",
+        "name": "runnerB_Verts",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh575",
+        "name": "stoneMassing_Sides",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh608",
+        "name": "stoneStep01",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh639",
+        "name": "stoneStep02",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh003",
+        "name": "stoneStep03",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 33,
+  "controls": [
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterleft",
+      "user_name": "bannisterleft",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterright",
+      "user_name": "bannisterright",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterthicknessY",
+      "user_name": "bannisterthicknessY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.06350000202655792,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bannisterwidth",
+      "user_name": "bannisterwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.14922499656677246,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bendangle",
+      "user_name": "bendangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.5707963705062866,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "bendradius",
+      "user_name": "bendradius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 3.714750051498413,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deleteback",
+      "user_name": "deleteback",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deletebottom",
+      "user_name": "deletebottom",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deleteleft",
+      "user_name": "deleteleft",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "deleteright",
+      "user_name": "deleteright",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "enablebend",
+      "user_name": "enablebend",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "massingsliceamount",
+      "user_name": "massingsliceamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "openstairthickness",
+      "user_name": "openstairthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05079999938607216,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "rise",
+      "user_name": "rise",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15716250240802765,
+      "forward_links": 26,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "run",
+      "user_name": "run",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.23177500069141388,
+      "forward_links": 20,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothcenter",
+      "user_name": "sawtoothcenter",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothendoffset",
+      "user_name": "sawtoothendoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01587500050663948,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothfrontoffset",
+      "user_name": "sawtoothfrontoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03175000101327896,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothleft",
+      "user_name": "sawtoothleft",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothoffset",
+      "user_name": "sawtoothoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.48260000348091125,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtoothright",
+      "user_name": "sawtoothright",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "sawtooththickness",
+      "user_name": "sawtooththickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "slabbacksidepush",
+      "user_name": "slabbacksidepush",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "slabsliceamount",
+      "user_name": "slabsliceamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 4,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stairamount",
+      "user_name": "stairamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 23,
+      "forward_links": 14,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stairtype",
+      "user_name": "stairtype",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stonesidesoffon",
+      "user_name": "stonesidesoffon",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stonestepschamferoffset",
+      "user_name": "stonestepschamferoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stonestepsplitnumber",
+      "user_name": "stonestepsplitnumber",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 7,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stringersliceamount",
+      "user_name": "stringersliceamount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 12,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "StringersOffOn",
+      "user_name": "StringersOffOn",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "stringerthickness",
+      "user_name": "stringerthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08017002046108246,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stair_Controller",
+      "item_name": "Stair_Controller",
+      "item_type": "locator",
+      "channel": "width",
+      "user_name": "width",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.549525022506714,
+      "forward_links": 8,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\mpStairs_UV\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 25246
+  },
+  "responsive_control_count": 16,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "Stair_Controller",
+    "item_name": "Stair_Controller",
+    "item_type": "locator",
+    "channel": "stonesidesoffon",
+    "user_name": "stonesidesoffon",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 0,
+    "forward_links": 2,
+    "reverse_links": 0,
+    "index": 27,
+    "variant": 1,
+    "responded": true,
+    "response_score": 25932.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\mpStairs_UV\\variant_v2__Stair_Controller__stonesidesoffon.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 26742
+  },
+  "close_error": null,
+  "elapsed_seconds": 2.207
+}

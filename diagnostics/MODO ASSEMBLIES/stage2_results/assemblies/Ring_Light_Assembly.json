@@ -1,0 +1,1021 @@
+{
+  "harness_version": 2,
+  "index": 33,
+  "path": "Ring Light Assembly.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "ChamferSegments",
+      "user_name": "ChamferSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 3,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 4,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "EdgeChamfer",
+      "user_name": "EdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.003968749952036887,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "MountDiameter",
+      "user_name": "MountDiameter",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.19050000235438347,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "MountThickness",
+      "user_name": "MountThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.04762500058859587,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "MountVisible",
+      "user_name": "MountVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4428,
+        "polygons": 4157,
+        "edges": 8556,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 292.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "CrystalCount",
+      "user_name": "CrystalCount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "Diameter",
+      "user_name": "Diameter",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.8127999901771545,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1.0159999877214432,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.5185322761535645,
+            -0.8232187032699585,
+            -0.5283498167991638
+          ],
+          [
+            0.5185322761535645,
+            0.00317499996162951,
+            0.5283498167991638
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.4485330581665039,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "EdgeChamfer",
+      "user_name": "EdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.003968749952036887,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.4209602177143097,
+            -0.7702990174293518,
+            -0.42764461040496826
+          ],
+          [
+            0.4209602177143097,
+            0.00317499996162951,
+            0.42764461040496826
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.000941157341003418,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "MountRadius",
+      "user_name": "MountRadius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.0317499996162951,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "RingSegments",
+      "user_name": "RingSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 48,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 49,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4556,
+        "polygons": 4241,
+        "edges": 8764,
+        "bounding_box": [
+          [
+            -0.4210657477378845,
+            -0.7709071040153503,
+            -0.4277530014514923
+          ],
+          [
+            0.4215991199016571,
+            0.00317499996162951,
+            0.42774975299835205
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 128.0008482336998,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "Thickness",
+      "user_name": "Thickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 0.04762500058859587,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42573782801628113,
+            -0.7730622291564941,
+            -0.4324685037136078
+          ],
+          [
+            0.42573782801628113,
+            0.00317499996162951,
+            0.4324685037136078
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.02102506160736084,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "Width",
+      "user_name": "Width",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.1269999984651804,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.4247598946094513,
+            -0.7814508676528931,
+            -0.42948734760284424
+          ],
+          [
+            0.4247598946094513,
+            0.00317499996162951,
+            0.42948734760284424
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.021495521068572998,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "WireThickness",
+      "user_name": "WireThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.003968749952036887,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.42117416858673096,
+            0.00317499996162951,
+            0.4277530014514923
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "YRotate",
+      "user_name": "YRotate",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.2618730068206787,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 1.5773412585258484,
+      "metrics": {
+        "mesh_count": 11,
+        "vertices": 4524,
+        "polygons": 4209,
+        "edges": 8700,
+        "bounding_box": [
+          [
+            -0.4216180741786957,
+            -0.7710425853729248,
+            -0.4214089810848236
+          ],
+          [
+            0.4216180741786957,
+            0.00317499996162951,
+            0.4214089810848236
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.01402294635772705,
+      "restored": true
+    }
+  ],
+  "item_count": 236,
+  "item_types": {
+    "schmNode": 67,
+    "rotation": 23,
+    "scale": 23,
+    "translation": 23,
+    "cmMathBasic": 11,
+    "mesh": 11,
+    "stackOperator": 11,
+    "backdropSchm": 5,
+    "prim.cylinder.item": 5,
+    "shaderFolder": 5,
+    "mask": 4,
+    "advancedMaterial": 3,
+    "groupLocator": 3,
+    "locator": 3,
+    "pmodel.materialTag.item": 3,
+    "replicator": 3,
+    "cmParticlesToArray": 2,
+    "edge.chamfer.item": 2,
+    "pmodel.edgeToCurve.item": 2,
+    "pmodel.meshmerge": 2,
+    "poly.smshift.item": 2,
+    "previous.selop": 2,
+    "shSelectEdgeByAxis.item": 2,
+    "assembly": 1,
+    "boundaryedges.selop.item": 1,
+    "cmArrayBlend": 1,
+    "cRebuild.mOp": 1,
+    "curve.sweep": 1,
+    "curvePtGen": 1,
+    "delete.meshop.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "genInfluence": 1,
+    "index.selop.item": 1,
+    "pMod.generator": 1,
+    "pMod.lookat": 1,
+    "pmodel.createPolygons": 1,
+    "poly.loopSlice.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "scene": 1,
+    "selectionstack.selop": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 11,
+      "vertices": 4524,
+      "polygons": 4209,
+      "edges": 8700,
+      "bounding_box": [
+        [
+          -0.42117416858673096,
+          -0.7705954909324646,
+          -0.4277530014514923
+        ],
+        [
+          0.42117416858673096,
+          0.00317499996162951,
+          0.4277530014514923
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh159",
+        "name": "Wire Shape",
+        "vertices": 24,
+        "polygons": 1,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -0.00317499996162951,
+            0.0,
+            -0.00317499996162951
+          ],
+          [
+            0.00317499996162951,
+            0.0,
+            0.00317499996162951
+          ]
+        ]
+      },
+      {
+        "id": "mesh149",
+        "name": "Mount Wire Sweep",
+        "vertices": 1248,
+        "polygons": 1152,
+        "edges": 2400,
+        "bounding_box": [
+          [
+            -0.38829734921455383,
+            -0.6729689836502075,
+            -0.3090648055076599
+          ],
+          [
+            0.35957109928131104,
+            -0.03554323688149452,
+            0.35406720638275146
+          ]
+        ]
+      },
+      {
+        "id": "mesh204",
+        "name": "Mount Ring Curve",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.37502074241638184,
+            -0.6714296936988831,
+            -0.40932467579841614
+          ],
+          [
+            0.32414519786834717,
+            -0.2577272653579712,
+            0.39544984698295593
+          ]
+        ]
+      },
+      {
+        "id": "mesh138",
+        "name": "Mount Curves",
+        "vertices": 8,
+        "polygons": 4,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.38575249910354614,
+            -0.6714296936988831,
+            -0.3070012927055359
+          ],
+          [
+            0.35706663131713867,
+            -0.038100000470876694,
+            0.3512500524520874
+          ]
+        ]
+      },
+      {
+        "id": "mesh033",
+        "name": "Ring Cylinder Mesh",
+        "vertices": 768,
+        "polygons": 768,
+        "edges": 1536,
+        "bounding_box": [
+          [
+            -0.3924749493598938,
+            -0.7705954909324646,
+            -0.4277530014514923
+          ],
+          [
+            0.3924749493598938,
+            -0.24540454149246216,
+            0.4277530014514923
+          ]
+        ]
+      },
+      {
+        "id": "mesh098",
+        "name": "Wire Mount Cube",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.00317499996162951,
+            -0.00317499996162951,
+            -0.00317499996162951
+          ],
+          [
+            0.00317499996162951,
+            0.00317499996162951,
+            0.00317499996162951
+          ]
+        ]
+      },
+      {
+        "id": "mesh059",
+        "name": "Mount",
+        "vertices": 48,
+        "polygons": 26,
+        "edges": 72,
+        "bounding_box": [
+          [
+            -0.07620000094175339,
+            -0.038100000470876694,
+            -0.07620000094175339
+          ],
+          [
+            0.07620000094175339,
+            0.0,
+            0.07620000094175339
+          ]
+        ]
+      },
+      {
+        "id": "mesh018",
+        "name": "Inner Light Mesh",
+        "vertices": 128,
+        "polygons": 128,
+        "edges": 256,
+        "bounding_box": [
+          [
+            -0.3836744725704193,
+            -0.7449375987052917,
+            -0.3668263554573059
+          ],
+          [
+            0.3836744725704193,
+            -0.271062433719635,
+            0.3668263554573059
+          ]
+        ]
+      },
+      {
+        "id": "mesh114",
+        "name": "Pendant Light Output",
+        "vertices": 2256,
+        "polygons": 2122,
+        "edges": 4360,
+        "bounding_box": [
+          [
+            -0.42117416858673096,
+            -0.7705954909324646,
+            -0.40336331725120544
+          ],
+          [
+            0.42117416858673096,
+            0.0,
+            0.40336331725120544
+          ]
+        ]
+      },
+      {
+        "id": "mesh197",
+        "name": "Crystal Curve",
+        "vertices": 32,
+        "polygons": 1,
+        "edges": 32,
+        "bounding_box": [
+          [
+            -0.371590256690979,
+            -0.708354115486145,
+            -0.34818610548973083
+          ],
+          [
+            0.371590256690979,
+            -0.30764591693878174,
+            0.34818610548973083
+          ]
+        ]
+      },
+      {
+        "id": "mesh249",
+        "name": "Crystal Merge In",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 14,
+  "controls": [
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "ChamferSegments",
+      "user_name": "ChamferSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 3,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "EdgeChamfer",
+      "user_name": "EdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "MountDiameter",
+      "user_name": "MountDiameter",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "MountThickness",
+      "user_name": "MountThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator069",
+      "item_name": "Mount Controller",
+      "item_type": "locator",
+      "channel": "MountVisible",
+      "user_name": "MountVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "CrystalCount",
+      "user_name": "CrystalCount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "Diameter",
+      "user_name": "Diameter",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.8127999901771545,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "EdgeChamfer",
+      "user_name": "EdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "MountRadius",
+      "user_name": "MountRadius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "RingSegments",
+      "user_name": "RingSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 48,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "Thickness",
+      "user_name": "Thickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "Width",
+      "user_name": "Width",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "WireThickness",
+      "user_name": "WireThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator027",
+      "item_name": "Ring Controller",
+      "item_type": "locator",
+      "channel": "YRotate",
+      "user_name": "YRotate",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.2618730068206787,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Ring_Light_Assembly\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 640
+  },
+  "responsive_control_count": 7,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator069",
+    "item_name": "Mount Controller",
+    "item_type": "locator",
+    "channel": "MountVisible",
+    "user_name": "MountVisible",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 5,
+    "variant": 0,
+    "responded": true,
+    "response_score": 292.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Ring_Light_Assembly\\variant_v2__Mount_Controller__MountVisible.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1012
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.8
+}

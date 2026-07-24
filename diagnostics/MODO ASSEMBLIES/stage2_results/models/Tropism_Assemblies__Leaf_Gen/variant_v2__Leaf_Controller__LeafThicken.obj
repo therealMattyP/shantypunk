@@ -1,0 +1,8 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Tropism_Assemblies__Leaf_Gen\variant_v2__Leaf_Controller__LeafThicken.obj
+# Units	meters
+
+o Leaf Gen.lxp (mesh)
+mtllib variant_v2__Leaf_Controller__LeafThicken.mtl
+
+o Leaf Mesh
+mtllib variant_v2__Leaf_Controller__LeafThicken.mtl

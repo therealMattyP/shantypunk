@@ -1,0 +1,271 @@
+{
+  "harness_version": 2,
+  "index": 44,
+  "path": "Tropism Assemblies\\mpTrunk Gen.lxp",
+  "expected_missing_kit": true,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator001",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "PointSpacing",
+      "user_name": "PointSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.09525000117719173,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 10,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.908050000667572,
+            0.0
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 4.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator001",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TrunkLength",
+      "user_name": "TrunkLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.908050000667572,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 1.135062500834465,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 15,
+        "polygons": 1,
+        "edges": 14,
+        "bounding_box": [
+          [
+            0.0,
+            1.1102230246251565e-15,
+            0.0
+          ],
+          [
+            0.0,
+            1.1350624561309814,
+            0.0
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 6.227012455463411,
+      "restored": true
+    },
+    {
+      "item_id": "locator001",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "Visibility",
+      "user_name": "Visibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 12,
+        "polygons": 1,
+        "edges": 11,
+        "bounding_box": [
+          [
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.908050000667572,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 53,
+  "item_types": {
+    "schmNode": 12,
+    "rotation": 5,
+    "scale": 5,
+    "shaderFolder": 5,
+    "translation": 5,
+    "assembly": 3,
+    "locator": 3,
+    "pmodel.meshmerge": 2,
+    "cmLocatorsToArray": 1,
+    "cmLogic": 1,
+    "cRebuild.mOp": 1,
+    "elbow": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "groupLocator": 1,
+    "mask": 1,
+    "mesh": 1,
+    "pmodel.createPolygons": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "stackOperator": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 1,
+      "vertices": 12,
+      "polygons": 1,
+      "edges": 11,
+      "bounding_box": [
+        [
+          0.0,
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          0.0,
+          0.908050000667572,
+          0.0
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh038",
+        "name": "Trunk Curve Mesh",
+        "vertices": 12,
+        "polygons": 1,
+        "edges": 11,
+        "bounding_box": [
+          [
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.908050000667572,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 3,
+  "controls": [
+    {
+      "item_id": "locator001",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "PointSpacing",
+      "user_name": "PointSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator001",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TrunkLength",
+      "user_name": "TrunkLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.908050000667572,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator001",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "Visibility",
+      "user_name": "Visibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__mpTrunk_Gen\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 211
+  },
+  "responsive_control_count": 2,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator001",
+    "item_name": "Trunk Curve Controller",
+    "item_type": "locator",
+    "channel": "TrunkLength",
+    "user_name": "TrunkLength",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.908050000667572,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 2,
+    "variant": 1.135062500834465,
+    "responded": true,
+    "response_score": 6.227012455463411,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__mpTrunk_Gen\\variant_v2__Trunk_Curve_Controller__TrunkLength.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 283
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.282
+}

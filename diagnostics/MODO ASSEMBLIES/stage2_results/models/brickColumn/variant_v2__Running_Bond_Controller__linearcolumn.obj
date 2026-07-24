@@ -1,0 +1,117 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\brickColumn\variant_v2__Running_Bond_Controller__linearcolumn.obj
+# Units	meters
+
+o runningBond_2ndCourse
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricks_X3
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o curve_Z2
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o curve_X2
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o verts
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricks_Z
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricks_Z2
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricks_Z3
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricksZ4
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricks_X
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricks_X2
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o bricksX4
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o Brick Column Output
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o groutCube
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o curveSweep_Grout
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o curveMerged_Mesh
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o inputCurve_Merged
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o particleGen1
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o particleGen2
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o Boolean_In
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o booleanLinear
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o input curve
+v 4.49526 3.02313 1.1938
+v 4.49526 3.02313 1.1938
+v 4.54087 3.84386 0.0127
+v 4.54087 4.13824 0.0127
+v 4.70708 6.39217 0.0127
+v 2.29159 6.36291 0.0127
+v -0.185879 6.33291 0.0127
+v 0.0422986 4.07819 0.0127
+v 0.0422998 3.81457 0.0127
+v 0.14881 3.05462 1.1938
+v 0.14881 3.05462 1.1938
+vn 0 0 1
+vt 0 0.25
+vt 0 0.333333
+vt 0 0.416667
+vt 0 0.5
+vt 0 0.583333
+vt 0 0.666667
+vt 0 0.75
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+usemtl Default
+g Default
+f 3/1/1 4/2/1 5/3/1 6/4/1 7/5/1 8/6/1 9/7/1
+
+o curveBricks_Merged
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o grout_Linear
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o curveBoolean
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o booleanArch_Mesh
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o curveSweepGroutCube
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o Curve_X
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o Curve_Z
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o BrickStrip01
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl
+
+o BrickStrip02
+mtllib variant_v2__Running_Bond_Controller__linearcolumn.mtl

@@ -1,0 +1,640 @@
+{
+  "harness_version": 2,
+  "index": 43,
+  "path": "Tropism Assemblies\\Leaf Gen.lxp",
+  "expected_missing_kit": true,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "CenterLoop",
+      "user_name": "CenterLoop",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 28,
+        "polygons": 13,
+        "edges": 38,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.023566067218780518,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.009761601686477661,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 50.00002642348409,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafBendBase",
+      "user_name": "LeafBendBase",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": -0.18849556148052216,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": -0.2356194518506527,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.029423914849758148,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.008157183416187763,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.007435842417180538,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafBendBaseOffset",
+      "user_name": "LeafBendBaseOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.00659845769405365,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.017547111958265305,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0247795432806015,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafBendLengthOffset",
+      "user_name": "LeafBendLengthOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.044957999140024185,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": -0.05619749892503023,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.024642398580908775,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.009282475337386131,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0015290342271327972,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafFoldAngle",
+      "user_name": "LeafFoldAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.2583824396133423,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 1.5729780495166779,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.036729976534843445,
+            -0.023592490702867508,
+            -6.767013300624028e-14
+          ],
+          [
+            0.03672998771071434,
+            0.013146434910595417,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.00885100383313942,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafLength",
+      "user_name": "LeafLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20637500286102295,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.2579687535762787,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.02844071015715599,
+            -4.318416216525338e-14
+          ],
+          [
+            0.03946307301521301,
+            0.00863548181951046,
+            0.2579687535762787
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.05756809003651159,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafThicken",
+      "user_name": "LeafThicken",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 80,
+        "polygons": 77,
+        "edges": 153,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.023592490702867508,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.012102652341127396,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 181.00234105065465,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafThickness",
+      "user_name": "LeafThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0025400000158697367,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.003175000019837171,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.023592490702867508,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.009761601686477661,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafWidth",
+      "user_name": "LeafWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.06627876311540604,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.08284845389425755,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.04932883009314537,
+            -0.023592490702867508,
+            -5.417488899432839e-14
+          ],
+          [
+            0.04932883754372597,
+            0.013746608048677444,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.023716539144526816,
+      "restored": true
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LoopCount",
+      "user_name": "LoopCount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 41,
+        "polygons": 25,
+        "edges": 63,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.023592490702867508,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.009761601686477661,
+            0.20637500286102295
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 97,
+  "item_types": {
+    "schmNode": 27,
+    "rotation": 10,
+    "scale": 10,
+    "translation": 10,
+    "shaderFolder": 5,
+    "deform.bend": 3,
+    "genInfluence": 3,
+    "locator": 3,
+    "mask": 3,
+    "backdropSchm": 2,
+    "groupLocator": 2,
+    "mesh": 2,
+    "stackOperator": 2,
+    "advancedMaterial": 1,
+    "assembly": 1,
+    "border.selop.item": 1,
+    "cmLocatorsToArray": 1,
+    "cmMathBasic": 1,
+    "curve.sweep": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "pmodel.createPolygons": 1,
+    "pmodel.materialTag.item": 1,
+    "poly.loopSlice.item": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "uv.create.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 2,
+      "vertices": 41,
+      "polygons": 25,
+      "edges": 63,
+      "bounding_box": [
+        [
+          -0.03946306183934212,
+          -0.023592490702867508,
+          -4.335069561894715e-14
+        ],
+        [
+          0.03946307301521301,
+          0.009761601686477661,
+          0.20637500286102295
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh028",
+        "name": "Leaf Gen.lxp (mesh)",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.20637500286102295
+          ]
+        ]
+      },
+      {
+        "id": "LeafMesh",
+        "name": "Leaf Mesh",
+        "vertices": 39,
+        "polygons": 24,
+        "edges": 62,
+        "bounding_box": [
+          [
+            -0.03946306183934212,
+            -0.023592490702867508,
+            -4.335069561894715e-14
+          ],
+          [
+            0.03946307301521301,
+            0.009761601686477661,
+            0.2046295404434204
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 10,
+  "controls": [
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "CenterLoop",
+      "user_name": "CenterLoop",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafBendBase",
+      "user_name": "LeafBendBase",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": -0.18849556148052216,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafBendBaseOffset",
+      "user_name": "LeafBendBaseOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafBendLengthOffset",
+      "user_name": "LeafBendLengthOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.044957999140024185,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafFoldAngle",
+      "user_name": "LeafFoldAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 1.2583824396133423,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafLength",
+      "user_name": "LeafLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20637500286102295,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafThicken",
+      "user_name": "LeafThicken",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafThickness",
+      "user_name": "LeafThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0025400000158697367,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LeafWidth",
+      "user_name": "LeafWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.06627876311540604,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "LeafController",
+      "item_name": "Leaf Controller",
+      "item_type": "locator",
+      "channel": "LoopCount",
+      "user_name": "LoopCount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Leaf_Gen\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 250
+  },
+  "responsive_control_count": 8,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "LeafController",
+    "item_name": "Leaf Controller",
+    "item_type": "locator",
+    "channel": "LeafThicken",
+    "user_name": "LeafThicken",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 0,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 7,
+    "variant": 1,
+    "responded": true,
+    "response_score": 181.00234105065465,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Leaf_Gen\\variant_v2__Leaf_Controller__LeafThicken.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 337
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.303
+}

@@ -1,0 +1,8 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Tropism_Assemblies__Trunk_Curve_Gen\variant_v2__Trunk_Curve_Controller__TrunkLength.obj
+# Units	meters
+
+o mpTrunk Gen
+mtllib variant_v2__Trunk_Curve_Controller__TrunkLength.mtl
+
+o Curve Falloff Mesh
+mtllib variant_v2__Trunk_Curve_Controller__TrunkLength.mtl

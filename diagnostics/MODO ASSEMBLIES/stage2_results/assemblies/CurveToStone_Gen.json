@@ -1,0 +1,101 @@
+{
+  "harness_version": 2,
+  "index": 20,
+  "path": "CurveToStone_Gen.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator002",
+      "item_name": "Curve To Rock Controller",
+      "item_type": "locator",
+      "channel": "Segments",
+      "user_name": "Segments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 4,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 5,
+      "metrics": {
+        "mesh_count": 0,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": null
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 28,
+  "item_types": {
+    "schmNode": 6,
+    "shaderFolder": 5,
+    "rotation": 2,
+    "scale": 2,
+    "translation": 2,
+    "assembly": 1,
+    "assignselectionset.meshop.item": 1,
+    "curvefill": 1,
+    "environment": 1,
+    "locator": 1,
+    "poly.bevel.item": 1,
+    "previous.selop": 1,
+    "render": 1,
+    "scene": 1,
+    "smooth.meshop.item": 1,
+    "stackOperator": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 0,
+      "vertices": 0,
+      "polygons": 0,
+      "edges": 0,
+      "bounding_box": null
+    },
+    "meshes": []
+  },
+  "candidate_control_count": 1,
+  "controls": [
+    {
+      "item_id": "locator002",
+      "item_name": "Curve To Rock Controller",
+      "item_type": "locator",
+      "channel": "Segments",
+      "user_name": "Segments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 4,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\CurveToStone_Gen\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 150
+  },
+  "responsive_control_count": 0,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "variant_export": {
+    "status": "skipped",
+    "reason": "No tested control changed aggregate mesh metrics."
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.274
+}

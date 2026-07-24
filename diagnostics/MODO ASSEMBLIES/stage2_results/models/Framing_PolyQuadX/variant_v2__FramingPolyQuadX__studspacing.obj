@@ -1,0 +1,32 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Framing_PolyQuadX\variant_v2__FramingPolyQuadX__studspacing.obj
+# Units	meters
+
+o framing_PolyQuad_X.lxp (mesh)
+mtllib variant_v2__FramingPolyQuadX__studspacing.mtl
+
+o polyOriginalX
+v -2.9337 0 0
+v -2.9337 4.5212 0
+v 2.9337 4.5212 0
+v 2.9337 0 0
+vn 0 0 1
+vt 1 0
+vt 1 1
+vt 0 1
+vt 0 0
+mtllib variant_v2__FramingPolyQuadX__studspacing.mtl
+usemtl Default
+g Default
+f 1/1/1 4/2/1 3/3/1 2/4/1
+
+o Studs_Y
+mtllib variant_v2__FramingPolyQuadX__studspacing.mtl
+
+o Border_Studs_X
+mtllib variant_v2__FramingPolyQuadX__studspacing.mtl
+
+o Border_Studs_Y
+mtllib variant_v2__FramingPolyQuadX__studspacing.mtl
+
+o FrameOut
+mtllib variant_v2__FramingPolyQuadX__studspacing.mtl

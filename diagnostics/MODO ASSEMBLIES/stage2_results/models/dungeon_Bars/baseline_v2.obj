@@ -1,0 +1,53 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\dungeon_Bars\baseline_v2.obj
+# Units	meters
+
+o bars_Output
+mtllib baseline_v2.mtl
+
+o bars_Merged
+mtllib baseline_v2.mtl
+
+o barEndsMerged_Horizontal
+mtllib baseline_v2.mtl
+
+o barsRep_Merged
+mtllib baseline_v2.mtl
+
+o bars_EndsVert_Merged
+mtllib baseline_v2.mtl
+
+o mountsVertical_Mesh
+mtllib baseline_v2.mtl
+
+o endMounts_merged
+mtllib baseline_v2.mtl
+
+o rings
+mtllib baseline_v2.mtl
+
+o bars01_Modular
+mtllib baseline_v2.mtl
+
+o cylinder_ends_Mesh
+mtllib baseline_v2.mtl
+
+o cylinder vertical
+mtllib baseline_v2.mtl
+
+o cylinder horizontal
+mtllib baseline_v2.mtl
+
+o mount_horizontal
+mtllib baseline_v2.mtl
+
+o mount_Vertical
+mtllib baseline_v2.mtl
+
+o endsVertical_Merged
+mtllib baseline_v2.mtl
+
+o cylinder_EndHorizontal
+mtllib baseline_v2.mtl
+
+o torus
+mtllib baseline_v2.mtl

@@ -1,0 +1,11 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\603010_Parts\baseline.obj
+# Units	meters
+
+o 60Percent_Mesh_01
+mtllib baseline.mtl
+
+o 40_PercentMesh
+mtllib baseline.mtl
+
+o 603010_Out
+mtllib baseline.mtl

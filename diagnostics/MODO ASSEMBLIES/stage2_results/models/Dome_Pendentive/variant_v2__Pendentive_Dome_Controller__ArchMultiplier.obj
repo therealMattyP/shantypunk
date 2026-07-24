@@ -1,0 +1,26 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Dome_Pendentive\variant_v2__Pendentive_Dome_Controller__ArchMultiplier.obj
+# Units	meters
+
+o cylinder_Z
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o cylinder_Y
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o cylinder_X
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o pendentive_Sphere_Sub
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o pendentive_Base
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o cube subtract Y
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o Dome Pendentive Output
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl
+
+o Dome
+mtllib variant_v2__Pendentive_Dome_Controller__ArchMultiplier.mtl

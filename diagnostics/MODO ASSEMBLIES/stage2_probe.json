@@ -1,0 +1,6057 @@
+{
+  "target": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\mp_Assemblies\\BlockStrip_FromCurve.lxp",
+  "items": [
+    {
+      "id": "group094",
+      "name": "BlockStrip_Curve",
+      "type": "assembly",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "mirror",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "off",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "select",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "lock",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "locator051",
+      "name": "blockStrip_Controller",
+      "type": "locator",
+      "super_type": "xfrmcore",
+      "channels": [
+        {
+          "name": "localMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "parentMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wposMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wrotMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wsclMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wpivPosMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wpivRotMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "worldMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wParentMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritPos",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritRot",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritScl",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "select",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "lock",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "size",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "drawShape",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "link",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "center",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pivot",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dissolve",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "glstate",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "glstate",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "hVisible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "glsurf",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "silhouette",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "world",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformation",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pid",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "BlockLength",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.9143999814987183,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "BlockThickness",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.45719999074935913,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "chamfer",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.019999999552965164,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "BlockWidth",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 1.0,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "Distortion",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.3799999952316284,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "DistortionSeed",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 401,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "DistortionScaleX",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "DistortionScaleY",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.975000023841858,
+          "forward_links": 1,
+          "reverse_links": 0
+        },
+        {
+          "name": "DistortionScaleZ",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.14499999582767487,
+          "forward_links": 1,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "mesh027",
+      "name": "curve_Input",
+      "type": "mesh",
+      "super_type": "locator",
+      "channels": [
+        {
+          "name": "localMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "parentMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wposMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wrotMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wsclMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wpivPosMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wpivRotMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "worldMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wParentMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A630>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritPos",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritRot",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritScl",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "select",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "lock",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "size",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "drawShape",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "link",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "center",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pivot",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dissolve",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "glstate",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "glstate",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AED0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "hVisible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "glsurf",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AED0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "silhouette",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "world",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformation",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AED0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pid",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "curves",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "radUnit",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "meters",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "radius",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.05,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "radGrad",
+          "type": 3,
+          "storage_type": null,
+          "eval_type": "gradstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AB10>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rotGrad",
+          "type": 3,
+          "storage_type": null,
+          "eval_type": "gradstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AB10>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "polygons",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sides",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 8,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "start",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "end",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "mesh",
+          "type": 4,
+          "storage_type": "mesh",
+          "eval_type": "evalstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2ABD0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "crvGroup",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2ABD0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pcrEnable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deferMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deferAnim",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deferRefire",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "force.turbulence083",
+      "name": "Turbulence Force",
+      "type": "force.turbulence",
+      "super_type": "force.root",
+      "channels": [
+        {
+          "name": "localMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "parentMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wposMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wrotMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wsclMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wpivPosMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wpivRotMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "worldMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "wParentMatrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritPos",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritRot",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inheritScl",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "select",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "lock",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "size",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "drawShape",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "link",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "center",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pivot",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dissolve",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "glstate",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "glstate",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AE70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "hVisible",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "glsurf",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AE70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "silhouette",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "world",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformation",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AE70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pid",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "forceObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A930>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filterObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A930>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "strength",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": -0.5849999785423279,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "torque",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "octaves",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 6,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "seed",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 401,
+          "forward_links": 0,
+          "reverse_links": 1
+        }
+      ]
+    },
+    {
+      "id": "polyRender010",
+      "name": "Render",
+      "type": "polyRender",
+      "super_type": "render",
+      "channels": [
+        {
+          "name": "ambColor.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ambColor.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ambColor.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ambRad",
+          "type": 2,
+          "storage_type": "light",
+          "eval_type": "light",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globEnable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globScope",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "all",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globLimit",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globRays",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 64,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globRange",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globSubs",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "giaffectsss",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globVols",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globBump",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globSuper",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globReject",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "globCaus",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "refraction",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrCache",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrUsage",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "both",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrDirect2",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrRays",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 256,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrRays2",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.25,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrRate",
+          "type": 2,
+          "storage_type": "fpixel",
+          "eval_type": "fpixel",
+          "value": 2.5,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrRatio",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 6.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrSmooth",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 2.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrRetrace",
+          "type": 2,
+          "storage_type": "fpixel",
+          "eval_type": "fpixel",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrVals",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrGrads",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "both",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrSample",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "jitter",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrData",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "fast",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrStart",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "s32",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrEnd",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "s4",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrWalk",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrLEnable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrLName",
+          "type": 4,
+          "storage_type": "filepath",
+          "eval_type": "filepath",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrSEnable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "irrSName",
+          "type": 4,
+          "storage_type": "filepath",
+          "eval_type": "filepath",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "radCache",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "envSample",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "envRays",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 256,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "envMIS",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "both",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "causEnable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "causMult",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "causTotal",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 100000,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "causLocal",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 32,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "causWalk",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rayShadow",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "diffDepth",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 8,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reflDepth",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 8,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "refrDepth",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 8,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rayThresh",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.001,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pathThresh",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "unbiased",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rayClamp",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 10.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rayOffset",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1e-06,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reflSmps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 64,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "refrSmps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 64,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "specSmps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 16,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "subsSmps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 64,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "smpThresh",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "varThresh",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "animNoise",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "noiseSeed",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rayAccel",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 255,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "batchSize",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 64,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "impBoost",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "directSmps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 64,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "directMIS",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "both",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "multiGeo",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "proxyExp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "allowFurMerge",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "subdAdapt",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "subdRate",
+          "type": 2,
+          "storage_type": "fpixel",
+          "eval_type": "fpixel",
+          "value": 10.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dispEnable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dispRate",
+          "type": 2,
+          "storage_type": "fpixel",
+          "eval_type": "fpixel",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dispRatio",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 4.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dispJitter",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "edgeMin",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0001,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dispSmooth",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dispBump",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "cameraIndex",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shadeStack",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "evalstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A890>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "binStack",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "evalstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A890>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "spgStack",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "evalstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A890>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sampleVec",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A890>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "first",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "last",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 120,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "step",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "resUnit",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "pixels",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dpi",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 300.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "resX",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 1280,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "resY",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 720,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "playMult",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "m100",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pAspect",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "region",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "regX0",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "regX1",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "regY0",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "regY1",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rendType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "raytrace",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rayEngine",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "sse",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shdEngine",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "cpu",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sppMin",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "s1",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sppMax",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "s64",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "aa",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "s8",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "aaFilter",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "gaussian",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "aaImpMin",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "coarseRate",
+          "type": 2,
+          "storage_type": "fpixel",
+          "eval_type": "fpixel",
+          "value": 0.5,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fineRate",
+          "type": 2,
+          "storage_type": "fpixel",
+          "eval_type": "fpixel",
+          "value": 2.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fineThresh",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bktRefine",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "aRefine",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "mergeRad",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "field",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "off",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bucketX",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 32,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bucketY",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 32,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bktOrder",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "hilbert",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bktOrderPT",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "spiral",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bktReverse",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bktWrite",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bktSkip",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "frmPasses",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "frmRange",
+          "type": 4,
+          "storage_type": "+intrange",
+          "eval_type": "+intrange",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AEB0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "outPat",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": ".[<pass>.][<output>.][<LR>.]<FFFF>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeU0",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeU1",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeV0",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeV1",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeX",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 1024,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeY",
+          "type": 1,
+          "storage_type": "pixel",
+          "eval_type": "pixel",
+          "value": 1024,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bakeDir",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "progConv",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.975,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "progTime",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 5.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "outputMasking",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "environment005",
+      "name": "Environment",
+      "type": "environment",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "stack",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "evalstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AA90>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "radiance",
+          "type": 2,
+          "storage_type": "light",
+          "eval_type": "light",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visCam",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visInd",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visRefl",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "visRefr",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "lpeLabel",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "stackValidCount",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "shaderFolder006",
+      "name": "Environments",
+      "type": "shaderFolder",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AF10>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "shaderFolder008",
+      "name": "Library",
+      "type": "shaderFolder",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A970>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "shaderFolder009",
+      "name": "Nodes",
+      "type": "shaderFolder",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2AF70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "shaderFolder010",
+      "name": "Lights",
+      "type": "shaderFolder",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2ADF0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "shaderFolder011",
+      "name": "Bake Items",
+      "type": "shaderFolder",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A770>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "mask001",
+      "name": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\mp_Assemblies\\BlockStrip_FromCurve.lxp (Set)",
+      "type": "mask",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A990>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ptag",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\mp_Assemblies\\BlockStrip_FromCurve.lxp",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ptyp",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "Selection Set",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "submask",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "surfType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "all",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "addLayer",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "instApply",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "binFilter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A990>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "spgFilter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B2A990>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleUV",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleSize",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleBump",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleADist",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleDDist",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleSDist",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleGDist",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleGroup",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "envMaterial007",
+      "name": "Environment Material",
+      "type": "envMaterial",
+      "super_type": "textureLayer",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "opacity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "blend",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "normal",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "invert",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "effect",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "envColor",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gldisp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ignSclGrp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "filter",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "texFilter",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AED0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "render",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "grad4",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "zenColor.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.9,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "zenColor.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.9,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "zenColor.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.9,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "skyColor.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.34,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "skyColor.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.34,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "skyColor.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.34,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gndColor.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.34,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gndColor.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.34,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gndColor.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.34,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "nadColor.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.03,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "nadColor.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.03,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "nadColor.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.03,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "skyExp",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 4.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gndExp",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 4.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "normalize",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "disc",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "clampedGamma",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fogType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fogStart",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fogEnd",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 10.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fogDensity",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fogHeight",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fogFalloff",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.5,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "albedo.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.5,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "albedo.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.5,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "albedo.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 0.5,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "discCol.R",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "discCol.G",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "discCol.B",
+          "type": 2,
+          "storage_type": "color1",
+          "eval_type": "color1",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inscatter",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "translation054",
+      "name": "Position (blockStrip_Controller)",
+      "type": "translation",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AB70>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.X",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.Y",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.Z",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "translation086",
+      "name": "Position (Turbulence Force)",
+      "type": "translation",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AB50>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.X",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.Y",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.Z",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "translation004",
+      "name": "Position (curve_Input)",
+      "type": "translation",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AAF0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.X",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.Y",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pos.Z",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "rotation053",
+      "name": "Rotation (blockStrip_Controller)",
+      "type": "rotation",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AA90>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.X",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.Y",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.Z",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "order",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "zxy",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformation",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AA30>",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "rotation085",
+      "name": "Rotation (Turbulence Force)",
+      "type": "rotation",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AA30>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.X",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.Y",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.Z",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "order",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "zxy",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformation",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A9D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "rotation003",
+      "name": "Rotation (curve_Input)",
+      "type": "rotation",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A9D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.X",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.Y",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rot.Z",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "order",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "zxy",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformation",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A970>",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "scale052",
+      "name": "Scale (blockStrip_Controller)",
+      "type": "scale",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A970>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.X",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.Y",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.Z",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "scale084",
+      "name": "Scale (Turbulence Force)",
+      "type": "scale",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A910>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.X",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 1
+        },
+        {
+          "name": "scl.Y",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.975000023841858,
+          "forward_links": 0,
+          "reverse_links": 1
+        },
+        {
+          "name": "scl.Z",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.14499999582767487,
+          "forward_links": 0,
+          "reverse_links": 1
+        }
+      ]
+    },
+    {
+      "id": "scale002",
+      "name": "Scale (curve_Input)",
+      "type": "scale",
+      "super_type": "transform",
+      "channels": [
+        {
+          "name": "matrix",
+          "type": 4,
+          "storage_type": "matrix4",
+          "eval_type": "matrix4",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A8B0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "type",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "core",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.X",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.Y",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scl.Z",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "scene001",
+      "name": "Scene",
+      "type": "scene",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "time",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sceneS",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sceneE",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 5.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "currentS",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "currentE",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 5.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "workS",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "workE",
+          "type": 2,
+          "storage_type": "time",
+          "eval_type": "time",
+          "value": 5.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "timeSys",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "frames",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fps",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 24.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "upAxis",
+          "type": 1,
+          "storage_type": "axis",
+          "eval_type": "axis",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "drawSize",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "workplane",
+          "type": 4,
+          "storage_type": "layerXfrm",
+          "eval_type": "layerXfrm",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "stack",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "evalstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ocioConfig",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "nuke-default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "def8bitColorspace",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "nuke-default:sRGB",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "def16bitColorspace",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "nuke-default:sRGB",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "defFloatColorspace",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "nuke-default:linear",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "curve.sweep038",
+      "name": "Curve Sweep",
+      "type": "curve.sweep",
+      "super_type": "meshoperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A6F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1447383640,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "index",
+          "type": 4,
+          "storage_type": "+intrange",
+          "eval_type": "+intrange",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A6B0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "defer",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useCache",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useThreads",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "makePolys",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "uvMap",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "Texture",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "drawMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "always",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "drawSize",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "autoSteps",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "steps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 12,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "walkAngle",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0872665,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pctStart",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pctEnd",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "slidePercent",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "endMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "extend",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "align",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "flip",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "capMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "curveMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "shape",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "normalMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "auto",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshSearch",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "closest",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "flipSearch",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "curveSearch",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "closest",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "curveNrmIdx",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "extrudeShape",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "strips",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shapeCenter",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "boxCenterCenter",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shapePath",
+          "type": 4,
+          "storage_type": "filepath",
+          "eval_type": "filepath",
+          "value": "",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "size",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.25,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "profileTolerance",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.01,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useSize",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "fallMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "linear",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "deformMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "inOut",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "rotate",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scaleGradient",
+          "type": 3,
+          "storage_type": null,
+          "eval_type": "gradstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "twistGradient",
+          "type": 3,
+          "storage_type": null,
+          "eval_type": "gradstack",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "defPercents",
+          "type": 4,
+          "storage_type": "+array",
+          "eval_type": "+array",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "defAmounts",
+          "type": 4,
+          "storage_type": "+array",
+          "eval_type": "+array",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "twistAmounts",
+          "type": 4,
+          "storage_type": "+array",
+          "eval_type": "+array",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "defSpreads",
+          "type": 4,
+          "storage_type": "+array",
+          "eval_type": "+array",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "defSolid",
+          "type": 4,
+          "storage_type": "+array",
+          "eval_type": "+array",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shapeSize",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pointsOnly",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "cRebuild.mOp058",
+      "name": "Curve Rebuild",
+      "type": "cRebuild.mOp",
+      "super_type": "meshoperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A5B0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1447383640,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ptMode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "exact",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ptCount",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 20,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "ptDistance",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.9143999814987183,
+          "forward_links": 0,
+          "reverse_links": 1
+        }
+      ]
+    },
+    {
+      "id": "pmodel.linear065",
+      "name": "Linear Generator",
+      "type": "pmodel.linear",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A590>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1347374169,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "num",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "offX",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "offY",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.45719999074935913,
+          "forward_links": 0,
+          "reverse_links": 1
+        },
+        {
+          "name": "offZ",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "angP",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "angH",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "angB",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sclX",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sclY",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sclZ",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "between",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "independent",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AF10>",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "shEnforcerMOP.item081",
+      "name": "Enforcer",
+      "type": "shEnforcerMOP.item",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5AF10>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1447383640,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "Weight",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 0.3799999952316284,
+          "forward_links": 0,
+          "reverse_links": 1
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A290>",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "pmodel.splitEdges.item089",
+      "name": "Edge Split (2)",
+      "type": "pmodel.splitEdges.item",
+      "super_type": "meshoperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A290>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1162102597,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "caps",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "gap",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "edge.bridge.item073",
+      "name": "Bridge",
+      "type": "edge.bridge.item",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A250>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1162102597,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A1F0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "segments",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "twist",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "mode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "curve",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "remove",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "flip",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "orient",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "tension",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "uvs",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "none",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "inset",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reversex",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reversey",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "aspect",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "connect",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "autoStep",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "steps",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 10,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "continuous",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "guideCurve",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "array",
+          "type": 4,
+          "storage_type": "+array",
+          "eval_type": "+array",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A1D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "closeLoop",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "edge.chamfer.item090",
+      "name": "Edge Chamfer (2)",
+      "type": "edge.chamfer.item",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A1D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1162102597,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A430>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "offset",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.019999999552965164,
+          "forward_links": 0,
+          "reverse_links": 1
+        },
+        {
+          "name": "mode",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "inset",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "segments",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shape",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "round",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "stopAtEdge",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "autoWeld",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useMat",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "matName",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "Default",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "depth",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "parallel",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "coplanar",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "edgeEnd",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "profile",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "flatness",
+          "type": 2,
+          "storage_type": "float",
+          "eval_type": "float",
+          "value": 1e-05,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reversex",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reversey",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "boundExtend",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "mitering",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sharpCorner",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "effector.clone.item064",
+      "name": "Clone",
+      "type": "effector.clone.item",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A3D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1447383640,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A390>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "replace",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "flip",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "merge",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "dist",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "source",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "active",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "item",
+          "type": 4,
+          "storage_type": "&item",
+          "eval_type": "&item",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A3B0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "size",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "tolerance",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.001,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "offsetx",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "offsety",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 0.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reversex",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "reversey",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "pivot",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "centercenter",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "vertexOnly",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scalePivot",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": "bottom",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sourceIndex",
+          "type": 4,
+          "storage_type": "string",
+          "eval_type": "string",
+          "value": "...",
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "poly.smshift.item040",
+      "name": "Thicken",
+      "type": "poly.smshift.item",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A310>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1347374169,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A2D0>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shift",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": -0.6499999761581421,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "scale",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "maxAngle",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 1.5725417137145996,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "thicken",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sharp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "angleWeight",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bothSides",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "poly.smshift.item088",
+      "name": "Thicken (2)",
+      "type": "poly.smshift.item",
+      "super_type": "tooloperation",
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "meshOpObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A190>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "selectionType",
+          "type": 1,
+          "storage_type": "integer",
+          "eval_type": "integer",
+          "value": 1347374169,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "useWorldXfrm",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "toolObj",
+          "type": 5,
+          "storage_type": null,
+          "eval_type": "objref",
+          "value": "<lx.object.Unknown object at 0x0000023FE7B5A150>",
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "shift",
+          "type": 2,
+          "storage_type": "distance",
+          "eval_type": "distance",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 1
+        },
+        {
+          "name": "scale",
+          "type": 2,
+          "storage_type": "percent",
+          "eval_type": "percent",
+          "value": 1.0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "maxAngle",
+          "type": 2,
+          "storage_type": "angle",
+          "eval_type": "angle",
+          "value": 1.5725417137145996,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "thicken",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "sharp",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "angleWeight",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 0,
+          "forward_links": 0,
+          "reverse_links": 0
+        },
+        {
+          "name": "bothSides",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "stackOperator056",
+      "name": "MeshOp Curve01",
+      "type": "stackOperator",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "enable",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode095",
+      "name": "Schematic Node",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode096",
+      "name": "Schematic Node (2)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode097",
+      "name": "Schematic Node (3)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode098",
+      "name": "Schematic Node (4)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode099",
+      "name": "Schematic Node (5)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode100",
+      "name": "Schematic Node (6)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode101",
+      "name": "Schematic Node (7)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode102",
+      "name": "Schematic Node (8)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode103",
+      "name": "Schematic Node (9)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode104",
+      "name": "Schematic Node (10)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode105",
+      "name": "Schematic Node (11)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    },
+    {
+      "id": "schmNode106",
+      "name": "Schematic Node (12)",
+      "type": "schmNode",
+      "super_type": null,
+      "channels": [
+        {
+          "name": "expand",
+          "type": 1,
+          "storage_type": "boolean",
+          "eval_type": "boolean",
+          "value": 1,
+          "forward_links": 0,
+          "reverse_links": 0
+        }
+      ]
+    }
+  ],
+  "meshes": [
+    {
+      "id": "mesh027",
+      "name": "curve_Input",
+      "type": "mesh",
+      "vertices": 264,
+      "polygons": 286,
+      "edges": 528,
+      "bounding_box": [
+        [
+          -0.5280407667160034,
+          3.084916353225708,
+          -5.123106956481934
+        ],
+        [
+          0.5287147760391235,
+          3.573578119277954,
+          4.205187797546387
+        ]
+      ]
+    }
+  ],
+  "errors": []
+}

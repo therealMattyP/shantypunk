@@ -1,0 +1,816 @@
+{
+  "harness_version": 2,
+  "index": 41,
+  "path": "tuscanColumn_01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Taenia_Assembly2",
+      "item_name": "corona_assembly",
+      "item_type": "assembly",
+      "channel": "BaseDiameter1",
+      "user_name": "BaseDiameter1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.38100000470876694,
+      "metrics": {
+        "mesh_count": 23,
+        "vertices": 10915,
+        "polygons": 11033,
+        "edges": 21869,
+        "bounding_box": [
+          [
+            -0.9143999814987183,
+            -0.9143999814987183,
+            -0.5441275238990784
+          ],
+          [
+            0.9143999814987183,
+            5.03477668762207,
+            0.5441275238990784
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.019049644470214844,
+      "restored": true
+    },
+    {
+      "item_id": "Taenia_Assembly",
+      "item_name": "Taenia_Assembly",
+      "item_type": "assembly",
+      "channel": "ValueB",
+      "user_name": "ValueB",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 23,
+        "vertices": 10867,
+        "polygons": 10985,
+        "edges": 21773,
+        "bounding_box": [
+          [
+            -0.9143999814987183,
+            -0.9143999814987183,
+            -0.5441275238990784
+          ],
+          [
+            0.9143999814987183,
+            5.0157270431518555,
+            0.5441275238990784
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 192.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator007",
+      "item_name": "Tuscan_Column_Controls",
+      "item_type": "locator",
+      "channel": "CapitalEnable",
+      "user_name": "CapitalEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 23,
+        "vertices": 10731,
+        "polygons": 10860,
+        "edges": 21521,
+        "bounding_box": [
+          [
+            -0.9143999814987183,
+            -0.9143999814987183,
+            -0.5441275238990784
+          ],
+          [
+            0.9143999814987183,
+            5.0157270431518555,
+            0.5441275238990784
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 705.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator007",
+      "item_name": "Tuscan_Column_Controls",
+      "item_type": "locator",
+      "channel": "ColumnDiameter",
+      "user_name": "ColumnDiameter",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5270000100135803,
+      "forward_links": 27,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.6587500125169754,
+      "metrics": {
+        "mesh_count": 23,
+        "vertices": 10899,
+        "polygons": 11017,
+        "edges": 21837,
+        "bounding_box": [
+          [
+            -0.9143999814987183,
+            -0.9143999814987183,
+            -0.6801593899726868
+          ],
+          [
+            0.9143999814987183,
+            6.250608921051025,
+            0.6801593899726868
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 65.50694561004639,
+      "restored": true
+    },
+    {
+      "item_id": "locator007",
+      "item_name": "Tuscan_Column_Controls",
+      "item_type": "locator",
+      "channel": "Pedestal",
+      "user_name": "Pedestal",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 23,
+        "vertices": 10171,
+        "polygons": 10235,
+        "edges": 20333,
+        "bounding_box": [
+          [
+            -0.9143999814987183,
+            -0.9143999814987183,
+            -0.5441275238990784
+          ],
+          [
+            0.9143999814987183,
+            4.48872709274292,
+            0.5441275238990784
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3078.526999950409,
+      "restored": true
+    }
+  ],
+  "item_count": 874,
+  "item_types": {
+    "schmNode": 398,
+    "cmMathBasic": 107,
+    "translation": 37,
+    "scale": 33,
+    "rotation": 30,
+    "cmLogic": 29,
+    "index.selop.item": 24,
+    "mesh": 23,
+    "stackOperator": 23,
+    "pmodel.meshmerge": 19,
+    "poly.bevel.item": 14,
+    "edge.chamfer.item": 13,
+    "prim.cube.item": 13,
+    "polyop.selop": 11,
+    "Expression": 10,
+    "delete.meshop.item": 8,
+    "edgeop.selop": 8,
+    "locator": 8,
+    "groupLocator": 5,
+    "shaderFolder": 5,
+    "boundaryedges.selop.item": 4,
+    "prim.cylinder.item": 4,
+    "assembly": 3,
+    "edge.bevel.item": 3,
+    "poly.julienne.item": 3,
+    "previous.selop": 3,
+    "vert.bevel.item": 3,
+    "vertop.selop": 3,
+    "xfrm.push.item": 3,
+    "border.selop.item": 2,
+    "convert.selop.item": 2,
+    "deformFolder": 2,
+    "genInfluence": 2,
+    "poly.loopSlice.item": 2,
+    "vert.merge.item": 2,
+    "cmMeshInfo": 1,
+    "curve.sweep": 1,
+    "edge.extrude.item": 1,
+    "edge.slide.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.linear": 1,
+    "falloff.weight": 1,
+    "mask": 1,
+    "pmodel.edgeToCurve.item": 1,
+    "pmodel.invertPolys.item": 1,
+    "pmodel.profileGenCurve": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "selectionstack.selop": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 23,
+      "vertices": 10915,
+      "polygons": 11033,
+      "edges": 21869,
+      "bounding_box": [
+        [
+          -0.9143999814987183,
+          -0.9143999814987183,
+          -0.5441275238990784
+        ],
+        [
+          0.9143999814987183,
+          5.0157270431518555,
+          0.5441275238990784
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh218",
+        "name": "TuscanColumn_Out",
+        "vertices": 3548,
+        "polygons": 3611,
+        "edges": 7136,
+        "bounding_box": [
+          [
+            -0.5441275238990784,
+            0.0,
+            -0.5441275238990784
+          ],
+          [
+            0.5441275238990784,
+            5.0157270431518555,
+            0.5441275238990784
+          ]
+        ]
+      },
+      {
+        "id": "mesh088",
+        "name": "cavetto",
+        "vertices": 36,
+        "polygons": 33,
+        "edges": 68,
+        "bounding_box": [
+          [
+            -0.24483521282672882,
+            4.710062503814697,
+            -0.2470310479402542
+          ],
+          [
+            0.24483521282672882,
+            4.755076885223389,
+            0.2470310479402542
+          ]
+        ]
+      },
+      {
+        "id": "mesh069",
+        "name": "ovolo",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh128",
+        "name": "CavettoCurve",
+        "vertices": 32,
+        "polygons": 1,
+        "edges": 35,
+        "bounding_box": [
+          [
+            -0.5,
+            -0.5,
+            0.0
+          ],
+          [
+            0.5,
+            0.5,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh106",
+        "name": "Ovolo",
+        "vertices": 12,
+        "polygons": 1,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.5,
+            -0.5,
+            0.0
+          ],
+          [
+            0.5,
+            0.5,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh091",
+        "name": "CymaRectaCurve",
+        "vertices": 19,
+        "polygons": 1,
+        "edges": 18,
+        "bounding_box": [
+          [
+            -0.9143999814987183,
+            -0.9143999814987183,
+            0.0
+          ],
+          [
+            0.9143999814987183,
+            0.9143999814987183,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh424",
+        "name": "Tuscan_Column_MergeFinal",
+        "vertices": 3548,
+        "polygons": 3611,
+        "edges": 7136,
+        "bounding_box": [
+          [
+            -0.5441275238990784,
+            0.0,
+            -0.5441275238990784
+          ],
+          [
+            0.5441275238990784,
+            5.0157270431518555,
+            0.5441275238990784
+          ]
+        ]
+      },
+      {
+        "id": "mesh219",
+        "name": "Base_torus",
+        "vertices": 130,
+        "polygons": 160,
+        "edges": 288,
+        "bounding_box": [
+          [
+            -0.3494277000427246,
+            0.658750057220459,
+            -0.3494277000427246
+          ],
+          [
+            0.3494277000427246,
+            0.757562518119812,
+            0.3494277000427246
+          ]
+        ]
+      },
+      {
+        "id": "mesh283",
+        "name": "Abacus",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.3074166774749756,
+            4.095229148864746,
+            -0.3074166774749756
+          ],
+          [
+            0.3074166774749756,
+            4.183062553405762,
+            0.3074166774749756
+          ]
+        ]
+      },
+      {
+        "id": "mesh336",
+        "name": "Echinus",
+        "vertices": 242,
+        "polygons": 256,
+        "edges": 496,
+        "bounding_box": [
+          [
+            -0.26350000500679016,
+            4.0073957443237305,
+            -0.26350000500679016
+          ],
+          [
+            0.26350000500679016,
+            4.095229148864746,
+            0.26350000500679016
+          ]
+        ]
+      },
+      {
+        "id": "mesh263",
+        "name": "Necking",
+        "vertices": 596,
+        "polygons": 594,
+        "edges": 1188,
+        "bounding_box": [
+          [
+            -0.2102205604314804,
+            3.919562578201294,
+            -0.2102205604314804
+          ],
+          [
+            0.2102205604314804,
+            4.0073957443237305,
+            0.2102205604314804
+          ]
+        ]
+      },
+      {
+        "id": "mesh023",
+        "name": "Shaft",
+        "vertices": 1892,
+        "polygons": 1890,
+        "edges": 3780,
+        "bounding_box": [
+          [
+            -0.2987675368785858,
+            0.7575623989105225,
+            -0.2987675368785858
+          ],
+          [
+            0.2987675368785858,
+            3.920778274536133,
+            0.2987675368785858
+          ]
+        ]
+      },
+      {
+        "id": "mesh058",
+        "name": "Pedestal",
+        "vertices": 248,
+        "polygons": 266,
+        "edges": 512,
+        "bounding_box": [
+          [
+            -0.4391666650772095,
+            0.0,
+            -0.4391666650772095
+          ],
+          [
+            0.4391666650772095,
+            0.5270000100135803,
+            0.4391666650772095
+          ]
+        ]
+      },
+      {
+        "id": "mesh022",
+        "name": "Base_Plinth",
+        "vertices": 248,
+        "polygons": 266,
+        "edges": 512,
+        "bounding_box": [
+          [
+            -0.351333349943161,
+            0.5270000100135803,
+            -0.351333349943161
+          ],
+          [
+            0.351333349943161,
+            0.6587499976158142,
+            0.351333349943161
+          ]
+        ]
+      },
+      {
+        "id": "mesh055",
+        "name": "Frieze",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.19762501120567322,
+            4.446562767028809,
+            -0.19762501120567322
+          ],
+          [
+            0.19762501120567322,
+            4.710062503814697,
+            0.19762501120567322
+          ]
+        ]
+      },
+      {
+        "id": "mesh089",
+        "name": "bedMould",
+        "vertices": 36,
+        "polygons": 33,
+        "edges": 68,
+        "bounding_box": [
+          [
+            -0.24483521282672882,
+            4.710062503814697,
+            -0.2470310479402542
+          ],
+          [
+            0.24483521282672882,
+            4.755076885223389,
+            0.2470310479402542
+          ]
+        ]
+      },
+      {
+        "id": "mesh188",
+        "name": "taenia_AssemblyOutput",
+        "vertices": 32,
+        "polygons": 30,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -0.21958334743976593,
+            0.0,
+            -0.21958334743976593
+          ],
+          [
+            0.21958334743976593,
+            0.26350000500679016,
+            0.21958334743976593
+          ]
+        ]
+      },
+      {
+        "id": "mesh204",
+        "name": "Architrave",
+        "vertices": 32,
+        "polygons": 30,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -0.21958334743976593,
+            0.0,
+            -0.21958334743976593
+          ],
+          [
+            0.21958334743976593,
+            0.26350000500679016,
+            0.21958334743976593
+          ]
+        ]
+      },
+      {
+        "id": "mesh442",
+        "name": "Corona_3",
+        "vertices": 32,
+        "polygons": 30,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -0.47382500767707825,
+            0.0,
+            -0.47382500767707825
+          ],
+          [
+            0.47382500767707825,
+            0.15240000188350677,
+            0.47382500767707825
+          ]
+        ]
+      },
+      {
+        "id": "mesh444",
+        "name": "Corona_Out",
+        "vertices": 32,
+        "polygons": 30,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -0.47382500767707825,
+            4.755076885223389,
+            -0.47382500767707825
+          ],
+          [
+            0.47382500767707825,
+            4.907476902008057,
+            0.47382500767707825
+          ]
+        ]
+      },
+      {
+        "id": "architrave_Taenia1",
+        "name": "Corona_2",
+        "vertices": 32,
+        "polygons": 30,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -0.47382500767707825,
+            0.0,
+            -0.47382500767707825
+          ],
+          [
+            0.47382500767707825,
+            0.15240000188350677,
+            0.47382500767707825
+          ]
+        ]
+      },
+      {
+        "id": "mesh002",
+        "name": "cymaRecta_Assembly",
+        "vertices": 76,
+        "polygons": 74,
+        "edges": 148,
+        "bounding_box": [
+          [
+            -0.5441275238990784,
+            -0.06587500125169754,
+            -0.5441275238990784
+          ],
+          [
+            0.5441275238990784,
+            0.019762501120567322,
+            0.5441275238990784
+          ]
+        ]
+      },
+      {
+        "id": "mesh193",
+        "name": "cyma_Recta",
+        "vertices": 76,
+        "polygons": 74,
+        "edges": 148,
+        "bounding_box": [
+          [
+            -0.5441275238990784,
+            -0.06587500125169754,
+            -0.5441275238990784
+          ],
+          [
+            0.5441275238990784,
+            0.019762501120567322,
+            0.5441275238990784
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 5,
+  "controls": [
+    {
+      "item_id": "Taenia_Assembly2",
+      "item_name": "corona_assembly",
+      "item_type": "assembly",
+      "channel": "BaseDiameter1",
+      "user_name": "BaseDiameter1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Taenia_Assembly",
+      "item_name": "Taenia_Assembly",
+      "item_type": "assembly",
+      "channel": "ValueB",
+      "user_name": "ValueB",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator007",
+      "item_name": "Tuscan_Column_Controls",
+      "item_type": "locator",
+      "channel": "CapitalEnable",
+      "user_name": "CapitalEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator007",
+      "item_name": "Tuscan_Column_Controls",
+      "item_type": "locator",
+      "channel": "ColumnDiameter",
+      "user_name": "ColumnDiameter",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5270000100135803,
+      "forward_links": 27,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator007",
+      "item_name": "Tuscan_Column_Controls",
+      "item_type": "locator",
+      "channel": "Pedestal",
+      "user_name": "Pedestal",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\tuscanColumn_01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1075
+  },
+  "responsive_control_count": 5,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator007",
+    "item_name": "Tuscan_Column_Controls",
+    "item_type": "locator",
+    "channel": "Pedestal",
+    "user_name": "Pedestal",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 2,
+    "reverse_links": 0,
+    "index": 5,
+    "variant": 0,
+    "responded": true,
+    "response_score": 3078.526999950409,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\tuscanColumn_01\\variant_v2__Tuscan_Column_Controls__Pedestal.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1867
+  },
+  "close_error": null,
+  "elapsed_seconds": 2.219
+}

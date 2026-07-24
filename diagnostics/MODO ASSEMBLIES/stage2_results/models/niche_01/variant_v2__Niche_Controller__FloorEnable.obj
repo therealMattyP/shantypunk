@@ -1,0 +1,14 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\niche_01\variant_v2__Niche_Controller__FloorEnable.obj
+# Units	meters
+
+o wall_Segment_Cube
+mtllib variant_v2__Niche_Controller__FloorEnable.mtl
+
+o booleanCapsule_Sub
+mtllib variant_v2__Niche_Controller__FloorEnable.mtl
+
+o floorMesh
+mtllib variant_v2__Niche_Controller__FloorEnable.mtl
+
+o Niche_Output
+mtllib variant_v2__Niche_Controller__FloorEnable.mtl

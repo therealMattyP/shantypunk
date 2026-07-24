@@ -1,0 +1,110 @@
+{
+  "harness_version": 2,
+  "index": 45,
+  "path": "Tropism Assemblies\\Tropism Roots 1.lxp",
+  "expected_missing_kit": true,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [],
+  "item_count": 35,
+  "item_types": {
+    "schmNode": 7,
+    "shaderFolder": 5,
+    "rotation": 4,
+    "scale": 4,
+    "translation": 4,
+    "mesh": 2,
+    "assembly": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "groupLocator": 1,
+    "locator": 1,
+    "mask": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "stackOperator": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 2,
+      "vertices": 145,
+      "polygons": 144,
+      "edges": 288,
+      "bounding_box": [
+        [
+          -0.507455050945282,
+          -1.1075603633205728e-16,
+          -0.507455050945282
+        ],
+        [
+          0.507455050945282,
+          1.087499976158142,
+          0.507455050945282
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh031",
+        "name": "tropism_Roots_01",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh027",
+        "name": "Sphere",
+        "vertices": 145,
+        "polygons": 144,
+        "edges": 288,
+        "bounding_box": [
+          [
+            -0.507455050945282,
+            -1.1075603633205728e-16,
+            -0.507455050945282
+          ],
+          [
+            0.507455050945282,
+            1.087499976158142,
+            0.507455050945282
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 0,
+  "controls": [],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Tropism_Roots_1\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 18361
+  },
+  "responsive_control_count": 0,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "variant_export": {
+    "status": "skipped",
+    "reason": "No tested control changed aggregate mesh metrics."
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.28
+}

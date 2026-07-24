@@ -1,0 +1,2126 @@
+{
+  "harness_version": 2,
+  "index": 5,
+  "path": "arch_StoneStackerBezier_01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "arch",
+      "user_name": "arch",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8235363960266113,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8720989227294922,
+            4.535837650299072,
+            1.7710527181625366
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.6364867836236954,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "archbendangle",
+      "user_name": "archbendangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 4.59719705581665,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 5.746496319770813,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendarchlength",
+      "user_name": "bendarchlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 8.255000114440918,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 10.318750143051147,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendbottom",
+      "user_name": "bendbottom",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.5570423603057861,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8682701587677002,
+            4.5354084968566895,
+            3.5761563777923584
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3.7037862688302994,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendbottomangle",
+      "user_name": "bendbottomangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 3.7803831100463867,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 4.725478887557983,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendbottomlength",
+      "user_name": "bendbottomlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 13.335000038146973,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 16.668750047683716,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendcenter",
+      "user_name": "bendcenter",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8221702575683594,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            1.828070044517517
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.6897468715906143,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendcenterangle",
+      "user_name": "bendcenterangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 3.7070794105529785,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 4.633849263191223,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendcenterlength",
+      "user_name": "bendcenterlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.3246002197265625,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 7.905750274658203,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bottomtransformrange",
+      "user_name": "bottomtransformrange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.349999904632568,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 7.9374998807907104,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "centerfalloffadjust",
+      "user_name": "centerfalloffadjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.609724998474121,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 2.0121562480926514,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "chamferdistance",
+      "user_name": "chamferdistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 2763,
+        "polygons": 2948,
+        "edges": 5497,
+        "bounding_box": [
+          [
+            -1.821498990058899,
+            -4.013199806213379,
+            -0.1367284506559372
+          ],
+          [
+            1.863384485244751,
+            4.533141136169434,
+            0.1372840404510498
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 8208.014458626509,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "edgebevel",
+      "user_name": "edgebevel",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 6411,
+        "polygons": 6140,
+        "edges": 12337,
+        "bounding_box": [
+          [
+            -1.8220986127853394,
+            -4.013199806213379,
+            -0.15649858117103577
+          ],
+          [
+            1.8691083192825317,
+            4.533616542816162,
+            0.1633634865283966
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 21888.04428999126,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "edgebevelvalue",
+      "user_name": "edgebevelvalue",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2238374948501587,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.27979686856269836,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "edgechamfer",
+      "user_name": "edgechamfer",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8238587379455566,
+            -4.013199806213379,
+            -0.1386319398880005
+          ],
+          [
+            1.8670848608016968,
+            4.533144474029541,
+            0.14182010293006897
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.009770110249519348,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "extraslicesvertical",
+      "user_name": "extraslicesvertical",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 951,
+        "polygons": 680,
+        "edges": 1417,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 48.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterX",
+      "user_name": "jitterX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.009999999776482582,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 0.012499999720603228,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8247604370117188,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8694877624511719,
+            4.538049221038818,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.004984259605407715,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterXZseed",
+      "user_name": "jitterXZseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.820300817489624,
+            -4.013199806213379,
+            -0.14092832803726196
+          ],
+          [
+            1.875570297241211,
+            4.524477005004883,
+            0.13986513018608093
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.02262069284915924,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterY",
+      "user_name": "jitterY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.82282292842865,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8643081188201904,
+            4.533700942993164,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.006508350372314453,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterYRot",
+      "user_name": "jitterYRot",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03550000116229057,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 20,
+      "variant": 0.044375001452863216,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8231391906738281,
+            -4.013199806213379,
+            -0.14284443855285645
+          ],
+          [
+            1.8690654039382935,
+            4.5367279052734375,
+            0.14023277163505554
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.005513980984687805,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterYseed",
+      "user_name": "jitterYseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 409,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 21,
+      "variant": 410,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8244144916534424,
+            -4.013199806213379,
+            -0.1418202817440033
+          ],
+          [
+            1.868793249130249,
+            4.533148288726807,
+            0.1410701423883438
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.00836595892906189,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterZ",
+      "user_name": "jitterZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.031599998474121094,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 22,
+      "variant": 0.03949999809265137,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14700520038604736
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.146802619099617
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.014625251293182373,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "KeystoneMerge",
+      "user_name": "KeystoneMerge",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 23,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 1011,
+        "polygons": 740,
+        "edges": 1501,
+        "bounding_box": [
+          [
+            -1.8178200721740723,
+            -4.013199806213379,
+            -0.13938023149967194
+          ],
+          [
+            1.8601300716400146,
+            4.535571575164795,
+            0.14444220066070557
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 252.02011147141457,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "keystonemergerange",
+      "user_name": "keystonemergerange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9380000233650208,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 24,
+      "variant": 1.172500029206276,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 915,
+        "polygons": 644,
+        "edges": 1357,
+        "bounding_box": [
+          [
+            -1.8235986232757568,
+            -4.013199806213379,
+            -0.14104491472244263
+          ],
+          [
+            1.8668899536132812,
+            4.535955905914307,
+            0.1445195972919464
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 84.0088291913271,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "polygontype",
+      "user_name": "polygontype",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 25,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "stonecount",
+      "user_name": "stonecount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 40,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 26,
+      "variant": 41,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 963,
+        "polygons": 686,
+        "edges": 1429,
+        "bounding_box": [
+          [
+            -1.8236737251281738,
+            -4.013199806213379,
+            -0.1405506432056427
+          ],
+          [
+            1.870825171470642,
+            4.535261631011963,
+            0.14349165558815002
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 78.00869564712048,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "stonethickness",
+      "user_name": "stonethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20499999821186066,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 27,
+      "variant": 0.2562499977648258,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8231548070907593,
+            -4.013199806213379,
+            -0.16582967340946198
+          ],
+          [
+            1.8691062927246094,
+            4.536827564239502,
+            0.16458363831043243
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.05300624668598175,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "stonewidth",
+      "user_name": "stonewidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6096000075340271,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 28,
+      "variant": 0.7620000094175339,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8990024328231812,
+            -4.013199806213379,
+            -0.1428810954093933
+          ],
+          [
+            1.9446868896484375,
+            4.612096309661865,
+            0.14024105668067932
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.23241205513477325,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "symmetry",
+      "user_name": "symmetry",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 29,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 947,
+        "polygons": 676,
+        "edges": 1409,
+        "bounding_box": [
+          [
+            -1.821016788482666,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 32.001792550086975,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "toptransformrange",
+      "user_name": "toptransformrange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 3.657599925994873,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 30,
+      "variant": 4.571999907493591,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "transformcontrols",
+      "user_name": "transformcontrols",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 31,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedcurvespacing",
+      "user_name": "warpedcurvespacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6096000075340271,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 32,
+      "variant": 0.7620000094175339,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 935,
+        "polygons": 668,
+        "edges": 1389,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.317999839782715,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 8.304800033569336,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedsliceenable",
+      "user_name": "warpedsliceenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 33,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 531,
+        "polygons": 320,
+        "edges": 781,
+        "bounding_box": [
+          [
+            -1.8154910802841187,
+            -4.013199806213379,
+            -0.13484519720077515
+          ],
+          [
+            1.870438814163208,
+            4.412877559661865,
+            0.1390916109085083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1368.1377919763327,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedsliceJitterY",
+      "user_name": "warpedsliceJitterY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 34,
+      "variant": 0.19050000235438347,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedsliceoffset",
+      "user_name": "warpedsliceoffset",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 35,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -3.9131999015808105,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.09999990463256836,
+      "restored": true
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedslicesmoothingangle",
+      "user_name": "warpedslicesmoothingangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.13962633907794952,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 36,
+      "variant": 0.1745329238474369,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 939,
+        "polygons": 668,
+        "edges": 1393,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -4.013199806213379,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 406,
+  "item_types": {
+    "schmNode": 98,
+    "rotation": 49,
+    "scale": 49,
+    "translation": 49,
+    "locator": 21,
+    "cmMathBasic": 19,
+    "genInfluence": 8,
+    "groupLocator": 8,
+    "setvmap.weight.item": 7,
+    "cmLogic": 6,
+    "bezierNode": 5,
+    "mesh": 5,
+    "shaderFolder": 5,
+    "stackOperator": 5,
+    "backdropSchm": 4,
+    "deform.bend": 4,
+    "setvmap.create.item": 4,
+    "xfrm.jitter.item": 4,
+    "cmMathMulti": 3,
+    "cmMeasureDistance": 3,
+    "falloff.radial": 3,
+    "mask": 3,
+    "pmodel.falloffSelOp": 3,
+    "pmodel.meshmerge": 3,
+    "cmLocatorsToArray": 2,
+    "edgeop.selop": 2,
+    "falloff.linear": 2,
+    "pmodel.createPolygons": 2,
+    "advancedMaterial": 1,
+    "assembly": 1,
+    "cmMath": 1,
+    "cmMatrixVector": 1,
+    "cmMeshInfo": 1,
+    "cRebuild.mOp": 1,
+    "curve.sweep": 1,
+    "curveBoolean.meshop.item": 1,
+    "deform.bezier": 1,
+    "edge.bevel.item": 1,
+    "edge.chamfer.item": 1,
+    "effector.clone.item": 1,
+    "effector.cutter.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.weight": 1,
+    "gen.pathsteps.item": 1,
+    "pmodel.linear": 1,
+    "pmodel.mergePolygons.item": 1,
+    "pmodel.pathGenCurve": 1,
+    "pmodel.splitEdges.item": 1,
+    "poly.julienne.item": 1,
+    "poly.setType.meshop.item": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "previous.selop": 1,
+    "prim.text.item": 1,
+    "scene": 1,
+    "symmetrize.meshop.item": 1,
+    "uv.create.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 5,
+      "vertices": 939,
+      "polygons": 668,
+      "edges": 1393,
+      "bounding_box": [
+        [
+          -1.8228093385696411,
+          -4.013199806213379,
+          -0.14022031426429749
+        ],
+        [
+          1.8685479164123535,
+          4.535955905914307,
+          0.1389622539281845
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh027",
+        "name": "mp_StackedStones01.lxp (mesh)",
+        "vertices": 25,
+        "polygons": 1,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -0.6705600023269653,
+            -4.013199806213379,
+            -2.931110998360964e-08
+          ],
+          [
+            0.6705600023269653,
+            3.3020002841949463,
+            2.931110998360964e-08
+          ]
+        ]
+      },
+      {
+        "id": "stones",
+        "name": "stones",
+        "vertices": 304,
+        "polygons": 222,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -0.06599998474121094,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      {
+        "id": "stone_OutputA",
+        "name": "stone_OutputA",
+        "vertices": 304,
+        "polygons": 222,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -0.06599998474121094,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      {
+        "id": "stones_OutputB",
+        "name": "stones_OutputB",
+        "vertices": 304,
+        "polygons": 222,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -0.3170170783996582,
+            -2.7939999103546143,
+            -0.14022031426429749
+          ],
+          [
+            0.3164851665496826,
+            2.7939999103546143,
+            0.1389622539281845
+          ]
+        ]
+      },
+      {
+        "id": "curve_01",
+        "name": "curve_01",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            -2.7939999103546143,
+            0.0
+          ],
+          [
+            0.0,
+            2.7939999103546143,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 36,
+  "controls": [
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "arch",
+      "user_name": "arch",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "archbendangle",
+      "user_name": "archbendangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 4.59719705581665,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendarchlength",
+      "user_name": "bendarchlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 8.255000114440918,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendbottom",
+      "user_name": "bendbottom",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendbottomangle",
+      "user_name": "bendbottomangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 3.7803831100463867,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendbottomlength",
+      "user_name": "bendbottomlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 13.335000038146973,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendcenter",
+      "user_name": "bendcenter",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendcenterangle",
+      "user_name": "bendcenterangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 3.7070794105529785,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bendcenterlength",
+      "user_name": "bendcenterlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.3246002197265625,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "bottomtransformrange",
+      "user_name": "bottomtransformrange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.349999904632568,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "centerfalloffadjust",
+      "user_name": "centerfalloffadjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.609724998474121,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "chamferdistance",
+      "user_name": "chamferdistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "edgebevel",
+      "user_name": "edgebevel",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "edgebevelvalue",
+      "user_name": "edgebevelvalue",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2238374948501587,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "edgechamfer",
+      "user_name": "edgechamfer",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "extraslicesvertical",
+      "user_name": "extraslicesvertical",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterX",
+      "user_name": "jitterX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.009999999776482582,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterXZseed",
+      "user_name": "jitterXZseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterY",
+      "user_name": "jitterY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterYRot",
+      "user_name": "jitterYRot",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03550000116229057,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterYseed",
+      "user_name": "jitterYseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 409,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "jitterZ",
+      "user_name": "jitterZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.031599998474121094,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "KeystoneMerge",
+      "user_name": "KeystoneMerge",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "keystonemergerange",
+      "user_name": "keystonemergerange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9380000233650208,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "polygontype",
+      "user_name": "polygontype",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "stonecount",
+      "user_name": "stonecount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 40,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "stonethickness",
+      "user_name": "stonethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20499999821186066,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "stonewidth",
+      "user_name": "stonewidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6096000075340271,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "symmetry",
+      "user_name": "symmetry",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "toptransformrange",
+      "user_name": "toptransformrange",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 3.657599925994873,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "transformcontrols",
+      "user_name": "transformcontrols",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedcurvespacing",
+      "user_name": "warpedcurvespacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6096000075340271,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedsliceenable",
+      "user_name": "warpedsliceenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedsliceJitterY",
+      "user_name": "warpedsliceJitterY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedsliceoffset",
+      "user_name": "warpedsliceoffset",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Stone_Controls",
+      "item_name": "Stone_Controls",
+      "item_type": "locator",
+      "channel": "warpedslicesmoothingangle",
+      "user_name": "warpedslicesmoothingangle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.13962633907794952,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\arch_StoneStackerBezier_01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 380,
+    "cached": true
+  },
+  "baseline_before_export": {
+    "totals": {
+      "mesh_count": 5,
+      "vertices": 939,
+      "polygons": 668,
+      "edges": 1393,
+      "bounding_box": [
+        [
+          -1.8228093385696411,
+          -4.013199806213379,
+          -0.14022031426429749
+        ],
+        [
+          1.8685479164123535,
+          4.535955905914307,
+          0.1389622539281845
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh027",
+        "name": "mp_StackedStones01.lxp (mesh)",
+        "vertices": 25,
+        "polygons": 1,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -0.6705600023269653,
+            -4.013199806213379,
+            -2.931110998360964e-08
+          ],
+          [
+            0.6705600023269653,
+            3.3020002841949463,
+            2.931110998360964e-08
+          ]
+        ]
+      },
+      {
+        "id": "stones",
+        "name": "stones",
+        "vertices": 304,
+        "polygons": 222,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -0.06599998474121094,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      {
+        "id": "stone_OutputA",
+        "name": "stone_OutputA",
+        "vertices": 304,
+        "polygons": 222,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -1.8228093385696411,
+            -0.06599998474121094,
+            -0.14022031426429749
+          ],
+          [
+            1.8685479164123535,
+            4.535955905914307,
+            0.1389622539281845
+          ]
+        ]
+      },
+      {
+        "id": "stones_OutputB",
+        "name": "stones_OutputB",
+        "vertices": 304,
+        "polygons": 222,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -0.3170170783996582,
+            -2.7939999103546143,
+            -0.14022031426429749
+          ],
+          [
+            0.3164851665496826,
+            2.7939999103546143,
+            0.1389622539281845
+          ]
+        ]
+      },
+      {
+        "id": "curve_01",
+        "name": "curve_01",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            -2.7939999103546143,
+            0.0
+          ],
+          [
+            0.0,
+            2.7939999103546143,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "responsive_control_count": 22,
+  "mutation_error_count": 0,
+  "restore_failure_count": 5,
+  "strongest_response": {
+    "item_id": "Stone_Controls",
+    "item_name": "Stone_Controls",
+    "item_type": "locator",
+    "channel": "edgebevel",
+    "user_name": "edgebevel",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 0,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 13,
+    "variant": 1,
+    "responded": true,
+    "response_score": 21888.04428999126,
+    "restored": false,
+    "restore_warning": "Baseline metric signature was not reproduced."
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\arch_StoneStackerBezier_01\\variant_v2__Stone_Controls__edgebevel.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 536,
+    "cached": true
+  },
+  "close_error": null,
+  "elapsed_seconds": 1.51
+}

@@ -1,0 +1,1084 @@
+{
+  "harness_version": 2,
+  "index": 47,
+  "path": "Tropism Assemblies\\Trunk Curve Gen.lxp",
+  "expected_missing_kit": true,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendAngle",
+      "user_name": "BendAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.5235987901687622,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.6544984877109528,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.002373810624703765,
+            4.440892098500626e-15,
+            -0.3210471570491791
+          ],
+          [
+            0.5773144364356995,
+            5.486400127410889,
+            1.5757355690002441
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.27461284887976944,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendHeightAdjust",
+      "user_name": "BendHeightAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5080000162124634,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.6350000202655792,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.002398459007963538,
+            4.440892098500626e-15,
+            -0.3331678509712219
+          ],
+          [
+            0.5773314237594604,
+            5.486400127410889,
+            1.2513474225997925
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.06193762714974582,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendLengthAdjust",
+      "user_name": "BendLengthAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.0023832812439650297,
+            4.440892098500626e-15,
+            -0.32533058524131775
+          ],
+          [
+            0.5773180723190308,
+            5.486400127410889,
+            1.2868601083755493
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.018559146439656615,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendVisible",
+      "user_name": "BendVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.0023825177922844887,
+            4.440892098500626e-15,
+            -0.3250461518764496
+          ],
+          [
+            0.5773178339004517,
+            5.486400127410889,
+            1.3051338195800781
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseAmplitudeScaling",
+      "user_name": "NoiseAmplitudeScaling",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.8880000114440918,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 1.1100000143051147,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.003623812459409237,
+            4.440892098500626e-15,
+            -0.3182028532028198
+          ],
+          [
+            0.5785251259803772,
+            5.486400127410889,
+            1.314413070678711
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.01857113651931286,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseFrequency",
+      "user_name": "NoiseFrequency",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.090000033378601,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1.3625000417232513,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            0.0,
+            4.440892098500626e-15,
+            -0.2872110605239868
+          ],
+          [
+            0.58148193359375,
+            5.486400127410889,
+            1.3486437797546387
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.08789166901260614,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseFrequencyScaling",
+      "user_name": "NoiseFrequencyScaling",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1.25,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            0.0,
+            4.440892098500626e-15,
+            -0.3385975956916809
+          ],
+          [
+            0.6113311052322388,
+            5.486400127410889,
+            1.2993398904800415
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.05574116203933954,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseOctaves",
+      "user_name": "NoiseOctaves",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 3,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 4,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.0032578485552221537,
+            4.440892098500626e-15,
+            -0.30925071239471436
+          ],
+          [
+            0.4739381670951843,
+            5.486400127410889,
+            1.3053818941116333
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.1202985115814954,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseSeed",
+      "user_name": "NoiseSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.008040918037295341,
+            4.440892098500626e-15,
+            -0.2856680750846863
+          ],
+          [
+            0.5614399909973145,
+            5.486400127410889,
+            1.3209419250488281
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.07672242540866137,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseStrength",
+      "user_name": "NoiseStrength",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.7200000286102295,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.9000000357627869,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.01444593071937561,
+            4.440892098500626e-15,
+            -0.35773396492004395
+          ],
+          [
+            0.6223301887512207,
+            5.486400127410889,
+            1.2988431453704834
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.09605425503104925,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseTransformVisible",
+      "user_name": "NoiseTransformVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.0023825177922844887,
+            4.440892098500626e-15,
+            -0.3250461518764496
+          ],
+          [
+            0.5773178339004517,
+            5.486400127410889,
+            1.3051338195800781
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "PointSpacing",
+      "user_name": "PointSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.09525000117719173,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 116,
+        "polygons": 2,
+        "edges": 114,
+        "bounding_box": [
+          [
+            -0.001271136337891221,
+            4.440892098500626e-15,
+            -0.3246816396713257
+          ],
+          [
+            0.586591899394989,
+            5.486400127410889,
+            1.3051338195800781
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 60.010749959154055,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "SpiralAmount",
+      "user_name": "SpiralAmount",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.08726646259971647,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.002644569845870137,
+            4.440892098500626e-15,
+            -0.33137911558151245
+          ],
+          [
+            0.5836714506149292,
+            5.486400127410889,
+            1.3041177988052368
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.013964653247967362,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "SpiralEnable",
+      "user_name": "SpiralEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.00801499467343092,
+            4.440892098500626e-15,
+            0.0
+          ],
+          [
+            0.00718334736302495,
+            5.486400127410889,
+            1.1565858125686646
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.0493611223064363,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "SpiralRadius",
+      "user_name": "SpiralRadius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0.2539999969303608,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.002304428955540061,
+            4.440892098500626e-15,
+            -0.38112562894821167
+          ],
+          [
+            0.7753695249557495,
+            5.486400127410889,
+            1.3540560007095337
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.30313143809325993,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TaperPerUnit",
+      "user_name": "TaperPerUnit",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            0.0,
+            4.440892098500626e-15,
+            -0.2948251962661743
+          ],
+          [
+            0.5588424801826477,
+            5.486400127410889,
+            1.284061312675476
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.07215133402496576,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TrunkLength",
+      "user_name": "TrunkLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.486400127410889,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 6.858000159263611,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 182,
+        "polygons": 2,
+        "edges": 180,
+        "bounding_box": [
+          [
+            -0.0015505470801144838,
+            -1.7763568394002505e-15,
+            -0.33254286646842957
+          ],
+          [
+            0.5773235559463501,
+            6.8580002784729,
+            1.3554174900054932
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 73.43021822883748,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TwistPerUnit",
+      "user_name": "TwistPerUnit",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 6.2831854820251465,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 7.853981852531433,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.002937918994575739,
+            4.440892098500626e-15,
+            -0.30848491191864014
+          ],
+          [
+            0.5719371438026428,
+            5.486400127410889,
+            1.0253416299819946
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.30228952085599303,
+      "restored": true
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "Visibility",
+      "user_name": "Visibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 2,
+        "vertices": 146,
+        "polygons": 2,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.0023825177922844887,
+            4.440892098500626e-15,
+            -0.3250461518764496
+          ],
+          [
+            0.5773178339004517,
+            5.486400127410889,
+            1.3051338195800781
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 140,
+  "item_types": {
+    "schmNode": 40,
+    "rotation": 17,
+    "scale": 17,
+    "translation": 17,
+    "shaderFolder": 5,
+    "backdropSchm": 4,
+    "groupLocator": 4,
+    "locator": 4,
+    "cmLogic": 3,
+    "genInfluence": 3,
+    "assembly": 2,
+    "curveParam": 2,
+    "elbow": 2,
+    "mesh": 2,
+    "stackOperator": 2,
+    "blend.falloff": 1,
+    "cmLocatorsToArray": 1,
+    "cmMathBasic": 1,
+    "cRebuild.mOp": 1,
+    "deform.bend": 1,
+    "deform.vortex": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "mask": 1,
+    "pmodel.createPolygons": 1,
+    "pmodel.meshmerge": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shNoiseFalloff.item": 1,
+    "txtrLocator": 1,
+    "val.Noise_Lump.RJJ": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 2,
+      "vertices": 146,
+      "polygons": 2,
+      "edges": 144,
+      "bounding_box": [
+        [
+          -0.0023825177922844887,
+          4.440892098500626e-15,
+          -0.3250461518764496
+        ],
+        [
+          0.5773178339004517,
+          5.486400127410889,
+          1.3051338195800781
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh028",
+        "name": "mpTrunk Gen",
+        "vertices": 73,
+        "polygons": 1,
+        "edges": 72,
+        "bounding_box": [
+          [
+            -0.0023825177922844887,
+            4.440892098500626e-15,
+            -0.3250461518764496
+          ],
+          [
+            0.5773178339004517,
+            5.213896751403809,
+            1.3051338195800781
+          ]
+        ]
+      },
+      {
+        "id": "mesh104",
+        "name": "Curve Falloff Mesh",
+        "vertices": 73,
+        "polygons": 1,
+        "edges": 72,
+        "bounding_box": [
+          [
+            0.0,
+            4.440892098500626e-15,
+            0.0
+          ],
+          [
+            0.0,
+            5.486400127410889,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 19,
+  "controls": [
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendAngle",
+      "user_name": "BendAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.5235987901687622,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendHeightAdjust",
+      "user_name": "BendHeightAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5080000162124634,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendLengthAdjust",
+      "user_name": "BendLengthAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "BendVisible",
+      "user_name": "BendVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseAmplitudeScaling",
+      "user_name": "NoiseAmplitudeScaling",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.8880000114440918,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseFrequency",
+      "user_name": "NoiseFrequency",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.090000033378601,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseFrequencyScaling",
+      "user_name": "NoiseFrequencyScaling",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseOctaves",
+      "user_name": "NoiseOctaves",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 3,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseSeed",
+      "user_name": "NoiseSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseStrength",
+      "user_name": "NoiseStrength",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.7200000286102295,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "NoiseTransformVisible",
+      "user_name": "NoiseTransformVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "PointSpacing",
+      "user_name": "PointSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "SpiralAmount",
+      "user_name": "SpiralAmount",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "SpiralEnable",
+      "user_name": "SpiralEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "SpiralRadius",
+      "user_name": "SpiralRadius",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TaperPerUnit",
+      "user_name": "TaperPerUnit",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TrunkLength",
+      "user_name": "TrunkLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.486400127410889,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "TwistPerUnit",
+      "user_name": "TwistPerUnit",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 6.2831854820251465,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TrunkCurveController",
+      "item_name": "Trunk Curve Controller",
+      "item_type": "locator",
+      "channel": "Visibility",
+      "user_name": "Visibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Trunk_Curve_Gen\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 258
+  },
+  "responsive_control_count": 16,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "TrunkCurveController",
+    "item_name": "Trunk Curve Controller",
+    "item_type": "locator",
+    "channel": "TrunkLength",
+    "user_name": "TrunkLength",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 5.486400127410889,
+    "forward_links": 2,
+    "reverse_links": 0,
+    "index": 17,
+    "variant": 6.858000159263611,
+    "responded": true,
+    "response_score": 73.43021822883748,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Trunk_Curve_Gen\\variant_v2__Trunk_Curve_Controller__TrunkLength.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 366
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.447
+}

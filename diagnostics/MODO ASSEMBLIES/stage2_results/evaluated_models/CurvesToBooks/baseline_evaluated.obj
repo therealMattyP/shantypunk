@@ -1,0 +1,7 @@
+# Evaluated geometry exported by Shantypunk Modo diagnostics
+o Alignment_Mesh
+v -45.7200012 -15.2399998 -45.7200012
+v 45.7200012 -15.2399998 -45.7200012
+v 45.7200012 -15.2399998 30.4799995
+v -45.7200012 -15.2399998 30.4799995
+f 1 4 3 2

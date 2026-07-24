@@ -1,0 +1,158 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\groinVault_HallwaySize\variant_v2__Groin_Vault_Controls__EdgeBevel.obj
+# Units	meters
+
+o groinVault_01.lxp (mesh)
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o arch_Curve_Z
+v 2.574 -0.145765 0
+v 2.5287 0.593866 0
+v 2.20253 1.53966 0
+v 2.07569 1.80764 0
+v 1.94885 2.07561 0
+v 0.752904 3.16327 0
+v 0.06433 3.14751 0
+v -0.624244 3.13175 0
+v -1.76583 2.17019 0
+v -1.96515 1.80764 0
+v -2.16447 1.44508 0
+v -2.39098 0.483523 0
+v -2.41816 -0.130002 0
+vn 0 0 1
+vt 0 0
+vt 0 0.0833333
+vt 0 0.166667
+vt 0 0.25
+vt 0 0.333333
+vt 0 0.416667
+vt 0 0.5
+vt 0 0.583333
+vt 0 0.666667
+vt 0 0.75
+vt 0 0.833333
+vt 0 0.916667
+vt 0 1
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+usemtl Default
+g Default
+f 1/1/1 2/2/1 3/3/1 4/4/1 5/5/1 6/6/1 7/7/1 8/8/1 9/9/1 10/10/1 11/11/1 12/12/1 13/13/1
+
+o arch_Curve_Z_In
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o arch_Curve_X
+v 0.064098 -0.151053 -2.06381
+v 0.064098 0.533096 -2.02635
+v 0.064098 1.38997 -1.75667
+v 0.064098 1.63275 -1.65179
+v 0.064098 1.87553 -1.54692
+v 0.064098 2.86093 -0.432627
+v 0.064098 2.84665 0.00871061
+v 0.064098 2.83237 0.450048
+v 0.064098 1.96122 1.52444
+v 0.064098 1.63275 1.68925
+v 0.064098 1.30428 1.85405
+v 0.064098 0.433127 2.04133
+v 0.064098 -0.136771 2.06381
+vn 1 0 0
+vt 0 0
+vt 0 0.0833333
+vt 0 0.166667
+vt 0 0.25
+vt 0 0.333333
+vt 0 0.416667
+vt 0 0.5
+vt 0 0.583333
+vt 0 0.666667
+vt 0 0.75
+vt 0 0.833333
+vt 0 0.916667
+vt 0 1
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+usemtl Default
+g Default
+f 14/14/2 15/15/2 16/16/2 17/17/2 18/18/2 19/19/2 20/20/2 21/21/2 22/22/2 23/23/2 24/24/2 25/25/2 26/26/2
+
+o archCurve_X_In
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o alignmentMesh
+v -149.175 0 -162.988
+v 58.0125 0 -162.988
+v 58.0125 0 245.863
+v -149.175 0 245.863
+vn 0 1 0
+vt 0 1
+vt 0 0
+vt 1 0
+vt 1 1
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+usemtl Default
+g Default
+f 27/27/3 30/28/3 29/29/3 28/30/3
+
+o Ribbing_Stones
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o brickArch_XMerged
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o brick_X2
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o brick_Z
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o brick_X
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o brick_Z2
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o arch_Curve_ReplicatorZ2
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o arch_Curve_ReplicatorZ
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o arch_Curve_ReplicatorX
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o arch_Curve_ReplicatorX_2
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o Mesh_BoolSub_X
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o Mesh_BoolSub_Z
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o RIb_Curves
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o intersectionCurve_X2
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o intersectionCurve_X
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o boolean_SubY
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o Bricks_Output
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o Volume_Cube
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o Mortar_X
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o Mortar_Z
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o mortarExtrudeCube_X
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl
+
+o mortarExtrudeCube_Z
+mtllib variant_v2__Groin_Vault_Controls__EdgeBevel.mtl

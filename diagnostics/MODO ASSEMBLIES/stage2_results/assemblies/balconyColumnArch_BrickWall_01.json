@@ -1,0 +1,1107 @@
+{
+  "harness_version": 2,
+  "index": 12,
+  "path": "balconyColumnArch_BrickWall_01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "basewallenable",
+      "user_name": "basewallenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 3790,
+        "polygons": 3118,
+        "edges": 6213,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 22344.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "brickchamferenable",
+      "user_name": "brickchamferenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 5182,
+        "polygons": 3946,
+        "edges": 7977,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 18360.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "brickchamferoffset",
+      "user_name": "brickchamferoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.003968749952036887,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 9262,
+        "polygons": 9046,
+        "edges": 17157,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "BrickSizeX",
+      "user_name": "BrickSizeX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.0,
+      "forward_links": 10,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 2.5,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 8378,
+        "polygons": 8145,
+        "edges": 15457,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.25
+          ],
+          [
+            60.0,
+            9.009849548339844,
+            1.25
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3497.4500007629395,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "BrickSizeY",
+      "user_name": "BrickSizeY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.7450000047683716,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.9312500059604645,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 9626,
+        "polygons": 9417,
+        "edges": 17857,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.9312499761581421,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            11.244850158691406,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1437.4212505817413,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "BrickSizeZ",
+      "user_name": "BrickSizeZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1.25,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 9262,
+        "polygons": 9046,
+        "edges": 17157,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "CountY",
+      "user_name": "CountY",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 12,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 13,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 9985,
+        "polygons": 9761,
+        "edges": 18502,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.761200904846191,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2783.7513513565063,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "groutoffset",
+      "user_name": "groutoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.007937499904073775,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 9262,
+        "polygons": 9046,
+        "edges": 17157,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.027312278747559,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.017462730407714844,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "leftendenable",
+      "user_name": "leftendenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 8974,
+        "polygons": 8734,
+        "edges": 16581,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1176.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "rightendenable",
+      "user_name": "rightendenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 8974,
+        "polygons": 8734,
+        "edges": 16581,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1176.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "wallend",
+      "user_name": "wallend",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 22.399999618530273,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 27.999999523162842,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 11134,
+        "polygons": 10954,
+        "edges": 20757,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7380.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "wallstart",
+      "user_name": "wallstart",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.3682999908924103,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": -0.46037498861551285,
+      "metrics": {
+        "mesh_count": 20,
+        "vertices": 9314,
+        "polygons": 9099,
+        "edges": 17257,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            -0.7450000047683716,
+            -1.0249996185302734
+          ],
+          [
+            48.0,
+            9.009849548339844,
+            1.0249996185302734
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 205.0,
+      "restored": true
+    }
+  ],
+  "item_count": 512,
+  "item_types": {
+    "schmNode": 119,
+    "rotation": 53,
+    "scale": 53,
+    "translation": 53,
+    "cmMathBasic": 45,
+    "mesh": 20,
+    "stackOperator": 18,
+    "backdropSchm": 17,
+    "pmodel.meshmerge": 15,
+    "groupLocator": 10,
+    "locator": 8,
+    "prim.cube.item": 8,
+    "replicator": 8,
+    "cmLogic": 7,
+    "genInfluence": 7,
+    "mask": 6,
+    "shaderFolder": 5,
+    "xfrm.push.item": 5,
+    "cmArrayOperator": 4,
+    "Expression": 4,
+    "pMod.generator": 4,
+    "advancedMaterial": 3,
+    "index.selop.item": 3,
+    "cmParticlesToArray": 2,
+    "effector.clone.item": 2,
+    "noteSchm": 2,
+    "pmodel.array": 2,
+    "polyop.selop": 2,
+    "assembly": 1,
+    "boolean.meshop.item": 1,
+    "cmLocatorsToArray": 1,
+    "cmMath": 1,
+    "cmMathMulti": 1,
+    "cmMathVector": 1,
+    "cmMeasureDistance": 1,
+    "cmMeshInfo": 1,
+    "cmVector3ToVector": 1,
+    "cmVectorByScalar": 1,
+    "cmVectorToVector3": 1,
+    "curve.sweep": 1,
+    "curvePtGen": 1,
+    "defaultShader": 1,
+    "deformFolder": 1,
+    "edge.chamfer.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "pMod.sieve": 1,
+    "pmodel.createPolygons": 1,
+    "pmodel.createVertex": 1,
+    "pmodel.materialTag.item": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shMeshFalloff.item": 1,
+    "xfrm.jitter.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 20,
+      "vertices": 9262,
+      "polygons": 9046,
+      "edges": 17157,
+      "bounding_box": [
+        [
+          -8.514458656311035,
+          -0.7450000047683716,
+          -1.0249996185302734
+        ],
+        [
+          48.0,
+          9.009849548339844,
+          1.0249996185302734
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh037",
+        "name": "brickWall_OCt11.lxp (mesh)",
+        "vertices": 52,
+        "polygons": 50,
+        "edges": 100,
+        "bounding_box": [
+          [
+            -1.3632999658584595,
+            -5.217135168322784e-09,
+            -0.43750011920928955
+          ],
+          [
+            22.947500228881836,
+            9.003499984741211,
+            0.4375
+          ]
+        ]
+      },
+      {
+        "id": "groutCurve",
+        "name": "groutCurve",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            -0.3682999908924103,
+            0.0,
+            0.0
+          ],
+          [
+            22.399999618530273,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "brickHalf_Right",
+        "name": "brickHalf_Right",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.5,
+            -0.7450000047683716,
+            -0.49364998936653137
+          ],
+          [
+            0.5,
+            2.659445946219752e-24,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "brick_Extra",
+        "name": "brick_Extra",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "brickHalf_Left",
+        "name": "brickHalf_Left",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.4963338375091553,
+            0.0036661741323769093,
+            -0.4963338375091553
+          ],
+          [
+            0.4963338375091553,
+            0.7413338422775269,
+            0.4963338375091553
+          ]
+        ]
+      },
+      {
+        "id": "curves_Duplicated",
+        "name": "curves_Duplicated",
+        "vertices": 24,
+        "polygons": 12,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.3682999908924103,
+            0.0,
+            0.0
+          ],
+          [
+            22.399999618530273,
+            8.264849662780762,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "brick",
+        "name": "brick",
+        "vertices": 24,
+        "polygons": 26,
+        "edges": 48,
+        "bounding_box": [
+          [
+            -0.5,
+            -5.336105231821879e-24,
+            -1.0
+          ],
+          [
+            0.5,
+            0.7450000047683716,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "plane_repLeft",
+        "name": "plane_repLeft",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -2.0,
+            0.0,
+            -0.5
+          ],
+          [
+            -1.0,
+            0.0,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "plane_repBase",
+        "name": "plane_repBase",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -1.0,
+            0.0,
+            -0.5
+          ],
+          [
+            1.0,
+            0.0,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "plane_repRight",
+        "name": "plane_repRight",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          [
+            1.0,
+            0.0,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "plane_repExtra",
+        "name": "plane_repExtra",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            1.0,
+            0.3725000023841858,
+            -0.5
+          ],
+          [
+            2.0,
+            0.3725000023841858,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "brickWall_Output",
+        "name": "brickWall_Output",
+        "vertices": 3024,
+        "polygons": 3276,
+        "edges": 6048,
+        "bounding_box": [
+          [
+            -1.368299961090088,
+            -9.546056389808655e-09,
+            -0.5
+          ],
+          [
+            23.701549530029297,
+            9.009849548339844,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "mesh011",
+        "name": "brickWall_Output (2)",
+        "vertices": 2148,
+        "polygons": 2172,
+        "edges": 4140,
+        "bounding_box": [
+          [
+            -1.368299961090088,
+            -9.546056389808655e-09,
+            -0.5
+          ],
+          [
+            19.68885040283203,
+            9.009849548339844,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "brickWall_Mesh",
+        "name": "brickWall_Mesh",
+        "vertices": 3024,
+        "polygons": 3276,
+        "edges": 6048,
+        "bounding_box": [
+          [
+            -1.368299961090088,
+            -9.546056389808655e-09,
+            -0.5
+          ],
+          [
+            23.701549530029297,
+            9.009849548339844,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "repPlanesMerged",
+        "name": "repPlanesMerged (3)",
+        "vertices": 24,
+        "polygons": 6,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -1.368299961090088,
+            0.7513499855995178,
+            -0.5
+          ],
+          [
+            -0.3682999610900879,
+            8.264849662780762,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "repPlanesMerged1",
+        "name": "repPlanesMerged (2)",
+        "vertices": 24,
+        "polygons": 6,
+        "edges": 24,
+        "bounding_box": [
+          [
+            22.701549530029297,
+            0.7513499855995178,
+            -0.5
+          ],
+          [
+            23.701549530029297,
+            8.264849662780762,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "repPlanesMerged2",
+        "name": "repPlanesMerged (4)",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            23.701549530029297,
+            8.637350082397461,
+            -0.5
+          ],
+          [
+            24.701549530029297,
+            8.637350082397461,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "repPlanesMerged3",
+        "name": "repPlanesMerged",
+        "vertices": 456,
+        "polygons": 114,
+        "edges": 456,
+        "bounding_box": [
+          [
+            -1.368299961090088,
+            0.0,
+            -0.5
+          ],
+          [
+            23.701549530029297,
+            8.264849662780762,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "vertexArray",
+        "name": "vertexArray",
+        "vertices": 300,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            48.0,
+            8.194999694824219,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh013",
+        "name": "meshFalloff_Cutter",
+        "vertices": 92,
+        "polygons": 50,
+        "edges": 140,
+        "bounding_box": [
+          [
+            -8.514458656311035,
+            0.0,
+            -1.0249996185302734
+          ],
+          [
+            8.514458656311035,
+            7.590000152587891,
+            1.0249996185302734
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 12,
+  "controls": [
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "basewallenable",
+      "user_name": "basewallenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "brickchamferenable",
+      "user_name": "brickchamferenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "brickchamferoffset",
+      "user_name": "brickchamferoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "BrickSizeX",
+      "user_name": "BrickSizeX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.0,
+      "forward_links": 10,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "BrickSizeY",
+      "user_name": "BrickSizeY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.7450000047683716,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "BrickSizeZ",
+      "user_name": "BrickSizeZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "CountY",
+      "user_name": "CountY",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 12,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "groutoffset",
+      "user_name": "groutoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "leftendenable",
+      "user_name": "leftendenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "rightendenable",
+      "user_name": "rightendenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "wallend",
+      "user_name": "wallend",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 22.399999618530273,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWall_Controls",
+      "item_name": "BrickWall_Controls",
+      "item_type": "locator",
+      "channel": "wallstart",
+      "user_name": "wallstart",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.3682999908924103,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\balconyColumnArch_BrickWall_01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 195164
+  },
+  "responsive_control_count": 10,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "BrickWall_Controls",
+    "item_name": "BrickWall_Controls",
+    "item_type": "locator",
+    "channel": "basewallenable",
+    "user_name": "basewallenable",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 1,
+    "variant": 0,
+    "responded": true,
+    "response_score": 22344.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\balconyColumnArch_BrickWall_01\\variant_v2__BrickWall_Controls__basewallenable.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 195899
+  },
+  "close_error": null,
+  "elapsed_seconds": 1.757
+}

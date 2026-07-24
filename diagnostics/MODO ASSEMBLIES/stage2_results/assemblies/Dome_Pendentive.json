@@ -1,0 +1,950 @@
+{
+  "harness_version": 2,
+  "index": 21,
+  "path": "Dome_Pendentive.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "ArchMultiplier",
+      "user_name": "ArchMultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.38999998569488525,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.48749998211860657,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 3374,
+        "polygons": 3016,
+        "edges": 6376,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3666.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "BaseDivisions",
+      "user_name": "BaseDivisions",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 7,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 8,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4576,
+        "polygons": 3624,
+        "edges": 8472,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 240.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "BaseHeight",
+      "user_name": "BaseHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 10.515600204467773,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 13.144500255584717,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 3390,
+        "polygons": 3032,
+        "edges": 6408,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3602.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "BaseWidth",
+      "user_name": "BaseWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 10.464799880981445,
+      "forward_links": 7,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 13.080999851226807,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 5102,
+        "polygons": 4032,
+        "edges": 9484,
+        "bounding_box": [
+          [
+            -26.161998748779297,
+            -26.161998748779297,
+            -26.161998748779297
+          ],
+          [
+            26.161998748779297,
+            26.161998748779297,
+            26.161998748779297
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2217.3943939208984,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "CylinderSides",
+      "user_name": "CylinderSides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 52,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 53,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4594,
+        "polygons": 3567,
+        "edges": 8441,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 170.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeDividisions",
+      "user_name": "DomeDividisions",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 24,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 25,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4552,
+        "polygons": 3594,
+        "edges": 8418,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 132.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeDividisionsY",
+      "user_name": "DomeDividisionsY",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 16,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 17,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4616,
+        "polygons": 3656,
+        "edges": 8544,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 384.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeEnable",
+      "user_name": "DomeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 3748,
+        "polygons": 2744,
+        "edges": 6768,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3172.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeRadiusAdjust",
+      "user_name": "DomeRadiusAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.1777999997138977,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": -0.22224999964237213,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4520,
+        "polygons": 3560,
+        "edges": 8352,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeRadiusY",
+      "user_name": "DomeRadiusY",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 1.25,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4520,
+        "polygons": 3560,
+        "edges": 8352,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeThickness",
+      "user_name": "DomeThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.028574999421834946,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": -0.03571874927729368,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4520,
+        "polygons": 3560,
+        "edges": 8352,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "PendentiveMultiplier",
+      "user_name": "PendentiveMultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.5680000185966492,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.7100000232458115,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4434,
+        "polygons": 3560,
+        "edges": 8280,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 158.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "PendentiveY",
+      "user_name": "PendentiveY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08254999667406082,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.10318749584257603,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4512,
+        "polygons": 3568,
+        "edges": 8352,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 16.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "SphereSides",
+      "user_name": "SphereSides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 15,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 16,
+      "metrics": {
+        "mesh_count": 8,
+        "vertices": 4760,
+        "polygons": 3790,
+        "edges": 8858,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -20.92959976196289,
+            -20.92959976196289
+          ],
+          [
+            20.92959976196289,
+            20.92959976196289,
+            20.92959976196289
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 976.0,
+      "restored": true
+    }
+  ],
+  "item_count": 165,
+  "item_types": {
+    "schmNode": 61,
+    "cmMathBasic": 14,
+    "rotation": 12,
+    "scale": 12,
+    "translation": 12,
+    "mesh": 8,
+    "stackOperator": 8,
+    "boolean.meshop.item": 5,
+    "shaderFolder": 5,
+    "backdropSchm": 4,
+    "prim.cylinder.item": 3,
+    "groupLocator": 2,
+    "locator": 2,
+    "prim.cube.item": 2,
+    "prim.sphere.item": 2,
+    "assembly": 1,
+    "cmLogic": 1,
+    "delete.meshop.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "genInfluence": 1,
+    "mask": 1,
+    "occlusion": 1,
+    "pmodel.meshmerge": 1,
+    "poly.smshift.item": 1,
+    "polyop.selop": 1,
+    "polyRender": 1,
+    "scene": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 8,
+      "vertices": 4520,
+      "polygons": 3560,
+      "edges": 8352,
+      "bounding_box": [
+        [
+          -20.92959976196289,
+          -20.92959976196289,
+          -20.92959976196289
+        ],
+        [
+          20.92959976196289,
+          20.92959976196289,
+          20.92959976196289
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh055",
+        "name": "cylinder_Z",
+        "vertices": 104,
+        "polygons": 54,
+        "edges": 156,
+        "bounding_box": [
+          [
+            -4.101083755493164,
+            -4.101083755493164,
+            -20.92959976196289
+          ],
+          [
+            4.101083755493164,
+            4.101083755493164,
+            20.92959976196289
+          ]
+        ]
+      },
+      {
+        "id": "mesh028",
+        "name": "cylinder_Y",
+        "vertices": 104,
+        "polygons": 54,
+        "edges": 156,
+        "bounding_box": [
+          [
+            -4.101083755493164,
+            -20.92959976196289,
+            -4.101083755493164
+          ],
+          [
+            4.101083755493164,
+            20.92959976196289,
+            4.101083755493164
+          ]
+        ]
+      },
+      {
+        "id": "mesh063",
+        "name": "cylinder_X",
+        "vertices": 104,
+        "polygons": 54,
+        "edges": 156,
+        "bounding_box": [
+          [
+            -20.92959976196289,
+            -4.101083755493164,
+            -4.101083755493164
+          ],
+          [
+            20.92959976196289,
+            4.101083755493164,
+            4.101083755493164
+          ]
+        ]
+      },
+      {
+        "id": "mesh033",
+        "name": "pendentive_Sphere_Sub",
+        "vertices": 1538,
+        "polygons": 1536,
+        "edges": 3072,
+        "bounding_box": [
+          [
+            -5.944006443023682,
+            -5.175250053405762,
+            -5.944006443023682
+          ],
+          [
+            5.944006443023682,
+            5.340350151062012,
+            5.944006443023682
+          ]
+        ]
+      },
+      {
+        "id": "mesh038",
+        "name": "pendentive_Base",
+        "vertices": 945,
+        "polygons": 520,
+        "edges": 1608,
+        "bounding_box": [
+          [
+            -5.232399940490723,
+            -1.3932512047176715e-05,
+            -5.232399940490723
+          ],
+          [
+            5.232399940490723,
+            5.257800102233887,
+            5.232399940490723
+          ]
+        ]
+      },
+      {
+        "id": "mesh077",
+        "name": "cube subtract Y",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -10.464799880981445,
+            -10.515600204467773,
+            -10.464799880981445
+          ],
+          [
+            10.464799880981445,
+            0.0,
+            10.464799880981445
+          ]
+        ]
+      },
+      {
+        "id": "mesh103",
+        "name": "Dome Pendentive Output",
+        "vertices": 1331,
+        "polygons": 928,
+        "edges": 2400,
+        "bounding_box": [
+          [
+            -5.232399940490723,
+            -1.3932512047176715e-05,
+            -5.232399940490723
+          ],
+          [
+            5.232399940490723,
+            10.49020004272461,
+            5.232399940490723
+          ]
+        ]
+      },
+      {
+        "id": "mesh001",
+        "name": "Dome",
+        "vertices": 386,
+        "polygons": 408,
+        "edges": 792,
+        "bounding_box": [
+          [
+            -5.054599761962891,
+            5.255093574523926,
+            -5.054599761962891
+          ],
+          [
+            5.054599761962891,
+            10.49020004272461,
+            5.054599761962891
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 14,
+  "controls": [
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "ArchMultiplier",
+      "user_name": "ArchMultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.38999998569488525,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "BaseDivisions",
+      "user_name": "BaseDivisions",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 7,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "BaseHeight",
+      "user_name": "BaseHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 10.515600204467773,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "BaseWidth",
+      "user_name": "BaseWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 10.464799880981445,
+      "forward_links": 7,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "CylinderSides",
+      "user_name": "CylinderSides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 52,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeDividisions",
+      "user_name": "DomeDividisions",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 24,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeDividisionsY",
+      "user_name": "DomeDividisionsY",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 16,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeEnable",
+      "user_name": "DomeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeRadiusAdjust",
+      "user_name": "DomeRadiusAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.1777999997138977,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeRadiusY",
+      "user_name": "DomeRadiusY",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "DomeThickness",
+      "user_name": "DomeThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.028574999421834946,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "PendentiveMultiplier",
+      "user_name": "PendentiveMultiplier",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.5680000185966492,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "PendentiveY",
+      "user_name": "PendentiveY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08254999667406082,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Pendentive Dome Controller",
+      "item_type": "locator",
+      "channel": "SphereSides",
+      "user_name": "SphereSides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 15,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Dome_Pendentive\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 496
+  },
+  "responsive_control_count": 11,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator090",
+    "item_name": "Pendentive Dome Controller",
+    "item_type": "locator",
+    "channel": "ArchMultiplier",
+    "user_name": "ArchMultiplier",
+    "channel_type": 2,
+    "storage_type": "float",
+    "eval_type": "float",
+    "original": 0.38999998569488525,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 1,
+    "variant": 0.48749998211860657,
+    "responded": true,
+    "response_score": 3666.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Dome_Pendentive\\variant_v2__Pendentive_Dome_Controller__ArchMultiplier.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 883
+  },
+  "close_error": null,
+  "elapsed_seconds": 1.717
+}

@@ -1,0 +1,1074 @@
+{
+  "harness_version": 2,
+  "index": 42,
+  "path": "Tropism Assemblies\\Fern Assembly.lxp",
+  "expected_missing_kit": true,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendLengthAdjust",
+      "user_name": "BendLengthAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.1355697512626648,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.011706799268722534,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendTip",
+      "user_name": "BendTip",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.8988445401191711,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 1.123555675148964,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.153206467628479,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.005929917097091675,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendTipLengthOffset",
+      "user_name": "BendTipLengthOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.13623978197574615,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.011036768555641174,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendTipOffset",
+      "user_name": "BendTipOffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.6000000238418579,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.7500000298023224,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.12067632377147675,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.026600226759910583,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondBendAngle",
+      "user_name": "FrondBendAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": -1.4241886138916016,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": -1.780235767364502,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.14683260023593903,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0004439502954483032,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondBendLengthAdjust",
+      "user_name": "FrondBendLengthAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.1475977897644043,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0003212392330169678,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondCount",
+      "user_name": "FrondCount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 45,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 46,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2726,
+        "polygons": 1341,
+        "edges": 3961,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.14922378957271576,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 150.00194723904133,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondLength",
+      "user_name": "FrondLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.2539999969303608,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.1512840986251831,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.004007548093795776,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondOffset",
+      "user_name": "FrondOffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.07999999821186066,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.09999999776482582,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.14727655053138733,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondRotationJitter",
+      "user_name": "FrondRotationJitter",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.06283185631036758,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.07853982038795948,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.14728529751300812,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 8.746981620788574e-06,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondRotationY",
+      "user_name": "FrondRotationY",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": -0.7853981852531433,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": -0.9817477315664291,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.1498601883649826,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.002583637833595276,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondScaleJitter",
+      "user_name": "FrondScaleJitter",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.07999999821186066,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.09999999776482582,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.14714282751083374,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.00013372302055358887,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondWidth",
+      "user_name": "FrondWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01054100040346384,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.0131762505043298,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.14729078114032745,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.4230608940124512e-05,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "StemBendAngle",
+      "user_name": "StemBendAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.38920843601226807,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.4865105450153351,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.16323906183242798,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.01596251130104065,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "StemBendStartOffset",
+      "user_name": "StemBendStartOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.11924644559621811,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.02803010493516922,
+      "restored": true
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "StemLength",
+      "user_name": "StemLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.45719999074935913,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 0.5714999884366989,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 2674,
+        "polygons": 1317,
+        "edges": 3887,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            -0.18007265031337738,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0030792620964348316,
+            0.8064500093460083
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.03279609978199005,
+      "restored": true
+    }
+  ],
+  "item_count": 236,
+  "item_types": {
+    "schmNode": 64,
+    "rotation": 30,
+    "scale": 30,
+    "translation": 30,
+    "mesh": 9,
+    "stackOperator": 8,
+    "cmMathBasic": 6,
+    "groupLocator": 5,
+    "locator": 5,
+    "shaderFolder": 5,
+    "backdropSchm": 4,
+    "deform.bend": 4,
+    "genInfluence": 4,
+    "cmLocatorsToArray": 2,
+    "cRebuild.mOp": 2,
+    "curve.sweep": 2,
+    "curvePtGen": 2,
+    "mask": 2,
+    "pMod.basic": 2,
+    "pmodel.createPolygons": 2,
+    "pmodel.invertPolys.item": 2,
+    "pmodel.meshmerge": 2,
+    "replicator": 2,
+    "advancedMaterial": 1,
+    "assembly": 1,
+    "cmMatrixCompose": 1,
+    "cmPathConstraint": 1,
+    "curveParam": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "pmodel.createVertex": 1,
+    "pmodel.materialTag.item": 1,
+    "polyRender": 1,
+    "prim.cylinder.item": 1,
+    "scene": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 9,
+      "vertices": 2674,
+      "polygons": 1317,
+      "edges": 3887,
+      "bounding_box": [
+        [
+          -0.6096000075340271,
+          -0.14727655053138733,
+          -0.40322500467300415
+        ],
+        [
+          0.6159499883651733,
+          0.0030792620964348316,
+          0.8064500093460083
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh102",
+        "name": "Stem Sweep",
+        "vertices": 117,
+        "polygons": 110,
+        "edges": 225,
+        "bounding_box": [
+          [
+            -0.0031267644371837378,
+            -0.0030792620964348316,
+            0.0
+          ],
+          [
+            0.0031267644371837378,
+            0.0030792620964348316,
+            0.45719999074935913
+          ]
+        ]
+      },
+      {
+        "id": "mesh112",
+        "name": "Stem Profile",
+        "vertices": 9,
+        "polygons": 1,
+        "edges": 9,
+        "bounding_box": [
+          [
+            -0.0031267644371837378,
+            0.0,
+            -0.00317499996162951
+          ],
+          [
+            0.0031267644371837378,
+            0.0,
+            0.0029835239984095097
+          ]
+        ]
+      },
+      {
+        "id": "mesh040",
+        "name": "Curve Center",
+        "vertices": 20,
+        "polygons": 1,
+        "edges": 19,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.45719999074935913
+          ]
+        ]
+      },
+      {
+        "id": "mesh058",
+        "name": "Curve Frond",
+        "vertices": 20,
+        "polygons": 1,
+        "edges": 19,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "mesh122",
+        "name": "Frond Sweep",
+        "vertices": 26,
+        "polygons": 12,
+        "edges": 37,
+        "bounding_box": [
+          [
+            -0.007316270377486944,
+            -3.1980434966882854e-10,
+            0.0
+          ],
+          [
+            0.007316270377486944,
+            3.1980434966882854e-10,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "mesh140",
+        "name": "Alignment",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.6096000075340271,
+            0.0,
+            -0.40322500467300415
+          ],
+          [
+            0.6159499883651733,
+            0.0,
+            0.8064500093460083
+          ]
+        ]
+      },
+      {
+        "id": "mesh212",
+        "name": "Fern Output",
+        "vertices": 2457,
+        "polygons": 1190,
+        "edges": 3555,
+        "bounding_box": [
+          [
+            -0.07876554131507874,
+            -0.14727655053138733,
+            -9.782263077795506e-05
+          ],
+          [
+            0.07658477127552032,
+            0.0030750404112040997,
+            0.4026714563369751
+          ]
+        ]
+      },
+      {
+        "id": "mesh001",
+        "name": "Curve Stem Second",
+        "vertices": 20,
+        "polygons": 1,
+        "edges": 19,
+        "bounding_box": [
+          [
+            -3.8402880875310075e-09,
+            -0.08785554766654968,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.4457440972328186
+          ]
+        ]
+      },
+      {
+        "id": "mesh017",
+        "name": "Curve Constraint Vertex",
+        "vertices": 1,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 16,
+  "controls": [
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendLengthAdjust",
+      "user_name": "BendLengthAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendTip",
+      "user_name": "BendTip",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.8988445401191711,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendTipLengthOffset",
+      "user_name": "BendTipLengthOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "BendTipOffset",
+      "user_name": "BendTipOffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.6000000238418579,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondBendAngle",
+      "user_name": "FrondBendAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": -1.4241886138916016,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondBendLengthAdjust",
+      "user_name": "FrondBendLengthAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondCount",
+      "user_name": "FrondCount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 45,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondLength",
+      "user_name": "FrondLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondOffset",
+      "user_name": "FrondOffset",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.07999999821186066,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondRotationJitter",
+      "user_name": "FrondRotationJitter",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.06283185631036758,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondRotationY",
+      "user_name": "FrondRotationY",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": -0.7853981852531433,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondScaleJitter",
+      "user_name": "FrondScaleJitter",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.07999999821186066,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "FrondWidth",
+      "user_name": "FrondWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01054100040346384,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "StemBendAngle",
+      "user_name": "StemBendAngle",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.38920843601226807,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "StemBendStartOffset",
+      "user_name": "StemBendStartOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator083",
+      "item_name": "Fern Controller",
+      "item_type": "locator",
+      "channel": "StemLength",
+      "user_name": "StemLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.45719999074935913,
+      "forward_links": 3,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Fern_Assembly\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 737
+  },
+  "responsive_control_count": 15,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator083",
+    "item_name": "Fern Controller",
+    "item_type": "locator",
+    "channel": "FrondCount",
+    "user_name": "FrondCount",
+    "channel_type": 1,
+    "storage_type": "integer",
+    "eval_type": "integer",
+    "original": 45,
+    "forward_links": 2,
+    "reverse_links": 0,
+    "index": 7,
+    "variant": 46,
+    "responded": true,
+    "response_score": 150.00194723904133,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tropism_Assemblies__Fern_Assembly\\variant_v2__Fern_Controller__FrondCount.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1017
+  },
+  "close_error": null,
+  "elapsed_seconds": 1.394
+}

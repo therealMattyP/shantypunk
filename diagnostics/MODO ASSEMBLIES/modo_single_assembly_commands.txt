@@ -1,0 +1,7 @@
+log.toConsole true
+log.toConsoleRolling true
+scene.open {D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\mp_Assemblies\BlockStrip_FromCurve.lxp}
+query sceneservice scene.index ?
+query sceneservice item.N ? all
+scene.close
+app.quit

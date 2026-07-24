@@ -1,0 +1,6 @@
+log.toConsole true
+log.toConsoleRolling true
+query platformservice appversion ?
+query platformservice appbuild ?
+query platformservice isheadless ?
+app.quit

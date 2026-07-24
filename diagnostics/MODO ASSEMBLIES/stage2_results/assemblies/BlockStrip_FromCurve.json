@@ -1,0 +1,568 @@
+{
+  "harness_version": 2,
+  "index": 13,
+  "path": "BlockStrip_FromCurve.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "BlockLength",
+      "user_name": "BlockLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9143999814987183,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1.1429999768733978,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5274770855903625,
+            3.0849132537841797,
+            -5.123106956481934
+          ],
+          [
+            0.5286880135536194,
+            3.573509931564331,
+            4.205187797546387
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0006617307662963867,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "BlockThickness",
+      "user_name": "BlockThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.45719999074935913,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.5714999884366989,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.529529333114624,
+            3.084916353225708,
+            -5.1230010986328125
+          ],
+          [
+            0.5254706144332886,
+            3.688753843307495,
+            4.241291046142578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.15611755847930908,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "BlockWidth",
+      "user_name": "BlockWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 1.25,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.6493147611618042,
+            3.074984073638916,
+            -5.174708366394043
+          ],
+          [
+            0.6585909724235535,
+            3.5751874446868896,
+            4.282678127288818
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.39178353548049927,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "chamfer",
+      "user_name": "chamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.019999999552965164,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.024999999441206455,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5275809168815613,
+            3.085052013397217,
+            -5.121612071990967
+          ],
+          [
+            0.5284935235977173,
+            3.573302984237671,
+            4.2042012214660645
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0035733580589294434,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "Distortion",
+      "user_name": "Distortion",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.3799999952316284,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.4749999940395355,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5438905954360962,
+            3.0764174461364746,
+            -5.192427635192871
+          ],
+          [
+            0.5446316003799438,
+            3.5826656818389893,
+            4.226861000061035
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.14034700393676758,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionScaleX",
+      "user_name": "DistortionScaleX",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1.25,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5183709859848022,
+            3.086418390274048,
+            -5.127504348754883
+          ],
+          [
+            0.5244478583335876,
+            3.5720179080963135,
+            4.2063798904418945
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.02258843183517456,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionScaleY",
+      "user_name": "DistortionScaleY",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.975000023841858,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 2.4687500298023224,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5186553001403809,
+            3.0884222984313965,
+            -5.146854400634766
+          ],
+          [
+            0.5219347476959229,
+            3.571734666824341,
+            4.282393932342529
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.12246847152709961,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionScaleZ",
+      "user_name": "DistortionScaleZ",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.14499999582767487,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.18124999478459358,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5325585007667542,
+            3.0812416076660156,
+            -5.051244735717773
+          ],
+          [
+            0.5326429009437561,
+            3.5651986598968506,
+            4.266251564025879
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.15342605113983154,
+      "restored": true
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionSeed",
+      "user_name": "DistortionSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 1,
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5328313112258911,
+            3.08589243888855,
+            -5.123856544494629
+          ],
+          [
+            0.5286215543746948,
+            3.574267864227295,
+            4.25296688079834
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.05507826805114746,
+      "restored": true
+    }
+  ],
+  "item_count": 46,
+  "item_types": {
+    "schmNode": 12,
+    "shaderFolder": 5,
+    "rotation": 3,
+    "scale": 3,
+    "translation": 3,
+    "poly.smshift.item": 2,
+    "assembly": 1,
+    "cRebuild.mOp": 1,
+    "curve.sweep": 1,
+    "edge.bridge.item": 1,
+    "edge.chamfer.item": 1,
+    "effector.clone.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "force.turbulence": 1,
+    "locator": 1,
+    "mask": 1,
+    "mesh": 1,
+    "pmodel.linear": 1,
+    "pmodel.splitEdges.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shEnforcerMOP.item": 1,
+    "stackOperator": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 1,
+      "vertices": 264,
+      "polygons": 286,
+      "edges": 528,
+      "bounding_box": [
+        [
+          -0.5280407667160034,
+          3.084916353225708,
+          -5.123106956481934
+        ],
+        [
+          0.5287147760391235,
+          3.573578119277954,
+          4.205187797546387
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh027",
+        "name": "curve_Input",
+        "vertices": 264,
+        "polygons": 286,
+        "edges": 528,
+        "bounding_box": [
+          [
+            -0.5280407667160034,
+            3.084916353225708,
+            -5.123106956481934
+          ],
+          [
+            0.5287147760391235,
+            3.573578119277954,
+            4.205187797546387
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 9,
+  "controls": [
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "BlockLength",
+      "user_name": "BlockLength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9143999814987183,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "BlockThickness",
+      "user_name": "BlockThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.45719999074935913,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "BlockWidth",
+      "user_name": "BlockWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "chamfer",
+      "user_name": "chamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.019999999552965164,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "Distortion",
+      "user_name": "Distortion",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.3799999952316284,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionScaleX",
+      "user_name": "DistortionScaleX",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionScaleY",
+      "user_name": "DistortionScaleY",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.975000023841858,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionScaleZ",
+      "user_name": "DistortionScaleZ",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.14499999582767487,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator051",
+      "item_name": "blockStrip_Controller",
+      "item_type": "locator",
+      "channel": "DistortionSeed",
+      "user_name": "DistortionSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\BlockStrip_FromCurve\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 351
+  },
+  "responsive_control_count": 9,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator051",
+    "item_name": "blockStrip_Controller",
+    "item_type": "locator",
+    "channel": "BlockWidth",
+    "user_name": "BlockWidth",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 1.0,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 3,
+    "variant": 1.25,
+    "responded": true,
+    "response_score": 0.39178353548049927,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\BlockStrip_FromCurve\\variant_v2__blockStrip_Controller__BlockWidth.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 419
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.405
+}

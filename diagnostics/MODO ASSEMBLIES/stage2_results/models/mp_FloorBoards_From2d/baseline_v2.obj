@@ -1,0 +1,29 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\mp_FloorBoards_From2d\baseline_v2.obj
+# Units	meters
+
+o curves1_Sweep
+mtllib baseline_v2.mtl
+
+o curves2_Sweep
+mtllib baseline_v2.mtl
+
+o curves_1
+mtllib baseline_v2.mtl
+
+o curves_2
+mtllib baseline_v2.mtl
+
+o borderEdges_Outer
+mtllib baseline_v2.mtl
+
+o FloorGen_Output
+mtllib baseline_v2.mtl
+
+o inputMesh
+mtllib baseline_v2.mtl
+
+o twiceWidth
+mtllib baseline_v2.mtl
+
+o plane
+mtllib baseline_v2.mtl

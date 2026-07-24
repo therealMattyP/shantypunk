@@ -1,0 +1,179 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Griddler\variant_v2__Griddler_Controller__GridSizeZ.obj
+# Units	meters
+
+o Griddler.lxp (mesh)
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Center Columns
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Borders
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Panel Volumes
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Center Column Volumes
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Borders Volumes
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o polyOriginal
+v -28.6 0 -1.8339
+v 43.9416 0 -1.8339
+v 43.9416 0 16.9723
+v -28.6 0 16.9723
+vn 0 1 0
+vt 0 1
+vt 0 0.5
+vt 0.5 0.5
+vt 0.5 1
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+usemtl Default
+g Default
+f 1/1/1 4/2/1 3/3/1 2/4/1
+
+o PolyMerged_In
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Mesh_GridDivided
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Room Volume_Export
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Walls_Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Wall Output
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Walls
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o planeGrid_Merged
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Wall
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o High Poly Ceiling Border
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Column
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Border Volume_Export
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Column Volume_Export
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Panel Volume_Export
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Slab Volume Export
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Border Volume Export
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Border Polys X
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Border Polys Z
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly_Wall_X
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Floor Border In
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Floor Border X
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o High Poly Ceiling Border X
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o border corners
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Ceiling
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Room Volume
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o HighPoly Floor Panel
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o FloorBorder_Polys
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o CornerColumns
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o BorderVolume_Out
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Column_Volume_0u1_1
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Panel Volumes
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o FloorBorders
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Border Perm
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Room Volume Perm
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o FloorBorders_Flat_Perm
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o FloorBorders_Perm
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Permanent
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Panel Volumes Perm
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Walls_Perm
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Room Volume Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Border Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Floor Border Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Panel_Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Border Peeler
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o High Poly Floor Border
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Column rep Polys
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl
+
+o Ceiling Rep Polys
+mtllib variant_v2__Griddler_Controller__GridSizeZ.mtl

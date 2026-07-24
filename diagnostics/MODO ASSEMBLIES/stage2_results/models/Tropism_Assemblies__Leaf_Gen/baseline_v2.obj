@@ -1,0 +1,8 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Tropism_Assemblies__Leaf_Gen\baseline_v2.obj
+# Units	meters
+
+o Leaf Gen.lxp (mesh)
+mtllib baseline_v2.mtl
+
+o Leaf Mesh
+mtllib baseline_v2.mtl

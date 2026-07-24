@@ -1,0 +1,133 @@
+{
+  "harness_version": 2,
+  "index": 2,
+  "path": "603010_Parts.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [],
+  "item_count": 66,
+  "item_types": {
+    "schmNode": 23,
+    "shaderFolder": 5,
+    "mask": 4,
+    "advancedMaterial": 3,
+    "mesh": 3,
+    "pmodel.materialTag.item": 3,
+    "rotation": 3,
+    "scale": 3,
+    "shSelectRandomNParts.item": 3,
+    "stackOperator": 3,
+    "translation": 3,
+    "delete.meshop.item": 2,
+    "pmodel.meshmerge": 2,
+    "assembly": 1,
+    "backdropSchm": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "polyRender": 1,
+    "scene": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 3,
+      "vertices": 0,
+      "polygons": 0,
+      "edges": 0,
+      "bounding_box": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh204",
+        "name": "60Percent_Mesh_01",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh027",
+        "name": "40_PercentMesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh305",
+        "name": "603010_Out",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 0,
+  "controls": [],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\603010_Parts\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 277
+  },
+  "responsive_control_count": 0,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "variant_export": {
+    "status": "skipped",
+    "reason": "No tested control changed aggregate mesh metrics."
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.241
+}

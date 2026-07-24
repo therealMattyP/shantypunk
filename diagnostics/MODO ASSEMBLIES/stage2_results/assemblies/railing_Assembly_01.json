@@ -1,0 +1,543 @@
+{
+  "harness_version": 2,
+  "index": 32,
+  "path": "railing_Assembly_01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Balcony",
+      "item_name": "Railing",
+      "item_type": "locator",
+      "channel": "balconyDepth",
+      "user_name": "balconyDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.3939499855041504,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 2.992437481880188,
+      "metrics": {
+        "mesh_count": 7,
+        "vertices": 274,
+        "polygons": 205,
+        "edges": 409,
+        "bounding_box": [
+          [
+            -0.03750000149011612,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.1158000230789185,
+            0.5383617281913757
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Balcony",
+      "item_name": "Railing",
+      "item_type": "locator",
+      "channel": "BalconyWidth",
+      "user_name": "BalconyWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.369999885559082,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 2.9624998569488525,
+      "metrics": {
+        "mesh_count": 7,
+        "vertices": 274,
+        "polygons": 205,
+        "edges": 409,
+        "bounding_box": [
+          [
+            -0.03750000149011612,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.1158000230789185,
+            0.5383617281913757
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Balcony",
+      "item_name": "Railing",
+      "item_type": "locator",
+      "channel": "floorThickness",
+      "user_name": "floorThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.14000000059604645,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": -0.17500000074505806,
+      "metrics": {
+        "mesh_count": 7,
+        "vertices": 274,
+        "polygons": 205,
+        "edges": 409,
+        "bounding_box": [
+          [
+            -0.03750000149011612,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.1158000230789185,
+            0.5383617281913757
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "balcony",
+      "item_name": "Railing_Assembly",
+      "item_type": "assembly",
+      "channel": "RailingHeight1",
+      "user_name": "RailingHeight1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.065000057220459,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 1.3312500715255737,
+      "metrics": {
+        "mesh_count": 7,
+        "vertices": 274,
+        "polygons": 205,
+        "edges": 409,
+        "bounding_box": [
+          [
+            -0.03750000149011612,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.3820500373840332,
+            0.5383617281913757
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.26625001430511475,
+      "restored": true
+    },
+    {
+      "item_id": "balcony",
+      "item_name": "Railing_Assembly",
+      "item_type": "assembly",
+      "channel": "RailingSpacing1",
+      "user_name": "RailingSpacing1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5049999952316284,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.6312499940395355,
+      "metrics": {
+        "mesh_count": 7,
+        "vertices": 226,
+        "polygons": 169,
+        "edges": 337,
+        "bounding_box": [
+          [
+            -0.03750000149011612,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.1158000230789185,
+            0.5383617281913757
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 156.0,
+      "restored": true
+    },
+    {
+      "item_id": "balcony",
+      "item_name": "Railing_Assembly",
+      "item_type": "assembly",
+      "channel": "RailingThickness1",
+      "user_name": "RailingThickness1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07500000298023224,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.0937500037252903,
+      "metrics": {
+        "mesh_count": 7,
+        "vertices": 274,
+        "polygons": 205,
+        "edges": 409,
+        "bounding_box": [
+          [
+            -0.046875,
+            -0.02539999969303608,
+            -3.8019866943359375
+          ],
+          [
+            1.7854300737380981,
+            1.1158000230789185,
+            0.5479521751403809
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.03644891828298569,
+      "restored": true
+    }
+  ],
+  "item_count": 177,
+  "item_types": {
+    "schmNode": 50,
+    "mask": 17,
+    "translation": 14,
+    "rotation": 13,
+    "scale": 13,
+    "stackOperator": 8,
+    "mesh": 7,
+    "advancedMaterial": 6,
+    "cmMathBasic": 6,
+    "backdropSchm": 5,
+    "pmodel.meshmerge": 5,
+    "shaderFolder": 5,
+    "groupLocator": 4,
+    "prim.cube.item": 3,
+    "cmMeshInfo": 2,
+    "delete.meshop.item": 2,
+    "index.selop.item": 2,
+    "assembly": 1,
+    "curvePtGen": 1,
+    "effector.clone.item": 1,
+    "effector.sweep.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "locator": 1,
+    "pmodel.linear": 1,
+    "pmodel.penGen": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "previous.selop": 1,
+    "replicator": 1,
+    "scene": 1,
+    "xfrm.push.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 7,
+      "vertices": 274,
+      "polygons": 205,
+      "edges": 409,
+      "bounding_box": [
+        [
+          -0.03750000149011612,
+          -0.02539999969303608,
+          -3.801589250564575
+        ],
+        [
+          1.7683440446853638,
+          1.1158000230789185,
+          0.5383617281913757
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "rail_Bottom",
+        "name": "rail_Bottom",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            1.53165602684021,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            0.02539999969303608,
+            0.5015894174575806
+          ]
+        ]
+      },
+      {
+        "id": "railMerge",
+        "name": "railMerge",
+        "vertices": 80,
+        "polygons": 60,
+        "edges": 120,
+        "bounding_box": [
+          [
+            1.53165602684021,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.0904000997543335,
+            0.5383617281913757
+          ]
+        ]
+      },
+      {
+        "id": "balusterRep_Merged",
+        "name": "balusterRep_Merged",
+        "vertices": 72,
+        "polygons": 54,
+        "edges": 108,
+        "bounding_box": [
+          [
+            1.567710280418396,
+            -0.02539999969303608,
+            -3.5772697925567627
+          ],
+          [
+            1.7383617162704468,
+            1.0904000997543335,
+            0.5383617281913757
+          ]
+        ]
+      },
+      {
+        "id": "balusterUnit",
+        "name": "balusterUnit",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.03750000149011612,
+            -0.02539999969303608,
+            -0.03750000149011612
+          ],
+          [
+            0.03750000149011612,
+            1.0904000997543335,
+            0.03750000149011612
+          ]
+        ]
+      },
+      {
+        "id": "railings_Merged",
+        "name": "railings_Merged",
+        "vertices": 16,
+        "polygons": 12,
+        "edges": 24,
+        "bounding_box": [
+          [
+            1.53165602684021,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.1158000230789185,
+            0.5015894174575806
+          ]
+        ]
+      },
+      {
+        "id": "balconyMerged",
+        "name": "railingMerged",
+        "vertices": 88,
+        "polygons": 66,
+        "edges": 132,
+        "bounding_box": [
+          [
+            1.53165602684021,
+            -0.02539999969303608,
+            -3.801589250564575
+          ],
+          [
+            1.7683440446853638,
+            1.1158000230789185,
+            0.5383617281913757
+          ]
+        ]
+      },
+      {
+        "id": "mesh029",
+        "name": "railingPolyLine",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            1.600000023841858,
+            0.0,
+            -3.799999952316284
+          ],
+          [
+            1.7000000476837158,
+            0.0,
+            0.5
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 6,
+  "controls": [
+    {
+      "item_id": "Balcony",
+      "item_name": "Railing",
+      "item_type": "locator",
+      "channel": "balconyDepth",
+      "user_name": "balconyDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.3939499855041504,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Balcony",
+      "item_name": "Railing",
+      "item_type": "locator",
+      "channel": "BalconyWidth",
+      "user_name": "BalconyWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.369999885559082,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Balcony",
+      "item_name": "Railing",
+      "item_type": "locator",
+      "channel": "floorThickness",
+      "user_name": "floorThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.14000000059604645,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "balcony",
+      "item_name": "Railing_Assembly",
+      "item_type": "assembly",
+      "channel": "RailingHeight1",
+      "user_name": "RailingHeight1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.065000057220459,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "balcony",
+      "item_name": "Railing_Assembly",
+      "item_type": "assembly",
+      "channel": "RailingSpacing1",
+      "user_name": "RailingSpacing1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5049999952316284,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "balcony",
+      "item_name": "Railing_Assembly",
+      "item_type": "assembly",
+      "channel": "RailingThickness1",
+      "user_name": "RailingThickness1",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07500000298023224,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\railing_Assembly_01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 533
+  },
+  "responsive_control_count": 3,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "balcony",
+    "item_name": "Railing_Assembly",
+    "item_type": "assembly",
+    "channel": "RailingSpacing1",
+    "user_name": "RailingSpacing1",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.5049999952316284,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 5,
+    "variant": 0.6312499940395355,
+    "responded": true,
+    "response_score": 156.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\railing_Assembly_01\\variant_v2__Railing_Assembly__RailingSpacing1.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 805
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.314
+}

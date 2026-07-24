@@ -1,0 +1,158 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\groinVault_01\baseline_v2.obj
+# Units	meters
+
+o groinVault_01.lxp (mesh)
+mtllib baseline_v2.mtl
+
+o arch_Curve_Z
+v 7.0358 -0.25 0
+v 6.9088 2.1336 0
+v 5.9944 5.1816 0
+v 5.6388 6.0452 0
+v 5.2832 6.9088 0
+v 1.9304 10.414 0
+v 0 10.3632 0
+v -1.9304 10.3124 0
+v -5.1308 7.2136 0
+v -5.6896 6.0452 0
+v -6.2484 4.8768 0
+v -6.8834 1.778 0
+v -6.9596 -0.1992 0
+vn 0 0 1
+vt 0 0
+vt 0 0.0833333
+vt 0 0.166667
+vt 0 0.25
+vt 0 0.333333
+vt 0 0.416667
+vt 0 0.5
+vt 0 0.583333
+vt 0 0.666667
+vt 0 0.75
+vt 0 0.833333
+vt 0 0.916667
+vt 0 1
+mtllib baseline_v2.mtl
+usemtl Default
+g Default
+f 1/1/1 2/2/1 3/3/1 4/4/1 5/5/1 6/6/1 7/7/1 8/8/1 9/9/1 10/10/1 11/11/1 12/12/1 13/13/1
+
+o arch_Curve_Z_In
+mtllib baseline_v2.mtl
+
+o arch_Curve_X
+v 0.0381 -0.3 -9.02703
+v 0.0381 2.1336 -8.8632
+v 0.0381 5.1816 -7.68363
+v 0.0381 6.0452 -7.2249
+v 0.0381 6.9088 -6.76618
+v 0.0381 10.414 -1.8923
+v 0.0381 10.3632 0.0381
+v 0.0381 10.3124 1.9685
+v 0.0381 7.2136 6.66788
+v 0.0381 6.0452 7.38873
+v 0.0381 4.8768 8.10958
+v 0.0381 1.778 8.92874
+v 0.0381 -0.2492 9.02703
+vn 1 0 0
+vt 0 0
+vt 0 0.0833333
+vt 0 0.166667
+vt 0 0.25
+vt 0 0.333333
+vt 0 0.416667
+vt 0 0.5
+vt 0 0.583333
+vt 0 0.666667
+vt 0 0.75
+vt 0 0.833333
+vt 0 0.916667
+vt 0 1
+mtllib baseline_v2.mtl
+usemtl Default
+g Default
+f 14/14/2 15/15/2 16/16/2 17/17/2 18/18/2 19/19/2 20/20/2 21/21/2 22/22/2 23/23/2 24/24/2 25/25/2 26/26/2
+
+o archCurve_X_In
+mtllib baseline_v2.mtl
+
+o alignmentMesh
+v -149.175 0 -162.988
+v 58.0125 0 -162.988
+v 58.0125 0 245.863
+v -149.175 0 245.863
+vn 0 1 0
+vt 0 1
+vt 0 0
+vt 1 0
+vt 1 1
+mtllib baseline_v2.mtl
+usemtl Default
+g Default
+f 27/27/3 30/28/3 29/29/3 28/30/3
+
+o Ribbing_Stones
+mtllib baseline_v2.mtl
+
+o brickArch_XMerged
+mtllib baseline_v2.mtl
+
+o brick_X2
+mtllib baseline_v2.mtl
+
+o brick_Z
+mtllib baseline_v2.mtl
+
+o brick_X
+mtllib baseline_v2.mtl
+
+o brick_Z2
+mtllib baseline_v2.mtl
+
+o arch_Curve_ReplicatorZ2
+mtllib baseline_v2.mtl
+
+o arch_Curve_ReplicatorZ
+mtllib baseline_v2.mtl
+
+o arch_Curve_ReplicatorX
+mtllib baseline_v2.mtl
+
+o arch_Curve_ReplicatorX_2
+mtllib baseline_v2.mtl
+
+o Mesh_BoolSub_X
+mtllib baseline_v2.mtl
+
+o Mesh_BoolSub_Z
+mtllib baseline_v2.mtl
+
+o RIb_Curves
+mtllib baseline_v2.mtl
+
+o intersectionCurve_X2
+mtllib baseline_v2.mtl
+
+o intersectionCurve_X
+mtllib baseline_v2.mtl
+
+o boolean_SubY
+mtllib baseline_v2.mtl
+
+o Bricks_Output
+mtllib baseline_v2.mtl
+
+o Volume_Cube
+mtllib baseline_v2.mtl
+
+o Mortar_X
+mtllib baseline_v2.mtl
+
+o Mortar_Z
+mtllib baseline_v2.mtl
+
+o mortarExtrudeCube_X
+mtllib baseline_v2.mtl
+
+o mortarExtrudeCube_Z
+mtllib baseline_v2.mtl

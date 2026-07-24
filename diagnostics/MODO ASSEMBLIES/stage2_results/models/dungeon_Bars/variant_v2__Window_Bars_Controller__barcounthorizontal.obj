@@ -1,0 +1,53 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\dungeon_Bars\variant_v2__Window_Bars_Controller__barcounthorizontal.obj
+# Units	meters
+
+o bars_Output
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o bars_Merged
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o barEndsMerged_Horizontal
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o barsRep_Merged
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o bars_EndsVert_Merged
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o mountsVertical_Mesh
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o endMounts_merged
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o rings
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o bars01_Modular
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o cylinder_ends_Mesh
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o cylinder vertical
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o cylinder horizontal
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o mount_horizontal
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o mount_Vertical
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o endsVertical_Merged
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o cylinder_EndHorizontal
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl
+
+o torus
+mtllib variant_v2__Window_Bars_Controller__barcounthorizontal.mtl

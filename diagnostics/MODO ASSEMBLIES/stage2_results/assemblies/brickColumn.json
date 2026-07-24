@@ -1,0 +1,2638 @@
+{
+  "harness_version": 2,
+  "index": 15,
+  "path": "brickColumn.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "archbooleanvisible",
+      "user_name": "archbooleanvisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "archclonenumberoffsetX",
+      "user_name": "archclonenumberoffsetX",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": -1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": -2,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "archclonenumberoffsetZ",
+      "user_name": "archclonenumberoffsetZ",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanarch",
+      "user_name": "booleanarch",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanarchadjustthickness",
+      "user_name": "booleanarchadjustthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.11429999768733978,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.14287499710917473,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurve",
+      "user_name": "booleancurve",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurveadjusend",
+      "user_name": "booleancurveadjusend",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2192000150680542,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1.5240000188350677,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurveadjust",
+      "user_name": "booleancurveadjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurveadjustsides",
+      "user_name": "booleancurveadjustsides",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanlinear",
+      "user_name": "booleanlinear",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13807,
+        "polygons": 14905,
+        "edges": 27530,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 266.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanlinearadjustends",
+      "user_name": "booleanlinearadjustends",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.2349500060081482,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": -0.29368750751018524,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanlinearadjustsides",
+      "user_name": "booleanlinearadjustsides",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "brickchamferenable",
+      "user_name": "brickchamferenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 4619,
+        "polygons": 3439,
+        "edges": 6878,
+        "bounding_box": [
+          [
+            -0.524601936340332,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 41040.00030553341,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "brickchamferoffset",
+      "user_name": "brickchamferoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.003968749952036887,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242200493812561,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7.635354995727539e-05,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "bricksizeX",
+      "user_name": "bricksizeX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2651124894618988,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0.3313906118273735,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 11915,
+        "polygons": 12863,
+        "edges": 23750,
+        "bounding_box": [
+          [
+            -0.535368800163269,
+            -0.5035203695297241,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7448.023941278458,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "bricksizeY",
+      "user_name": "bricksizeY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.12065000087022781,
+      "forward_links": 19,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 0.15081250108778477,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5250559449195862,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0007595419883728027,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "bricksizeZ",
+      "user_name": "bricksizeZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08889999985694885,
+      "forward_links": 15,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 0.11112499982118607,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5352408289909363,
+            -0.5017639398574829,
+            -0.5127624869346619
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.03316938877105713,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "clonenumberx",
+      "user_name": "clonenumberx",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "clonenumberZ",
+      "user_name": "clonenumberZ",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "columndepth",
+      "user_name": "columndepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9143999814987183,
+      "forward_links": 11,
+      "reverse_links": 0,
+      "index": 20,
+      "variant": 1.1429999768733978,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 14651,
+        "polygons": 15827,
+        "edges": 29222,
+        "bounding_box": [
+          [
+            -0.6416011452674866,
+            -0.6049515008926392,
+            -0.6159499883651733
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3724.3459047675133,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "columnwidth",
+      "user_name": "columnwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9398000240325928,
+      "forward_links": 12,
+      "reverse_links": 0,
+      "index": 21,
+      "variant": 1.174750030040741,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 15563,
+        "polygons": 16815,
+        "edges": 31046,
+        "bounding_box": [
+          [
+            -0.5873750448226929,
+            -0.4906514883041382,
+            -0.6169241666793823
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7448.178352832794,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "curvebooleanvisible",
+      "user_name": "curvebooleanvisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 22,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "curveinput",
+      "user_name": "curveinput",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 23,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "curveinputgrout",
+      "user_name": "curveinputgrout",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 24,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutadjustX",
+      "user_name": "groutadjustX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.05079999938607216,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 25,
+      "variant": -0.0634999992325902,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutadjustY",
+      "user_name": "groutadjustY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.009525000117719173,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 26,
+      "variant": 0.011906250147148967,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutadjustZ",
+      "user_name": "groutadjustZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.02539999969303608,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 27,
+      "variant": -0.0317499996162951,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutbrickcontract",
+      "user_name": "groutbrickcontract",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.019050000235438347,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 28,
+      "variant": -0.023812500294297934,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5212885141372681,
+            -0.48790186643600464,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.005757510662078857,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "jitterrotate",
+      "user_name": "jitterrotate",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 29,
+      "variant": 0.09525000117719173,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5260864496231079,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0017900466918945312,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "jittertranslateXZ",
+      "user_name": "jittertranslateXZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 30,
+      "variant": 0.0317499996162951,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5300420522689819,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.005745649337768555,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "linearbooleanvisible",
+      "user_name": "linearbooleanvisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 31,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "linearcolumn",
+      "user_name": "linearcolumn",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 32,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 2203,
+        "polygons": 2359,
+        "edges": 4358,
+        "bounding_box": [
+          [
+            -0.4699000120162964,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 47056.054396390915,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "lineargrout",
+      "user_name": "lineargrout",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 33,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13719,
+        "polygons": 14826,
+        "edges": 27370,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 61.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "offsetX",
+      "user_name": "offsetX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 4.572000026702881,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 34,
+      "variant": 5.715000033378601,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "offsetZ",
+      "user_name": "offsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -1.8287999629974365,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 35,
+      "variant": -2.2859999537467957,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "replicatoroffset",
+      "user_name": "replicatoroffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 36,
+      "variant": 0.007937499904073775,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.52512127161026,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.0008248686790466309,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "replicatorscale",
+      "user_name": "replicatorscale",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 37,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.5689407587051392,
+            -0.4906514883041382,
+            -0.5331476330757141
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.07614201307296753,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "replicatortwist",
+      "user_name": "replicatortwist",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.012217304669320583,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 38,
+      "variant": 0.01527163083665073,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 13739,
+        "polygons": 14839,
+        "edges": 27398,
+        "bounding_box": [
+          [
+            -0.524455189704895,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.00015878677368164062,
+      "restored": true
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "rowcount",
+      "user_name": "rowcount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 15,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 39,
+      "variant": 16,
+      "metrics": {
+        "mesh_count": 31,
+        "vertices": 14460,
+        "polygons": 15619,
+        "edges": 28838,
+        "bounding_box": [
+          [
+            -0.5275425314903259,
+            -0.4906514883041382,
+            -0.5016499757766724
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2941.003246128559,
+      "restored": true
+    }
+  ],
+  "item_count": 705,
+  "item_types": {
+    "schmNode": 189,
+    "rotation": 71,
+    "scale": 71,
+    "translation": 71,
+    "cmMathBasic": 66,
+    "mesh": 31,
+    "stackOperator": 25,
+    "locator": 21,
+    "pmodel.meshmerge": 18,
+    "genInfluence": 13,
+    "groupLocator": 12,
+    "poly.julienne.item": 7,
+    "curve.sweep": 6,
+    "effector.clone.item": 6,
+    "pmodel.createPolygons": 6,
+    "poly.smshift.item": 6,
+    "cmLogic": 5,
+    "shaderFolder": 5,
+    "shSelectByNormal.item": 5,
+    "xfrm.push.item": 5,
+    "cmLocatorsToArray": 4,
+    "Expression": 4,
+    "pmodel.splitEdges.item": 4,
+    "prim.cube.item": 4,
+    "xfrm.jitter.item": 4,
+    "mask": 3,
+    "pmodel.array": 3,
+    "pmodel.materialTag.item": 3,
+    "replicator": 3,
+    "advancedMaterial": 2,
+    "backdropSchm": 2,
+    "cmArrayOperator": 2,
+    "cmCurveToArray": 2,
+    "cmMathMulti": 2,
+    "edge.chamfer.item": 2,
+    "pMod.generator": 2,
+    "poly.extrude.item": 2,
+    "previous.selop": 2,
+    "assembly": 1,
+    "boolean.meshop.item": 1,
+    "cmCurveProbe": 1,
+    "cmMath": 1,
+    "connect.selop.item": 1,
+    "curvePtGen": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "pMod.basic": 1,
+    "pmodel.createVertex": 1,
+    "pmodel.linear": 1,
+    "poly.bevel.item": 1,
+    "polyop.selop": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shSelectByRandom.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 31,
+      "vertices": 13739,
+      "polygons": 14839,
+      "edges": 27398,
+      "bounding_box": [
+        [
+          -0.5242964029312134,
+          -0.4906514883041382,
+          -0.5016499757766724
+        ],
+        [
+          4.70707893371582,
+          6.392165660858154,
+          1.1937999725341797
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh186",
+        "name": "runningBond_2ndCourse",
+        "vertices": 720,
+        "polygons": 780,
+        "edges": 1440,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            0.01099852193146944,
+            -0.4906514585018158
+          ],
+          [
+            0.4589014947414398,
+            0.23030148446559906,
+            0.4906514585018158
+          ]
+        ]
+      },
+      {
+        "id": "mesh360",
+        "name": "bricks_X3",
+        "vertices": 72,
+        "polygons": 78,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.37000149488449097,
+            0.13164852559566498,
+            0.42374852299690247
+          ],
+          [
+            0.37000149488449097,
+            0.23030148446559906,
+            0.4906514585018158
+          ]
+        ]
+      },
+      {
+        "id": "mesh282",
+        "name": "curve_Z2",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.12065000087022781,
+            -0.5016499757766724
+          ],
+          [
+            0.0,
+            0.12065000087022781,
+            0.5016499757766724
+          ]
+        ]
+      },
+      {
+        "id": "mesh331",
+        "name": "curve_X2",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            -0.38100001215934753,
+            0.12065000087022781,
+            0.0
+          ],
+          [
+            0.38100001215934753,
+            0.12065000087022781,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh224",
+        "name": "verts",
+        "vertices": 16,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.619499921798706,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh036",
+        "name": "bricks_Z",
+        "vertices": 96,
+        "polygons": 104,
+        "edges": 192,
+        "bounding_box": [
+          [
+            0.3919985592365265,
+            0.010998522862792015,
+            -0.40175148844718933
+          ],
+          [
+            0.4589014947414398,
+            0.10965147614479065,
+            0.40175148844718933
+          ]
+        ]
+      },
+      {
+        "id": "mesh185",
+        "name": "bricks_Z2",
+        "vertices": 96,
+        "polygons": 104,
+        "edges": 192,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            0.010998522862792015,
+            -0.40175148844718933
+          ],
+          [
+            -0.3919985592365265,
+            0.10965147614479065,
+            0.40175148844718933
+          ]
+        ]
+      },
+      {
+        "id": "mesh229",
+        "name": "bricks_Z3",
+        "vertices": 96,
+        "polygons": 104,
+        "edges": 192,
+        "bounding_box": [
+          [
+            0.3919985592365265,
+            0.13164852559566498,
+            -0.4906514585018158
+          ],
+          [
+            0.4589014947414398,
+            0.23030148446559906,
+            0.4906514585018158
+          ]
+        ]
+      },
+      {
+        "id": "mesh298",
+        "name": "bricksZ4",
+        "vertices": 96,
+        "polygons": 104,
+        "edges": 192,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            0.13164852559566498,
+            -0.4906514585018158
+          ],
+          [
+            -0.3919985592365265,
+            0.23030148446559906,
+            0.4906514585018158
+          ]
+        ]
+      },
+      {
+        "id": "mesh148",
+        "name": "bricks_X",
+        "vertices": 96,
+        "polygons": 104,
+        "edges": 192,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            0.01099852193146944,
+            0.42374852299690247
+          ],
+          [
+            0.4589014947414398,
+            0.10965147614479065,
+            0.4906514585018158
+          ]
+        ]
+      },
+      {
+        "id": "mesh166",
+        "name": "bricks_X2",
+        "vertices": 96,
+        "polygons": 104,
+        "edges": 192,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            0.01099852193146944,
+            -0.4906514585018158
+          ],
+          [
+            0.4589014947414398,
+            0.10965147614479065,
+            -0.42374852299690247
+          ]
+        ]
+      },
+      {
+        "id": "mesh386",
+        "name": "bricksX4",
+        "vertices": 72,
+        "polygons": 78,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -0.37000149488449097,
+            0.13164852559566498,
+            -0.4906514585018158
+          ],
+          [
+            0.37000149488449097,
+            0.23030148446559906,
+            -0.42374852299690247
+          ]
+        ]
+      },
+      {
+        "id": "mesh073",
+        "name": "Brick Column Output",
+        "vertices": 11528,
+        "polygons": 12486,
+        "edges": 23052,
+        "bounding_box": [
+          [
+            -0.5242964029312134,
+            0.0,
+            -0.49561241269111633
+          ],
+          [
+            0.5245624780654907,
+            3.86004900932312,
+            0.4965938627719879
+          ]
+        ]
+      },
+      {
+        "id": "mesh107",
+        "name": "groutCube",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.44449999928474426,
+            0.0,
+            -0.44449999928474426
+          ],
+          [
+            0.44449999928474426,
+            0.0,
+            0.44449999928474426
+          ]
+        ]
+      },
+      {
+        "id": "mesh114",
+        "name": "curveSweep_Grout",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh208",
+        "name": "curveMerged_Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh093",
+        "name": "inputCurve_Merged",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh070",
+        "name": "particleGen1",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh075",
+        "name": "particleGen2",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh216",
+        "name": "Boolean_In",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh183",
+        "name": "booleanLinear",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh089",
+        "name": "input curve",
+        "vertices": 11,
+        "polygons": 1,
+        "edges": 2,
+        "bounding_box": [
+          [
+            -0.18587914109230042,
+            3.0231282711029053,
+            0.012699972838163376
+          ],
+          [
+            4.70707893371582,
+            6.392165660858154,
+            1.1937999725341797
+          ]
+        ]
+      },
+      {
+        "id": "mesh198",
+        "name": "curveBricks_Merged",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh174",
+        "name": "grout_Linear",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.44449999928474426,
+            0.0,
+            -0.44449999928474426
+          ],
+          [
+            0.44449999928474426,
+            3.8512749671936035,
+            0.44449999928474426
+          ]
+        ]
+      },
+      {
+        "id": "mesh209",
+        "name": "curveBoolean",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh142",
+        "name": "booleanArch_Mesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh243",
+        "name": "curveSweepGroutCube",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.44449999928474426,
+            0.0,
+            -0.44449999928474426
+          ],
+          [
+            0.44449999928474426,
+            0.0,
+            0.44449999928474426
+          ]
+        ]
+      },
+      {
+        "id": "mesh124",
+        "name": "Curve_X",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            -0.4699000120162964,
+            0.0,
+            0.0
+          ],
+          [
+            0.4699000120162964,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh132",
+        "name": "Curve_Z",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            -0.4127500057220459
+          ],
+          [
+            0.0,
+            0.0,
+            0.4127500057220459
+          ]
+        ]
+      },
+      {
+        "id": "mesh094",
+        "name": "BrickStrip01",
+        "vertices": 384,
+        "polygons": 416,
+        "edges": 768,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            -0.4906514883041382,
+            0.01099848747253418
+          ],
+          [
+            0.4589014947414398,
+            0.4906514585018158,
+            0.10965150594711304
+          ]
+        ]
+      },
+      {
+        "id": "mesh076",
+        "name": "BrickStrip02",
+        "vertices": 336,
+        "polygons": 364,
+        "edges": 672,
+        "bounding_box": [
+          [
+            -0.4589014947414398,
+            -0.4906514883041382,
+            0.1316484808921814
+          ],
+          [
+            0.4589014947414398,
+            0.4906514585018158,
+            0.23030151426792145
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 39,
+  "controls": [
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "archbooleanvisible",
+      "user_name": "archbooleanvisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "archclonenumberoffsetX",
+      "user_name": "archclonenumberoffsetX",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": -1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "archclonenumberoffsetZ",
+      "user_name": "archclonenumberoffsetZ",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanarch",
+      "user_name": "booleanarch",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanarchadjustthickness",
+      "user_name": "booleanarchadjustthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.11429999768733978,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurve",
+      "user_name": "booleancurve",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurveadjusend",
+      "user_name": "booleancurveadjusend",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2192000150680542,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurveadjust",
+      "user_name": "booleancurveadjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleancurveadjustsides",
+      "user_name": "booleancurveadjustsides",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanlinear",
+      "user_name": "booleanlinear",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanlinearadjustends",
+      "user_name": "booleanlinearadjustends",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.2349500060081482,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "booleanlinearadjustsides",
+      "user_name": "booleanlinearadjustsides",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "brickchamferenable",
+      "user_name": "brickchamferenable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "brickchamferoffset",
+      "user_name": "brickchamferoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00317499996162951,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "bricksizeX",
+      "user_name": "bricksizeX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2651124894618988,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "bricksizeY",
+      "user_name": "bricksizeY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.12065000087022781,
+      "forward_links": 19,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "bricksizeZ",
+      "user_name": "bricksizeZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08889999985694885,
+      "forward_links": 15,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "clonenumberx",
+      "user_name": "clonenumberx",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "clonenumberZ",
+      "user_name": "clonenumberZ",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "columndepth",
+      "user_name": "columndepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9143999814987183,
+      "forward_links": 11,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "columnwidth",
+      "user_name": "columnwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9398000240325928,
+      "forward_links": 12,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "curvebooleanvisible",
+      "user_name": "curvebooleanvisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "curveinput",
+      "user_name": "curveinput",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "curveinputgrout",
+      "user_name": "curveinputgrout",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutadjustX",
+      "user_name": "groutadjustX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.05079999938607216,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutadjustY",
+      "user_name": "groutadjustY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.009525000117719173,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutadjustZ",
+      "user_name": "groutadjustZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.02539999969303608,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "groutbrickcontract",
+      "user_name": "groutbrickcontract",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.019050000235438347,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "jitterrotate",
+      "user_name": "jitterrotate",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "jittertranslateXZ",
+      "user_name": "jittertranslateXZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "linearbooleanvisible",
+      "user_name": "linearbooleanvisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "linearcolumn",
+      "user_name": "linearcolumn",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "lineargrout",
+      "user_name": "lineargrout",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "offsetX",
+      "user_name": "offsetX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 4.572000026702881,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "offsetZ",
+      "user_name": "offsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -1.8287999629974365,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "replicatoroffset",
+      "user_name": "replicatoroffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "replicatorscale",
+      "user_name": "replicatorscale",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "replicatortwist",
+      "user_name": "replicatortwist",
+      "channel_type": 2,
+      "storage_type": "angle",
+      "eval_type": "angle",
+      "original": 0.012217304669320583,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator020",
+      "item_name": "Running Bond Controller",
+      "item_type": "locator",
+      "channel": "rowcount",
+      "user_name": "rowcount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 15,
+      "forward_links": 4,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\brickColumn\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1901
+  },
+  "responsive_control_count": 17,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator020",
+    "item_name": "Running Bond Controller",
+    "item_type": "locator",
+    "channel": "linearcolumn",
+    "user_name": "linearcolumn",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 32,
+    "variant": 0,
+    "responded": true,
+    "response_score": 47056.054396390915,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\brickColumn\\variant_v2__Running_Bond_Controller__linearcolumn.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 3117
+  },
+  "close_error": null,
+  "elapsed_seconds": 72.822
+}

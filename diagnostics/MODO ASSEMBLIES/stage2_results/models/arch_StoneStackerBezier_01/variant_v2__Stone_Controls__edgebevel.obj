@@ -1,0 +1,17 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\arch_StoneStackerBezier_01\variant_v2__Stone_Controls__edgebevel.obj
+# Units	meters
+
+o mp_StackedStones01.lxp (mesh)
+mtllib variant_v2__Stone_Controls__edgebevel.mtl
+
+o stones
+mtllib variant_v2__Stone_Controls__edgebevel.mtl
+
+o stone_OutputA
+mtllib variant_v2__Stone_Controls__edgebevel.mtl
+
+o stones_OutputB
+mtllib variant_v2__Stone_Controls__edgebevel.mtl
+
+o curve_01
+mtllib variant_v2__Stone_Controls__edgebevel.mtl

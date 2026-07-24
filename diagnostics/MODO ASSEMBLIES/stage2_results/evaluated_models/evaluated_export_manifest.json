@@ -1,0 +1,1424 @@
+{
+  "source_summary": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\stage2_summary.json",
+  "elapsed_seconds": 27.632,
+  "total": 48,
+  "completed": 48,
+  "records": [
+    {
+      "index": 1,
+      "path": "00_Stairs.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\00_Stairs\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 56803,
+        "meshes": 22,
+        "vertices": 1147,
+        "faces": 905,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\00_Stairs\\variant_evaluated__Stair_Controller__bannisterleft.obj",
+        "exists": true,
+        "bytes": 222102,
+        "meshes": 26,
+        "vertices": 4087,
+        "faces": 3725,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Stair_Controller",
+        "item_name": "Stair_Controller",
+        "channel": "bannisterleft",
+        "original": 0,
+        "variant": 1
+      },
+      "close_error": null
+    },
+    {
+      "index": 2,
+      "path": "603010_Parts.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\603010_Parts\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 61,
+        "meshes": 0,
+        "vertices": 0,
+        "faces": 0,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 3,
+      "path": "Aqueduct_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Aqueduct_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 35155,
+        "meshes": 20,
+        "vertices": 744,
+        "faces": 412,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Aqueduct_01\\variant_evaluated__TIer1_Controller__ArchEdges.obj",
+        "exists": true,
+        "bytes": 37656,
+        "meshes": 20,
+        "vertices": 778,
+        "faces": 429,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Arch_Massing_Controller",
+        "item_name": "TIer1_Controller",
+        "channel": "ArchEdges",
+        "original": 24,
+        "variant": 25
+      },
+      "close_error": null
+    },
+    {
+      "index": 4,
+      "path": "Arch_Pilaster_001.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Arch_Pilaster_001\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 604665,
+        "meshes": 21,
+        "vertices": 10341,
+        "faces": 10501,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Arch_Pilaster_001\\variant_evaluated__Stone_Stacker_Controller__Bricks.obj",
+        "exists": true,
+        "bytes": 2026718,
+        "meshes": 22,
+        "vertices": 32831,
+        "faces": 33435,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "StoneStackerController",
+        "item_name": "Stone Stacker Controller",
+        "channel": "Bricks",
+        "original": 0,
+        "variant": 1
+      },
+      "close_error": null
+    },
+    {
+      "index": 5,
+      "path": "arch_StoneStackerBezier_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\arch_StoneStackerBezier_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 47848,
+        "meshes": 5,
+        "vertices": 939,
+        "faces": 667,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\arch_StoneStackerBezier_01\\variant_evaluated__Stone_Controls__edgebevel.obj",
+        "exists": true,
+        "bytes": 374788,
+        "meshes": 5,
+        "vertices": 6411,
+        "faces": 6139,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Stone_Controls",
+        "item_name": "Stone_Controls",
+        "channel": "edgebevel",
+        "original": 0,
+        "variant": 1
+      },
+      "close_error": null
+    },
+    {
+      "index": 6,
+      "path": "Archway.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Archway\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 8491,
+        "meshes": 5,
+        "vertices": 182,
+        "faces": 107,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Archway\\variant_evaluated__Arch_Massing_Controller__ColumnsEnable.obj",
+        "exists": true,
+        "bytes": 6982,
+        "meshes": 4,
+        "vertices": 150,
+        "faces": 83,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Arch_Massing_Controller",
+        "item_name": "Arch_Massing_Controller",
+        "channel": "ColumnsEnable",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 7,
+      "path": "Archway_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Archway_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 8489,
+        "meshes": 5,
+        "vertices": 182,
+        "faces": 107,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Archway_01\\variant_evaluated__Arch_Massing_Controller__ColumnsEnable.obj",
+        "exists": true,
+        "bytes": 6980,
+        "meshes": 4,
+        "vertices": 150,
+        "faces": 83,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator027",
+        "item_name": "Arch_Massing_Controller",
+        "channel": "ColumnsEnable",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 8,
+      "path": "AshlarArch_BalconyColumn_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\AshlarArch_BalconyColumn_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 37682,
+        "meshes": 13,
+        "vertices": 880,
+        "faces": 591,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\AshlarArch_BalconyColumn_01\\variant_evaluated__Controller__stepcount.obj",
+        "exists": true,
+        "bytes": 40054,
+        "meshes": 13,
+        "vertices": 944,
+        "faces": 634,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Controller",
+        "item_name": "Controller",
+        "channel": "stepcount",
+        "original": 12,
+        "variant": 13
+      },
+      "close_error": null
+    },
+    {
+      "index": 9,
+      "path": "AshlarArch_Main_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\AshlarArch_Main_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 209542,
+        "meshes": 15,
+        "vertices": 3834,
+        "faces": 3425,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\AshlarArch_Main_01\\variant_evaluated__Controller__stepheight.obj",
+        "exists": true,
+        "bytes": 194684,
+        "meshes": 15,
+        "vertices": 3560,
+        "faces": 3213,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Controller",
+        "item_name": "Controller",
+        "channel": "stepheight",
+        "original": 0.7419999837875366,
+        "variant": 0.9274999797344208
+      },
+      "close_error": null
+    },
+    {
+      "index": 10,
+      "path": "AshlarArch_Piranesi_Default.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\AshlarArch_Piranesi_Default\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 37691,
+        "meshes": 13,
+        "vertices": 880,
+        "faces": 591,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\AshlarArch_Piranesi_Default\\variant_evaluated__Controller__stepcount.obj",
+        "exists": true,
+        "bytes": 40063,
+        "meshes": 13,
+        "vertices": 944,
+        "faces": 634,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Controller",
+        "item_name": "Controller",
+        "channel": "stepcount",
+        "original": 12,
+        "variant": 13
+      },
+      "close_error": null
+    },
+    {
+      "index": 11,
+      "path": "Balcony_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Balcony_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 29814,
+        "meshes": 9,
+        "vertices": 608,
+        "faces": 464,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Balcony_01\\variant_evaluated__balcony__RailingSpacing1.obj",
+        "exists": true,
+        "bytes": 25170,
+        "meshes": 9,
+        "vertices": 512,
+        "faces": 392,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "balcony",
+        "item_name": "balcony",
+        "channel": "RailingSpacing1",
+        "original": 0.5049999952316284,
+        "variant": 0.6312499940395355
+      },
+      "close_error": null
+    },
+    {
+      "index": 12,
+      "path": "balconyColumnArch_BrickWall_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\balconyColumnArch_BrickWall_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 478867,
+        "meshes": 18,
+        "vertices": 8962,
+        "faces": 9033,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\balconyColumnArch_BrickWall_01\\variant_evaluated__BrickWall_Controls__basewallenable.obj",
+        "exists": true,
+        "bytes": 176827,
+        "meshes": 18,
+        "vertices": 3490,
+        "faces": 3105,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "BrickWall_Controls",
+        "item_name": "BrickWall_Controls",
+        "channel": "basewallenable",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 13,
+      "path": "BlockStrip_FromCurve.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\BlockStrip_FromCurve\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 14206,
+        "meshes": 1,
+        "vertices": 264,
+        "faces": 286,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\BlockStrip_FromCurve\\variant_evaluated__blockStrip_Controller__BlockWidth.obj",
+        "exists": true,
+        "bytes": 14191,
+        "meshes": 1,
+        "vertices": 264,
+        "faces": 286,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator051",
+        "item_name": "blockStrip_Controller",
+        "channel": "BlockWidth",
+        "original": 1.0,
+        "variant": 1.25
+      },
+      "close_error": null
+    },
+    {
+      "index": 14,
+      "path": "BookCase_Assembly01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\BookCase_Assembly01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 576,
+        "meshes": 2,
+        "vertices": 16,
+        "faces": 1,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 15,
+      "path": "brickColumn.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\brickColumn\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 839291,
+        "meshes": 20,
+        "vertices": 13723,
+        "faces": 14835,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\brickColumn\\variant_evaluated__Running_Bond_Controller__linearcolumn.obj",
+        "exists": true,
+        "bytes": 129478,
+        "meshes": 20,
+        "vertices": 2203,
+        "faces": 2355,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator020",
+        "item_name": "Running Bond Controller",
+        "channel": "linearcolumn",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 16,
+      "path": "Bricks_MP_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Bricks_MP_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 578997,
+        "meshes": 6,
+        "vertices": 10626,
+        "faces": 8285,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Bricks_MP_01\\variant_evaluated__Brick_Wall_Controller__EdgeChamfer.obj",
+        "exists": true,
+        "bytes": 1802214,
+        "meshes": 6,
+        "vertices": 29186,
+        "faces": 31485,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator001",
+        "item_name": "Brick Wall Controller",
+        "channel": "EdgeChamfer",
+        "original": 0.0,
+        "variant": 0.1
+      },
+      "close_error": null
+    },
+    {
+      "index": 17,
+      "path": "Bricks_MP_Plain.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Bricks_MP_Plain\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 523517,
+        "meshes": 6,
+        "vertices": 10626,
+        "faces": 8285,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Bricks_MP_Plain\\variant_evaluated__Brick_Wall_Controller__EdgeChamfer.obj",
+        "exists": true,
+        "bytes": 1735392,
+        "meshes": 6,
+        "vertices": 29186,
+        "faces": 31485,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "BrickWallController",
+        "item_name": "Brick Wall Controller",
+        "channel": "EdgeChamfer",
+        "original": 0.0,
+        "variant": 0.1
+      },
+      "close_error": null
+    },
+    {
+      "index": 18,
+      "path": "brickWall_OCt11.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\brickWall_OCt11\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 1655853,
+        "meshes": 17,
+        "vertices": 27868,
+        "faces": 28328,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\brickWall_OCt11\\variant_evaluated__BrickWall_Controls__basewallenable.obj",
+        "exists": true,
+        "bytes": 147313,
+        "meshes": 17,
+        "vertices": 3244,
+        "faces": 1652,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator186",
+        "item_name": "BrickWall_Controls",
+        "channel": "basewallenable",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 19,
+      "path": "CurvesToBooks.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\CurvesToBooks\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 236,
+        "meshes": 1,
+        "vertices": 4,
+        "faces": 1,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 20,
+      "path": "CurveToStone_Gen.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\CurveToStone_Gen\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 61,
+        "meshes": 0,
+        "vertices": 0,
+        "faces": 0,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 21,
+      "path": "Dome_Pendentive.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Dome_Pendentive\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 241311,
+        "meshes": 8,
+        "vertices": 4520,
+        "faces": 3560,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Dome_Pendentive\\variant_evaluated__Pendentive_Dome_Controller__ArchMultiplier.obj",
+        "exists": true,
+        "bytes": 185399,
+        "meshes": 8,
+        "vertices": 3374,
+        "faces": 3016,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator090",
+        "item_name": "Pendentive Dome Controller",
+        "channel": "ArchMultiplier",
+        "original": 0.38999998569488525,
+        "variant": 0.48749998211860657
+      },
+      "close_error": null
+    },
+    {
+      "index": 22,
+      "path": "dungeon_Bars.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\dungeon_Bars\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 289609,
+        "meshes": 17,
+        "vertices": 5052,
+        "faces": 4632,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\dungeon_Bars\\variant_evaluated__Window_Bars_Controller__barcounthorizontal.obj",
+        "exists": true,
+        "bytes": 384089,
+        "meshes": 17,
+        "vertices": 6636,
+        "faces": 6108,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator040",
+        "item_name": "Window Bars Controller",
+        "channel": "barcounthorizontal",
+        "original": 2,
+        "variant": 3
+      },
+      "close_error": null
+    },
+    {
+      "index": 23,
+      "path": "Framing_PolyQuadX.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Framing_PolyQuadX\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 14922,
+        "meshes": 6,
+        "vertices": 302,
+        "faces": 205,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Framing_PolyQuadX\\variant_evaluated__FramingPolyQuadX__studspacing.obj",
+        "exists": true,
+        "bytes": 13076,
+        "meshes": 6,
+        "vertices": 266,
+        "faces": 181,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "FramingPolyQuadX",
+        "item_name": "FramingPolyQuadX",
+        "channel": "studspacing",
+        "original": 0.40639999508857727,
+        "variant": 0.5079999938607216
+      },
+      "close_error": null
+    },
+    {
+      "index": 24,
+      "path": "Framing_PolyQuadZ.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Framing_PolyQuadZ\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 14922,
+        "meshes": 6,
+        "vertices": 302,
+        "faces": 205,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Framing_PolyQuadZ\\variant_evaluated__FramingPolyQuadZ__studspacing.obj",
+        "exists": true,
+        "bytes": 13076,
+        "meshes": 6,
+        "vertices": 266,
+        "faces": 181,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "FramingPolyQuadZ",
+        "item_name": "FramingPolyQuadZ",
+        "channel": "studspacing",
+        "original": 0.40639999508857727,
+        "variant": 0.5079999938607216
+      },
+      "close_error": null
+    },
+    {
+      "index": 25,
+      "path": "Griddler.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Griddler\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 238972,
+        "meshes": 30,
+        "vertices": 5316,
+        "faces": 3509,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Griddler\\variant_evaluated__Griddler_Controller__GridSizeZ.obj",
+        "exists": true,
+        "bytes": 148358,
+        "meshes": 30,
+        "vertices": 3310,
+        "faces": 2183,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "GriddlerController",
+        "item_name": "Griddler Controller",
+        "channel": "GridSizeZ",
+        "original": 6.0960001945495605,
+        "variant": 7.620000243186951
+      },
+      "close_error": null
+    },
+    {
+      "index": 26,
+      "path": "groinVault_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\groinVault_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 811376,
+        "meshes": 27,
+        "vertices": 15320,
+        "faces": 10818,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\groinVault_01\\variant_evaluated__Groin_Vault_Controls__EdgeBevel.obj",
+        "exists": true,
+        "bytes": 2390377,
+        "meshes": 27,
+        "vertices": 39766,
+        "faces": 40286,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "GroinVaultControls",
+        "item_name": "Groin Vault Controls",
+        "channel": "EdgeBevel",
+        "original": 0.0,
+        "variant": 0.1
+      },
+      "close_error": null
+    },
+    {
+      "index": 27,
+      "path": "groinVault_HallwaySize.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\groinVault_HallwaySize\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 660735,
+        "meshes": 27,
+        "vertices": 12442,
+        "faces": 8802,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\groinVault_HallwaySize\\variant_evaluated__Groin_Vault_Controls__EdgeBevel.obj",
+        "exists": true,
+        "bytes": 1845508,
+        "meshes": 27,
+        "vertices": 30714,
+        "faces": 31212,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "GroinVaultControls",
+        "item_name": "Groin Vault Controls",
+        "channel": "EdgeBevel",
+        "original": 0.0,
+        "variant": 0.1
+      },
+      "close_error": null
+    },
+    {
+      "index": 28,
+      "path": "mp_FloorBoards_From2d.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\mp_FloorBoards_From2d\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 61,
+        "meshes": 0,
+        "vertices": 0,
+        "faces": 0,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 29,
+      "path": "mpStairs_UV.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\mpStairs_UV\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 139758,
+        "meshes": 22,
+        "vertices": 2665,
+        "faces": 2291,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\mpStairs_UV\\variant_evaluated__Stair_Controller__stonesidesoffon.obj",
+        "exists": true,
+        "bytes": 505864,
+        "meshes": 23,
+        "vertices": 9013,
+        "faces": 8915,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Stair_Controller",
+        "item_name": "Stair_Controller",
+        "channel": "stonesidesoffon",
+        "original": 0,
+        "variant": 1
+      },
+      "close_error": null
+    },
+    {
+      "index": 30,
+      "path": "Niche.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Niche\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 26591,
+        "meshes": 4,
+        "vertices": 512,
+        "faces": 472,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Niche\\variant_evaluated__Niche_Controller__NicheHeight.obj",
+        "exists": true,
+        "bytes": 22009,
+        "meshes": 4,
+        "vertices": 426,
+        "faces": 386,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Niche_Controller",
+        "item_name": "Niche_Controller",
+        "channel": "NicheHeight",
+        "original": 2.124074935913086,
+        "variant": 2.6550936698913574
+      },
+      "close_error": null
+    },
+    {
+      "index": 31,
+      "path": "niche_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\niche_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 26464,
+        "meshes": 4,
+        "vertices": 514,
+        "faces": 474,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\niche_01\\variant_evaluated__Niche_Controller__FloorEnable.obj",
+        "exists": true,
+        "bytes": 16117,
+        "meshes": 3,
+        "vertices": 306,
+        "faces": 300,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator046",
+        "item_name": "Niche_Controller",
+        "channel": "FloorEnable",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 32,
+      "path": "railing_Assembly_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\railing_Assembly_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 13679,
+        "meshes": 7,
+        "vertices": 274,
+        "faces": 204,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\railing_Assembly_01\\variant_evaluated__Railing_Assembly__RailingSpacing1.obj",
+        "exists": true,
+        "bytes": 11291,
+        "meshes": 7,
+        "vertices": 226,
+        "faces": 168,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "balcony",
+        "item_name": "Railing_Assembly",
+        "channel": "RailingSpacing1",
+        "original": 0.5049999952316284,
+        "variant": 0.6312499940395355
+      },
+      "close_error": null
+    },
+    {
+      "index": 33,
+      "path": "Ring Light Assembly.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Ring_Light_Assembly\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 272414,
+        "meshes": 10,
+        "vertices": 4524,
+        "faces": 4205,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Ring_Light_Assembly\\variant_evaluated__Mount_Controller__MountVisible.obj",
+        "exists": true,
+        "bytes": 267494,
+        "meshes": 9,
+        "vertices": 4428,
+        "faces": 4153,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator069",
+        "item_name": "Mount Controller",
+        "channel": "MountVisible",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 34,
+      "path": "Rock Generator Linear.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Rock_Generator_Linear\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 34648,
+        "meshes": 3,
+        "vertices": 789,
+        "faces": 536,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Rock_Generator_Linear\\variant_evaluated__Rock_Controller__ChamferSides.obj",
+        "exists": true,
+        "bytes": 104205,
+        "meshes": 3,
+        "vertices": 1969,
+        "faces": 1952,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Rock_Controller",
+        "item_name": "Rock_Controller",
+        "channel": "ChamferSides",
+        "original": 0.0,
+        "variant": 0.1
+      },
+      "close_error": null
+    },
+    {
+      "index": 35,
+      "path": "Rock Generator.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Rock_Generator\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 25198,
+        "meshes": 3,
+        "vertices": 505,
+        "faces": 372,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Rock_Generator\\variant_evaluated__Rock_Controller__Density.obj",
+        "exists": true,
+        "bytes": 36738,
+        "meshes": 3,
+        "vertices": 721,
+        "faces": 528,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator037",
+        "item_name": "Rock_Controller",
+        "channel": "Density",
+        "original": 12.0,
+        "variant": 15.0
+      },
+      "close_error": null
+    },
+    {
+      "index": 36,
+      "path": "Seating Gen.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Seating_Gen\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 497914,
+        "meshes": 4,
+        "vertices": 8275,
+        "faces": 8175,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Seating_Gen\\variant_evaluated__Seat_Gen_Controller__OffsetZ.obj",
+        "exists": true,
+        "bytes": 497884,
+        "meshes": 4,
+        "vertices": 8275,
+        "faces": 8175,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator067",
+        "item_name": "Seat Gen Controller",
+        "channel": "OffsetZ",
+        "original": -1.3842999935150146,
+        "variant": -1.7303749918937683
+      },
+      "close_error": null
+    },
+    {
+      "index": 37,
+      "path": "Stairs.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Stairs\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 122694,
+        "meshes": 24,
+        "vertices": 2387,
+        "faces": 1898,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Stairs\\variant_evaluated__Stair_Controller__stairtype.obj",
+        "exists": true,
+        "bytes": 684935,
+        "meshes": 26,
+        "vertices": 11999,
+        "faces": 11258,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "Stair_Controller",
+        "item_name": "Stair_Controller",
+        "channel": "stairtype",
+        "original": 2,
+        "variant": 3
+      },
+      "close_error": null
+    },
+    {
+      "index": 38,
+      "path": "stairs_Piranesi01_Main.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\stairs_Piranesi01_Main\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 11768802,
+        "meshes": 28,
+        "vertices": 193077,
+        "faces": 187879,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 39,
+      "path": "Stone_Tile_Path.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Stone_Tile_Path\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 1181562,
+        "meshes": 14,
+        "vertices": 22129,
+        "faces": 16084,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Stone_Tile_Path\\variant_evaluated__path_Controller__pathslicehorizontalcount.obj",
+        "exists": true,
+        "bytes": 1463132,
+        "meshes": 14,
+        "vertices": 26923,
+        "faces": 20296,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator031",
+        "item_name": "path_Controller",
+        "channel": "pathslicehorizontalcount",
+        "original": 2,
+        "variant": 3
+      },
+      "close_error": null
+    },
+    {
+      "index": 40,
+      "path": "Tile Floor Grid.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tile_Floor_Grid\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 657953,
+        "meshes": 3,
+        "vertices": 10879,
+        "faces": 11665,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tile_Floor_Grid\\variant_evaluated__Tile_Floor_Grid_Controller__StepEnable.obj",
+        "exists": true,
+        "bytes": 214569,
+        "meshes": 3,
+        "vertices": 3629,
+        "faces": 3889,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "TileFloorGridController",
+        "item_name": "Tile Floor Grid Controller",
+        "channel": "StepEnable",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 41,
+      "path": "tuscanColumn_01.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\tuscanColumn_01\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 649282,
+        "meshes": 22,
+        "vertices": 10915,
+        "faces": 11033,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\tuscanColumn_01\\variant_evaluated__Tuscan_Column_Controls__Pedestal.obj",
+        "exists": true,
+        "bytes": 600036,
+        "meshes": 21,
+        "vertices": 10171,
+        "faces": 10235,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator007",
+        "item_name": "Tuscan_Column_Controls",
+        "channel": "Pedestal",
+        "original": 1,
+        "variant": 0
+      },
+      "close_error": null
+    },
+    {
+      "index": 42,
+      "path": "Tropism Assemblies\\Fern Assembly.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Fern_Assembly\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 138945,
+        "meshes": 8,
+        "vertices": 2673,
+        "faces": 1317,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Fern_Assembly\\variant_evaluated__Fern_Controller__FrondCount.obj",
+        "exists": true,
+        "bytes": 141738,
+        "meshes": 8,
+        "vertices": 2725,
+        "faces": 1341,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator083",
+        "item_name": "Fern Controller",
+        "channel": "FrondCount",
+        "original": 45,
+        "variant": 46
+      },
+      "close_error": null
+    },
+    {
+      "index": 43,
+      "path": "Tropism Assemblies\\Leaf Gen.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Leaf_Gen\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 2106,
+        "meshes": 2,
+        "vertices": 41,
+        "faces": 24,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Leaf_Gen\\variant_evaluated__Leaf_Controller__LeafThicken.obj",
+        "exists": true,
+        "bytes": 4476,
+        "meshes": 2,
+        "vertices": 80,
+        "faces": 76,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "LeafController",
+        "item_name": "Leaf Controller",
+        "channel": "LeafThicken",
+        "original": 0,
+        "variant": 1
+      },
+      "close_error": null
+    },
+    {
+      "index": 44,
+      "path": "Tropism Assemblies\\mpTrunk Gen.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__mpTrunk_Gen\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 330,
+        "meshes": 1,
+        "vertices": 12,
+        "faces": 1,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__mpTrunk_Gen\\variant_evaluated__Trunk_Curve_Controller__TrunkLength.obj",
+        "exists": true,
+        "bytes": 390,
+        "meshes": 1,
+        "vertices": 15,
+        "faces": 1,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "locator001",
+        "item_name": "Trunk Curve Controller",
+        "channel": "TrunkLength",
+        "original": 0.908050000667572,
+        "variant": 1.135062500834465
+      },
+      "close_error": null
+    },
+    {
+      "index": 45,
+      "path": "Tropism Assemblies\\Tropism Roots 1.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Tropism_Roots_1\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 7658,
+        "meshes": 1,
+        "vertices": 145,
+        "faces": 144,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 46,
+      "path": "Tropism Assemblies\\Tropism Roots 2.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Tropism_Roots_2\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 7658,
+        "meshes": 1,
+        "vertices": 145,
+        "faces": 144,
+        "errors": []
+      },
+      "variant": null,
+      "errors": [],
+      "close_error": null
+    },
+    {
+      "index": 47,
+      "path": "Tropism Assemblies\\Trunk Curve Gen.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Trunk_Curve_Gen\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 4538,
+        "meshes": 2,
+        "vertices": 146,
+        "faces": 2,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Trunk_Curve_Gen\\variant_evaluated__Trunk_Curve_Controller__TrunkLength.obj",
+        "exists": true,
+        "bytes": 5708,
+        "meshes": 2,
+        "vertices": 182,
+        "faces": 2,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "TrunkCurveController",
+        "item_name": "Trunk Curve Controller",
+        "channel": "TrunkLength",
+        "original": 5.486400127410889,
+        "variant": 6.858000159263611
+      },
+      "close_error": null
+    },
+    {
+      "index": 48,
+      "path": "Tropism Assemblies\\Trunk Mesher.lxp",
+      "status": "ok",
+      "baseline": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Trunk_Mesher\\baseline_evaluated.obj",
+        "exists": true,
+        "bytes": 357,
+        "meshes": 1,
+        "vertices": 9,
+        "faces": 1,
+        "errors": []
+      },
+      "variant": {
+        "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\evaluated_models\\Tropism_Assemblies__Trunk_Mesher\\variant_evaluated__Trunk_Mesher_Controller__Sides.obj",
+        "exists": true,
+        "bytes": 378,
+        "meshes": 1,
+        "vertices": 10,
+        "faces": 1,
+        "errors": []
+      },
+      "errors": [],
+      "variant_control": {
+        "item_id": "TrunkMesherController",
+        "item_name": "Trunk Mesher Controller",
+        "channel": "Sides",
+        "original": 9,
+        "variant": 10
+      },
+      "close_error": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Archway_01\baseline_v2.obj
+# Units	meters
+
+o ArchOutput_Merged
+mtllib baseline_v2.mtl
+
+o column_Mass_01
+mtllib baseline_v2.mtl
+
+o Bridge_Massing_Top
+mtllib baseline_v2.mtl
+
+o boolean_Cylinder_Sub
+mtllib baseline_v2.mtl
+
+o ArchMass_Merged
+mtllib baseline_v2.mtl

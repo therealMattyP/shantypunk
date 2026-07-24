@@ -1,0 +1,857 @@
+{
+  "harness_version": 2,
+  "index": 28,
+  "path": "mp_FloorBoards_From2d.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardlength",
+      "user_name": "boardlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.8287999629974365,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 2.2859999537467957,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardoffset",
+      "user_name": "boardoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0477499961853027,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 1.3096874952316284,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardoffset2",
+      "user_name": "boardoffset2",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.14605000615119934,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.18256250768899918,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardthickness",
+      "user_name": "boardthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05079999938607216,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.0634999992325902,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardwidth",
+      "user_name": "boardwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.2539999969303608,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "chamfer",
+      "user_name": "chamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.007937499904073775,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "deleterandomchance",
+      "user_name": "deleterandomchance",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "deleterandomseed",
+      "user_name": "deleterandomseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitterlength",
+      "user_name": "jitterlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.1269999984651804,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitteroffsetY",
+      "user_name": "jitteroffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01269999984651804,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.01587499980814755,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitterrotate",
+      "user_name": "jitterrotate",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitterscaleXZ",
+      "user_name": "jitterscaleXZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.01269999984651804,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": -0.01587499980814755,
+      "metrics": {
+        "mesh_count": 9,
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 181,
+  "item_types": {
+    "schmNode": 57,
+    "rotation": 13,
+    "scale": 13,
+    "translation": 13,
+    "mesh": 9,
+    "stackOperator": 9,
+    "cmMathBasic": 8,
+    "previous.selop": 5,
+    "shaderFolder": 5,
+    "pmodel.meshmerge": 4,
+    "xfrm.jitter.item": 4,
+    "pmodel.edgeToCurve.item": 3,
+    "poly.julienne.item": 3,
+    "curve.sweep": 2,
+    "curveBoolean.meshop.item": 2,
+    "curveWinding.meshop.item": 2,
+    "locator": 2,
+    "pmodel.invertPolys.item": 2,
+    "pmodel.splitEdges.item": 2,
+    "pmodel.unifyPolygons.item": 2,
+    "poly.smshift.item": 2,
+    "shSelectByNormal.item": 2,
+    "assembly": 1,
+    "backdropSchm": 1,
+    "border.selop.item": 1,
+    "cmMath": 1,
+    "cmMeshInfo": 1,
+    "curveParam": 1,
+    "delete.meshop.item": 1,
+    "edge.chamfer.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "groupLocator": 1,
+    "mask": 1,
+    "poly.loopSlice.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "scene": 1,
+    "shSelectByRandom.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 9,
+      "vertices": 0,
+      "polygons": 0,
+      "edges": 0,
+      "bounding_box": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh183",
+        "name": "curves1_Sweep",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh190",
+        "name": "curves2_Sweep",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh157",
+        "name": "curves_1",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh143",
+        "name": "curves_2",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh040",
+        "name": "borderEdges_Outer",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh328",
+        "name": "FloorGen_Output",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh031",
+        "name": "inputMesh",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh131",
+        "name": "twiceWidth",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh115",
+        "name": "plane",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 12,
+  "controls": [
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardlength",
+      "user_name": "boardlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.8287999629974365,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardoffset",
+      "user_name": "boardoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0477499961853027,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardoffset2",
+      "user_name": "boardoffset2",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.14605000615119934,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardthickness",
+      "user_name": "boardthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05079999938607216,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "boardwidth",
+      "user_name": "boardwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "chamfer",
+      "user_name": "chamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "deleterandomchance",
+      "user_name": "deleterandomchance",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "deleterandomseed",
+      "user_name": "deleterandomseed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitterlength",
+      "user_name": "jitterlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitteroffsetY",
+      "user_name": "jitteroffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01269999984651804,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitterrotate",
+      "user_name": "jitterrotate",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator090",
+      "item_name": "Floor Gen Controls",
+      "item_type": "locator",
+      "channel": "jitterscaleXZ",
+      "user_name": "jitterscaleXZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.01269999984651804,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\mp_FloorBoards_From2d\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 523
+  },
+  "responsive_control_count": 0,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "variant_export": {
+    "status": "skipped",
+    "reason": "No tested control changed aggregate mesh metrics."
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.288
+}

@@ -1,0 +1,23 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Tile_Floor_Grid\variant_v2__Tile_Floor_Grid_Controller__StepEnable.obj
+# Units	meters
+
+o Tile Floor Grid.lxp (mesh)
+mtllib variant_v2__Tile_Floor_Grid_Controller__StepEnable.mtl
+
+o Poly_Boundaries
+v -1.8288 0 -1.8288
+v 1.8288 0 -1.8288
+v 1.8288 0 1.8288
+v -1.8288 0 1.8288
+vn 0 1 0
+vt 0 1
+vt 0 0
+vt 1 0
+vt 1 1
+mtllib variant_v2__Tile_Floor_Grid_Controller__StepEnable.mtl
+usemtl Default
+g Default
+f 1/1/1 4/2/1 3/3/1 2/4/1
+
+o Tile Floor Mesh 1
+mtllib variant_v2__Tile_Floor_Grid_Controller__StepEnable.mtl

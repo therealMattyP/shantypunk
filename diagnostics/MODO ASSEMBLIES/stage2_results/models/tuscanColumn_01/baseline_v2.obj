@@ -1,0 +1,71 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\tuscanColumn_01\baseline_v2.obj
+# Units	meters
+
+o TuscanColumn_Out
+mtllib baseline_v2.mtl
+
+o cavetto
+mtllib baseline_v2.mtl
+
+o ovolo
+mtllib baseline_v2.mtl
+
+o CavettoCurve
+mtllib baseline_v2.mtl
+
+o Ovolo
+mtllib baseline_v2.mtl
+
+o CymaRectaCurve
+mtllib baseline_v2.mtl
+
+o Tuscan_Column_MergeFinal
+mtllib baseline_v2.mtl
+
+o Base_torus
+mtllib baseline_v2.mtl
+
+o Abacus
+mtllib baseline_v2.mtl
+
+o Echinus
+mtllib baseline_v2.mtl
+
+o Necking
+mtllib baseline_v2.mtl
+
+o Shaft
+mtllib baseline_v2.mtl
+
+o Pedestal
+mtllib baseline_v2.mtl
+
+o Base_Plinth
+mtllib baseline_v2.mtl
+
+o Frieze
+mtllib baseline_v2.mtl
+
+o bedMould
+mtllib baseline_v2.mtl
+
+o taenia_AssemblyOutput
+mtllib baseline_v2.mtl
+
+o Architrave
+mtllib baseline_v2.mtl
+
+o Corona_3
+mtllib baseline_v2.mtl
+
+o Corona_Out
+mtllib baseline_v2.mtl
+
+o Corona_2
+mtllib baseline_v2.mtl
+
+o cymaRecta_Assembly
+mtllib baseline_v2.mtl
+
+o cyma_Recta
+mtllib baseline_v2.mtl

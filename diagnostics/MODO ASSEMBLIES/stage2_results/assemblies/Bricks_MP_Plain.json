@@ -1,0 +1,729 @@
+{
+  "harness_version": 2,
+  "index": 17,
+  "path": "Bricks_MP_Plain.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "BrickThickness",
+      "user_name": "BrickThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.2539999969303608,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.2540000081062317
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.050800010561943054,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "BrickWidth",
+      "user_name": "BrickWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0750000476837158,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 1.3437500596046448,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 9010,
+        "polygons": 7074,
+        "edges": 14163,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 5252.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "EdgeChamfer",
+      "user_name": "EdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 29186,
+        "polygons": 31486,
+        "edges": 58347,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 83520.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "JitterPercentage",
+      "user_name": "JitterPercentage",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "JitterSeed",
+      "user_name": "JitterSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "JitterZ",
+      "user_name": "JitterZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "TurbulenceEnable",
+      "user_name": "TurbulenceEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "TurbulenceSeed",
+      "user_name": "TurbulenceSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "TurbulenceWeight",
+      "user_name": "TurbulenceWeight",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10626,
+        "polygons": 8286,
+        "edges": 16587,
+        "bounding_box": [
+          [
+            -10.42645263671875,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.302081108093262,
+            0.2092619389295578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.009475141763687134,
+      "restored": true
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "YDivision",
+      "user_name": "YDivision",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 29,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 30,
+      "metrics": {
+        "mesh_count": 6,
+        "vertices": 10948,
+        "polygons": 8527,
+        "edges": 17070,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            11.5,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1046.0,
+      "restored": true
+    }
+  ],
+  "item_count": 179,
+  "item_types": {
+    "schmNode": 58,
+    "rotation": 16,
+    "translation": 16,
+    "scale": 15,
+    "mesh": 6,
+    "stackOperator": 6,
+    "shaderFolder": 5,
+    "groupLocator": 4,
+    "locator": 4,
+    "poly.julienne.item": 4,
+    "cmMathBasic": 3,
+    "cmMatrixCompose": 3,
+    "mask": 3,
+    "pmodel.meshmerge": 3,
+    "cmLocatorsToArray": 2,
+    "cmMeasureDistance": 2,
+    "cmPathConstraint": 2,
+    "delete.meshop.item": 2,
+    "pattern.selop.item": 2,
+    "pmodel.splitEdges.item": 2,
+    "advancedMaterial": 1,
+    "assembly": 1,
+    "cmDirectionConstraint": 1,
+    "cmMatrixConstruct": 1,
+    "cmMatrixVector": 1,
+    "edge.bevel.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "force.turbulence": 1,
+    "material.celEdges": 1,
+    "pmodel.createPolygons": 1,
+    "pmodel.materialTag.item": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "scene": 1,
+    "shEnforcerMOP.item": 1,
+    "shForceFalloff.item": 1,
+    "shSelectPolyByVertCount.item": 1,
+    "shSelectRandomParts.item": 1,
+    "xfrm.jitter.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 6,
+      "vertices": 10626,
+      "polygons": 8286,
+      "edges": 16587,
+      "bounding_box": [
+        [
+          -10.42512035369873,
+          -0.012706614099442959,
+          -0.14103147387504578
+        ],
+        [
+          11.5,
+          8.300000190734863,
+          0.20319999754428864
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh027",
+        "name": "Bricks_MP_01.lxp (mesh)",
+        "vertices": 4640,
+        "polygons": 3480,
+        "edges": 6960,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            0.0,
+            0.0
+          ],
+          [
+            10.42512035369873,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "curveLocators",
+        "name": "curveLocators",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            -9.350000381469727,
+            0.0,
+            0.0
+          ],
+          [
+            11.5,
+            0.0,
+            0.10000000149011612
+          ]
+        ]
+      },
+      {
+        "id": "plane_Y",
+        "name": "plane_Y",
+        "vertices": 60,
+        "polygons": 29,
+        "edges": 88,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            0.0,
+            0.0
+          ],
+          [
+            10.42512035369873,
+            8.300000190734863,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Bricks_Row1",
+        "name": "Bricks_Row1",
+        "vertices": 2240,
+        "polygons": 1680,
+        "edges": 3360,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            0.2862069010734558,
+            0.0
+          ],
+          [
+            10.42512035369873,
+            8.013792991638184,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "Bricks_Row2",
+        "name": "Bricks_Row2",
+        "vertices": 2400,
+        "polygons": 1800,
+        "edges": 3600,
+        "bounding_box": [
+          [
+            -10.42512035369873,
+            0.0,
+            0.0
+          ],
+          [
+            10.42512035369873,
+            8.300000190734863,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "BaseSculpt_Malelxl",
+        "name": "BaseSculpt_Male.lxl",
+        "vertices": 1284,
+        "polygons": 1296,
+        "edges": 2578,
+        "bounding_box": [
+          [
+            -0.6718848347663879,
+            -0.012706614099442959,
+            -0.14103147387504578
+          ],
+          [
+            0.6718848347663879,
+            1.8111863136291504,
+            0.19943153858184814
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 10,
+  "controls": [
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "BrickThickness",
+      "user_name": "BrickThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20319999754428864,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "BrickWidth",
+      "user_name": "BrickWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0750000476837158,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "EdgeChamfer",
+      "user_name": "EdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "JitterPercentage",
+      "user_name": "JitterPercentage",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "JitterSeed",
+      "user_name": "JitterSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "JitterZ",
+      "user_name": "JitterZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "TurbulenceEnable",
+      "user_name": "TurbulenceEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "TurbulenceSeed",
+      "user_name": "TurbulenceSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "TurbulenceWeight",
+      "user_name": "TurbulenceWeight",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "BrickWallController",
+      "item_name": "Brick Wall Controller",
+      "item_type": "locator",
+      "channel": "YDivision",
+      "user_name": "YDivision",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 29,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Bricks_MP_Plain\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 214307
+  },
+  "responsive_control_count": 5,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "BrickWallController",
+    "item_name": "Brick Wall Controller",
+    "item_type": "locator",
+    "channel": "EdgeChamfer",
+    "user_name": "EdgeChamfer",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.0,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 3,
+    "variant": 0.1,
+    "responded": true,
+    "response_score": 83520.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Bricks_MP_Plain\\variant_v2__Brick_Wall_Controller__EdgeChamfer.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 214552
+  },
+  "close_error": null,
+  "elapsed_seconds": 3.274
+}

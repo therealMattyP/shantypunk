@@ -1,0 +1,35 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Ring_Light_Assembly\baseline_v2.obj
+# Units	meters
+
+o Wire Shape
+mtllib baseline_v2.mtl
+
+o Mount Wire Sweep
+mtllib baseline_v2.mtl
+
+o Mount Ring Curve
+mtllib baseline_v2.mtl
+
+o Mount Curves
+mtllib baseline_v2.mtl
+
+o Ring Cylinder Mesh
+mtllib baseline_v2.mtl
+
+o Wire Mount Cube
+mtllib baseline_v2.mtl
+
+o Mount
+mtllib baseline_v2.mtl
+
+o Inner Light Mesh
+mtllib baseline_v2.mtl
+
+o Pendant Light Output
+mtllib baseline_v2.mtl
+
+o Crystal Curve
+mtllib baseline_v2.mtl
+
+o Crystal Merge In
+mtllib baseline_v2.mtl

@@ -1,0 +1,80 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Aqueduct_01\baseline_v2.obj
+# Units	meters
+
+o column_Mass_01
+mtllib baseline_v2.mtl
+
+o column_Mass_Tier1
+mtllib baseline_v2.mtl
+
+o Bridge_Massing_Top
+mtllib baseline_v2.mtl
+
+o boolean_Cylinder_SubT1
+mtllib baseline_v2.mtl
+
+o ArchMass_Tier1
+mtllib baseline_v2.mtl
+
+o Archway.lxp (mesh)
+mtllib baseline_v2.mtl
+
+o Tier2_ArchLower
+mtllib baseline_v2.mtl
+
+o boolean_Cylinder_Sub (2)
+mtllib baseline_v2.mtl
+
+o ArchMass_Lower_T2
+mtllib baseline_v2.mtl
+
+o column_Mass_Tier2
+mtllib baseline_v2.mtl
+
+o align
+mtllib baseline_v2.mtl
+
+o polyline
+v 35.5 0 -26.9
+v -20.6 0 -2.8
+vn 0 0 0
+mtllib baseline_v2.mtl
+usemtl Default
+g Default
+f 1//1 2//1
+
+o tier2_ColumnCube
+mtllib baseline_v2.mtl
+
+o cylinderMirror_2
+mtllib baseline_v2.mtl
+
+o cylinderMirror_T2
+mtllib baseline_v2.mtl
+
+o archFromColumn_Merged_T2
+mtllib baseline_v2.mtl
+
+o archT_Tier2
+mtllib baseline_v2.mtl
+
+o columnsShort_Tier2
+mtllib baseline_v2.mtl
+
+o archT_Tier2 (2)
+mtllib baseline_v2.mtl
+
+o cylinderMirror
+mtllib baseline_v2.mtl
+
+o archT_Merged
+mtllib baseline_v2.mtl
+
+o archT1
+mtllib baseline_v2.mtl
+
+o Cylinders_T3
+mtllib baseline_v2.mtl
+
+o bridgeCube_T3
+mtllib baseline_v2.mtl

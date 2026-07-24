@@ -1,0 +1,1011 @@
+{
+  "harness_version": 2,
+  "index": 9,
+  "path": "AshlarArch_Main_01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "archheight",
+      "user_name": "archheight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 9.09000015258789,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 11.362500190734863,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "archwidth",
+      "user_name": "archwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 17.100000381469727,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 21.375000476837158,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "blockthickness",
+      "user_name": "blockthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.19050000235438347,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "endfalloffsubtract",
+      "user_name": "endfalloffsubtract",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "endpinch",
+      "user_name": "endpinch",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.625,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.78125,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "flushtop",
+      "user_name": "flushtop",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0099999904632568,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1.262499988079071,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "flushtopoffset",
+      "user_name": "flushtopoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2300000190734863,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1.537500023841858,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "inset",
+      "user_name": "inset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03175000101327896,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.0396875012665987,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "shift",
+      "user_name": "shift",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05079999938607216,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.0634999992325902,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3428,
+        "edges": 7017,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "stepcount",
+      "user_name": "stepcount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 12,
+      "forward_links": 9,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 13,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3904,
+        "polygons": 3527,
+        "edges": 7188,
+        "bounding_box": [
+          [
+            -15.209999084472656,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            15.209999084472656,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 342.3399991989136,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "stepheight",
+      "user_name": "stepheight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.7419999837875366,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 0.9274999797344208,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3560,
+        "polygons": 3216,
+        "edges": 6536,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            14.039999961853027,
+            11.130000114440918,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 967.9192008972168,
+      "restored": true
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "stepwidth",
+      "user_name": "stepwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.1699999570846558,
+      "forward_links": 8,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 1.4624999463558197,
+      "metrics": {
+        "mesh_count": 15,
+        "vertices": 3834,
+        "polygons": 3464,
+        "edges": 7055,
+        "bounding_box": [
+          [
+            -17.549999237060547,
+            -15.392398834228516,
+            -0.5
+          ],
+          [
+            17.549999237060547,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 81.01999950408936,
+      "restored": true
+    }
+  ],
+  "item_count": 382,
+  "item_types": {
+    "schmNode": 117,
+    "rotation": 30,
+    "scale": 30,
+    "translation": 30,
+    "cmMathBasic": 28,
+    "mesh": 15,
+    "stackOperator": 12,
+    "cmLogic": 10,
+    "locator": 8,
+    "pmodel.meshmerge": 8,
+    "pmodel.createPolygons": 7,
+    "cmLocatorsToArray": 6,
+    "effector.clone.item": 5,
+    "groupLocator": 5,
+    "shaderFolder": 5,
+    "index.selop.item": 4,
+    "mask": 4,
+    "pmodel.invertPolys.item": 4,
+    "pmodel.linear": 4,
+    "delete.meshop.item": 3,
+    "vert.merge.item": 3,
+    "advancedMaterial": 2,
+    "cmArrayOperator": 2,
+    "cmParticlesToArray": 2,
+    "curveBoolean.meshop.item": 2,
+    "edgeop.selop": 2,
+    "Expression": 2,
+    "genInfluence": 2,
+    "pmodel.splitEdges.item": 2,
+    "poly.smshift.item": 2,
+    "polyop.selop": 2,
+    "vertop.selop": 2,
+    "assembly": 1,
+    "backdropSchm": 1,
+    "boolean.meshop.item": 1,
+    "cmMeasureAngle": 1,
+    "cmMeasureDistance": 1,
+    "defaultShader": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "falloff.linear": 1,
+    "freeze.meshop.item": 1,
+    "gen.pathsteps.item": 1,
+    "pmodel.mirror": 1,
+    "pmodel.pathGenCurve": 1,
+    "pmodel.triangulate.item": 1,
+    "poly.bevel.item": 1,
+    "poly.julienne.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "prim.cylinder.item": 1,
+    "scene": 1,
+    "surfaceConstraint.meshop.item": 1,
+    "symmetrize.meshop.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 15,
+      "vertices": 3834,
+      "polygons": 3428,
+      "edges": 7017,
+      "bounding_box": [
+        [
+          -14.039999008178711,
+          -15.392398834228516,
+          -0.5
+        ],
+        [
+          14.039999961853027,
+          10.210799217224121,
+          6.423093795776367
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh077",
+        "name": "mp_AshlarArch01.lxp (mesh)",
+        "vertices": 287,
+        "polygons": 230,
+        "edges": 515,
+        "bounding_box": [
+          [
+            -8.66253662109375,
+            -1.1920928955078125e-07,
+            -1.9721522630525295e-31
+          ],
+          [
+            8.66253662109375,
+            7.673999309539795,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "mesh008",
+        "name": "mp_AshlarArch01.lxp (mesh) (3)",
+        "vertices": 2842,
+        "polygons": 2743,
+        "edges": 5398,
+        "bounding_box": [
+          [
+            -10.72531509399414,
+            -15.392398834228516,
+            -0.08616171777248383
+          ],
+          [
+            11.2665433883667,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      {
+        "id": "mesh016",
+        "name": "mp_AshlarArch01.lxp (mesh) (4)",
+        "vertices": 120,
+        "polygons": 111,
+        "edges": 228,
+        "bounding_box": [
+          [
+            -10.72531509399414,
+            -15.392398834228516,
+            0.07858362793922424
+          ],
+          [
+            10.72531509399414,
+            10.210799217224121,
+            6.423093795776367
+          ]
+        ]
+      },
+      {
+        "id": "Arch_Solid",
+        "name": "Arch_Solid",
+        "vertices": 287,
+        "polygons": 230,
+        "edges": 515,
+        "bounding_box": [
+          [
+            -8.66253662109375,
+            -1.1920928955078125e-07,
+            -1.9721522630525295e-31
+          ],
+          [
+            8.66253662109375,
+            7.673999309539795,
+            0.20319999754428864
+          ]
+        ]
+      },
+      {
+        "id": "Arch_Flat",
+        "name": "Arch_Flat",
+        "vertices": 58,
+        "polygons": 23,
+        "edges": 80,
+        "bounding_box": [
+          [
+            -13.7475004196167,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            13.7475004196167,
+            7.673999309539795,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "steps_Polys",
+        "name": "steps_Polys",
+        "vertices": 36,
+        "polygons": 12,
+        "edges": 36,
+        "bounding_box": [
+          [
+            0.0,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            14.039999961853027,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "triangleFan",
+        "name": "triangleFan",
+        "vertices": 38,
+        "polygons": 12,
+        "edges": 36,
+        "bounding_box": [
+          [
+            0.0,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            14.039999961853027,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "triangle_Lines",
+        "name": "triangle_Lines",
+        "vertices": 14,
+        "polygons": 2,
+        "edges": 14,
+        "bounding_box": [
+          [
+            0.0,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            14.039999961853027,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "constraintSurface",
+        "name": "constraintSurface",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -14.039999008178711,
+            8.903999328613281,
+            -0.5
+          ],
+          [
+            14.039999008178711,
+            8.903999328613281,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "Mesh1",
+        "name": "Mesh (23)",
+        "vertices": 58,
+        "polygons": 23,
+        "edges": 80,
+        "bounding_box": [
+          [
+            -13.7475004196167,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            13.7475004196167,
+            7.673999309539795,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Cylinder",
+        "name": "Cylinder (2)",
+        "vertices": 48,
+        "polygons": 26,
+        "edges": 72,
+        "bounding_box": [
+          [
+            -8.550000190734863,
+            -4.545000076293945,
+            -0.5
+          ],
+          [
+            8.550000190734863,
+            4.545000076293945,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "L_Line",
+        "name": "L_Line",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "vertical",
+        "name": "vertical",
+        "vertices": 2,
+        "polygons": 1,
+        "edges": 1,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "hypoteneuse",
+        "name": "hypoteneuse",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 13,
+        "bounding_box": [
+          [
+            0.0,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            14.039999961853027,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "steppedOpen_Line",
+        "name": "steppedOpen_Line",
+        "vertices": 25,
+        "polygons": 12,
+        "edges": 24,
+        "bounding_box": [
+          [
+            0.0,
+            -1.1920928955078125e-07,
+            0.0
+          ],
+          [
+            14.039999961853027,
+            8.903999328613281,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 12,
+  "controls": [
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "archheight",
+      "user_name": "archheight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 9.09000015258789,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "archwidth",
+      "user_name": "archwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 17.100000381469727,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "blockthickness",
+      "user_name": "blockthickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15240000188350677,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "endfalloffsubtract",
+      "user_name": "endfalloffsubtract",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "endpinch",
+      "user_name": "endpinch",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.625,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "flushtop",
+      "user_name": "flushtop",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.0099999904632568,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "flushtopoffset",
+      "user_name": "flushtopoffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2300000190734863,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "inset",
+      "user_name": "inset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03175000101327896,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "shift",
+      "user_name": "shift",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05079999938607216,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "stepcount",
+      "user_name": "stepcount",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 12,
+      "forward_links": 9,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "stepheight",
+      "user_name": "stepheight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.7419999837875366,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Controller",
+      "item_name": "Controller",
+      "item_type": "locator",
+      "channel": "stepwidth",
+      "user_name": "stepwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.1699999570846558,
+      "forward_links": 8,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\AshlarArch_Main_01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 242083
+  },
+  "responsive_control_count": 3,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "Controller",
+    "item_name": "Controller",
+    "item_type": "locator",
+    "channel": "stepheight",
+    "user_name": "stepheight",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.7419999837875366,
+    "forward_links": 6,
+    "reverse_links": 0,
+    "index": 11,
+    "variant": 0.9274999797344208,
+    "responded": true,
+    "response_score": 967.9192008972168,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\AshlarArch_Main_01\\variant_v2__Controller__stepheight.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 242451
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.696
+}

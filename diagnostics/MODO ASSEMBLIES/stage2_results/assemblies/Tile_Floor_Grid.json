@@ -1,0 +1,1152 @@
+{
+  "harness_version": 2,
+  "index": 40,
+  "path": "Tile Floor Grid.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "bevelwidth",
+      "user_name": "bevelwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.007937499904073775,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.045720651745796204,
+            -2.3987998962402344
+          ],
+          [
+            1.831834077835083,
+            0.2644091546535492,
+            1.8306785821914673
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.006523218005895615,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterRotationX",
+      "user_name": "JitterRotationX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.09525000303983688,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.1190625037997961,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.042470403015613556,
+            -2.3987998962402344
+          ],
+          [
+            1.830823540687561,
+            0.26056450605392456,
+            1.8315941095352173
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.006507817655801773,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterRotationY",
+      "user_name": "JitterRotationY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.04762500058859587,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04886597767472267,
+            -2.3987998962402344
+          ],
+          [
+            1.8308255672454834,
+            0.2628219723701477,
+            1.8313982486724854
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.005272917449474335,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterRotationZ",
+      "user_name": "JitterRotationZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.09525000303983688,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.1190625037997961,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04330012947320938,
+            -2.3987998962402344
+          ],
+          [
+            1.8321677446365356,
+            0.2608775496482849,
+            1.8312172889709473
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.004636559635400772,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterScaleX",
+      "user_name": "JitterScaleX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.007937499904073775,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04014487564563751,
+            -2.3987998962402344
+          ],
+          [
+            1.8318557739257812,
+            0.26424917578697205,
+            1.8312172889709473
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.011378612369298935,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterScaleY",
+      "user_name": "JitterScaleY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01269999984651804,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.01587499980814755,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.040139950811862946,
+            -2.3987998962402344
+          ],
+          [
+            1.8317348957061768,
+            0.26034992933273315,
+            1.8312172889709473
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.007784340530633926,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterScaleZ",
+      "user_name": "JitterScaleZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0.007937499904073775,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04389011487364769,
+            -2.3987998962402344
+          ],
+          [
+            1.8320971727371216,
+            0.26452913880348206,
+            1.8314177989959717
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.007602795958518982,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterTranslateY",
+      "user_name": "JitterTranslateY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.0317499996162951,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.0524066686630249,
+            -2.3987998962402344
+          ],
+          [
+            1.831364631652832,
+            0.2656891644001007,
+            1.8313227891921997
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.011124927550554276,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "offsetx",
+      "user_name": "offsetx",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 11782,
+        "polygons": 12637,
+        "edges": 23479,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04793043062090874,
+            -2.3987998962402344
+          ],
+          [
+            1.8324321508407593,
+            0.2636900246143341,
+            1.8319406509399414
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3678.0047668516636,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "offsetz",
+      "user_name": "offsetz",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 11782,
+        "polygons": 12637,
+        "edges": 23479,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04749993234872818,
+            -2.3987998962402344
+          ],
+          [
+            1.8317773342132568,
+            0.2598487138748169,
+            1.8312549591064453
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3678.0012144707143,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "Seed",
+      "user_name": "Seed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04074486345052719,
+            -2.3987998962402344
+          ],
+          [
+            1.8322632312774658,
+            0.26816949248313904,
+            1.8316404819488525
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.01473279669880867,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "sliceXlength",
+      "user_name": "sliceXlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.38100000470876694,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9073,
+        "polygons": 9721,
+        "edges": 18070,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04242178425192833,
+            -2.3987998962402344
+          ],
+          [
+            1.8318382501602173,
+            0.2641989290714264,
+            1.8312568664550781
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7356.009029403329,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "slicezlength",
+      "user_name": "slicezlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.38100000470876694,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 9073,
+        "polygons": 9721,
+        "edges": 18070,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04386487975716591,
+            -2.3987998962402344
+          ],
+          [
+            1.8316123485565186,
+            0.26871487498283386,
+            1.8313490152359009
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7356.012236006558,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "StepEnable",
+      "user_name": "StepEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 3629,
+        "polygons": 3889,
+        "edges": 7228,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04390835762023926,
+            -2.3987998962402344
+          ],
+          [
+            1.8314480781555176,
+            0.11124493181705475,
+            1.831251621246338
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 29474.153373416513,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "stepnumber",
+      "user_name": "stepnumber",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 2,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 3,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 14504,
+        "polygons": 15553,
+        "edges": 28900,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04596596211194992,
+            -2.3987998962402344
+          ],
+          [
+            1.8314131498336792,
+            0.33477404713630676,
+            1.8315000534057617
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 14737.076538134366,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "stepscalepercentx",
+      "user_name": "stepscalepercentx",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.800000011920929,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 1.0000000149011612,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.04611211642622948,
+            -2.3987998962402344
+          ],
+          [
+            1.832968831062317,
+            0.2656712234020233,
+            1.83130943775177
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.007327184081077576,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "stepscalepercentz",
+      "user_name": "stepscalepercentz",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.800000011920929,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 1.0000000149011612,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.0485958531498909,
+            -2.3987998962402344
+          ],
+          [
+            1.8316737413406372,
+            0.26661232113838196,
+            1.8315240144729614
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.008070733398199081,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "tilethickness",
+      "user_name": "tilethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 0.09525000117719173,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 10879,
+        "polygons": 11665,
+        "edges": 21676,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            -0.040076352655887604,
+            -2.3987998962402344
+          ],
+          [
+            1.8325868844985962,
+            0.32135140895843506,
+            1.8317761421203613
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.06904253736138344,
+      "restored": false,
+      "restore_warning": "Baseline metric signature was not reproduced."
+    }
+  ],
+  "item_count": 88,
+  "item_types": {
+    "schmNode": 17,
+    "rotation": 7,
+    "scale": 7,
+    "translation": 7,
+    "mask": 5,
+    "shaderFolder": 5,
+    "advancedMaterial": 4,
+    "backdropSchm": 4,
+    "xfrm.jitter.item": 4,
+    "groupLocator": 3,
+    "mesh": 3,
+    "shSelectRandomParts.item": 3,
+    "pmodel.meshmerge": 2,
+    "stackOperator": 2,
+    "assembly": 1,
+    "edge.bevel.item": 1,
+    "effector.clone.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "locator": 1,
+    "occlusion": 1,
+    "pmodel.linear": 1,
+    "pmodel.materialTag.item": 1,
+    "pmodel.splitEdges.item": 1,
+    "poly.julienne.item": 1,
+    "poly.smshift.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "uv.create.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 3,
+      "vertices": 10879,
+      "polygons": 11665,
+      "edges": 21676,
+      "bounding_box": [
+        [
+          -2.0288000106811523,
+          -0.04731542989611626,
+          -2.3987998962402344
+        ],
+        [
+          1.832119345664978,
+          0.26043951511383057,
+          1.8313521146774292
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh1494",
+        "name": "Tile Floor Grid.lxp (mesh)",
+        "vertices": 10368,
+        "polygons": 11232,
+        "edges": 20736,
+        "bounding_box": [
+          [
+            -1.8320971727371216,
+            -0.04731542989611626,
+            -1.8315962553024292
+          ],
+          [
+            1.832119345664978,
+            0.26043951511383057,
+            1.8313521146774292
+          ]
+        ]
+      },
+      {
+        "id": "Poly_Boundaries",
+        "name": "Poly_Boundaries",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            0.0,
+            -2.3987998962402344
+          ],
+          [
+            1.6287999153137207,
+            0.0,
+            1.2588000297546387
+          ]
+        ]
+      },
+      {
+        "id": "TileFloorMesh1",
+        "name": "Tile Floor Mesh 1",
+        "vertices": 507,
+        "polygons": 432,
+        "edges": 936,
+        "bounding_box": [
+          [
+            -1.8287999629974365,
+            0.0,
+            -1.8287999629974365
+          ],
+          [
+            1.8287999629974365,
+            0.15240000188350677,
+            1.8287999629974365
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 18,
+  "controls": [
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "bevelwidth",
+      "user_name": "bevelwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterRotationX",
+      "user_name": "JitterRotationX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.09525000303983688,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterRotationY",
+      "user_name": "JitterRotationY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.038100000470876694,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterRotationZ",
+      "user_name": "JitterRotationZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.09525000303983688,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterScaleX",
+      "user_name": "JitterScaleX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterScaleY",
+      "user_name": "JitterScaleY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.01269999984651804,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterScaleZ",
+      "user_name": "JitterScaleZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.00634999992325902,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "JitterTranslateY",
+      "user_name": "JitterTranslateY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "offsetx",
+      "user_name": "offsetx",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "offsetz",
+      "user_name": "offsetz",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "Seed",
+      "user_name": "Seed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "sliceXlength",
+      "user_name": "sliceXlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "slicezlength",
+      "user_name": "slicezlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "StepEnable",
+      "user_name": "StepEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "stepnumber",
+      "user_name": "stepnumber",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 2,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "stepscalepercentx",
+      "user_name": "stepscalepercentx",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.800000011920929,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "stepscalepercentz",
+      "user_name": "stepscalepercentz",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 0.800000011920929,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "TileFloorGridController",
+      "item_name": "Tile Floor Grid Controller",
+      "item_type": "locator",
+      "channel": "tilethickness",
+      "user_name": "tilethickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.07620000094175339,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tile_Floor_Grid\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 473,
+    "cached": true
+  },
+  "baseline_before_export": {
+    "totals": {
+      "mesh_count": 3,
+      "vertices": 10879,
+      "polygons": 11665,
+      "edges": 21676,
+      "bounding_box": [
+        [
+          -2.0288000106811523,
+          -0.04731542989611626,
+          -2.3987998962402344
+        ],
+        [
+          1.832119345664978,
+          0.26043951511383057,
+          1.8313521146774292
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh1494",
+        "name": "Tile Floor Grid.lxp (mesh)",
+        "vertices": 10368,
+        "polygons": 11232,
+        "edges": 20736,
+        "bounding_box": [
+          [
+            -1.8320971727371216,
+            -0.04731542989611626,
+            -1.8315962553024292
+          ],
+          [
+            1.832119345664978,
+            0.26043951511383057,
+            1.8313521146774292
+          ]
+        ]
+      },
+      {
+        "id": "Poly_Boundaries",
+        "name": "Poly_Boundaries",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -2.0288000106811523,
+            0.0,
+            -2.3987998962402344
+          ],
+          [
+            1.6287999153137207,
+            0.0,
+            1.2588000297546387
+          ]
+        ]
+      },
+      {
+        "id": "TileFloorMesh1",
+        "name": "Tile Floor Mesh 1",
+        "vertices": 507,
+        "polygons": 432,
+        "edges": 936,
+        "bounding_box": [
+          [
+            -1.8287999629974365,
+            0.0,
+            -1.8287999629974365
+          ],
+          [
+            1.8287999629974365,
+            0.15240000188350677,
+            1.8287999629974365
+          ]
+        ]
+      }
+    ]
+  },
+  "responsive_control_count": 18,
+  "mutation_error_count": 0,
+  "restore_failure_count": 18,
+  "strongest_response": {
+    "item_id": "TileFloorGridController",
+    "item_name": "Tile Floor Grid Controller",
+    "item_type": "locator",
+    "channel": "StepEnable",
+    "user_name": "StepEnable",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 14,
+    "variant": 0,
+    "responded": true,
+    "response_score": 29474.153373416513,
+    "restored": false,
+    "restore_warning": "Baseline metric signature was not reproduced."
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Tile_Floor_Grid\\variant_v2__Tile_Floor_Grid_Controller__StepEnable.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 629,
+    "cached": true
+  },
+  "close_error": null,
+  "elapsed_seconds": 33.998
+}

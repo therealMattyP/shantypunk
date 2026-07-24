@@ -1,0 +1,880 @@
+{
+  "harness_version": 2,
+  "index": 14,
+  "path": "BookCase_Assembly01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "BackThickness",
+      "user_name": "BackThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.0317499996162951,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "BaseboardHeight",
+      "user_name": "BaseboardHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2159000039100647,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.26987500488758087,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "BaseboardOffset",
+      "user_name": "BaseboardOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.044449999928474426,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0.05556249991059303,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "CaseFrontOffset",
+      "user_name": "CaseFrontOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.1269999984651804,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "HeightOffset",
+      "user_name": "HeightOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.3492499887943268,
+      "forward_links": 3,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.4365624859929085,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "ShelfCurveVisibility",
+      "user_name": "ShelfCurveVisibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "ShelfProfileVisibility",
+      "user_name": "ShelfProfileVisibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "SideThickness",
+      "user_name": "SideThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05278373882174492,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.06597967352718115,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopboardHeight",
+      "user_name": "TopboardHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15002001821994781,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.18752502277493477,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopboardOffset",
+      "user_name": "TopboardOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02381250075995922,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.029765625949949026,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopboardThicknessInnerOffset",
+      "user_name": "TopboardThicknessInnerOffset",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopDetailHeight",
+      "user_name": "TopDetailHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.046037498861551285,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.057546873576939106,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopEdgeChamfer",
+      "user_name": "TopEdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03492499887943268,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.04365624859929085,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopThickness",
+      "user_name": "TopThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08929623663425446,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.11162029579281807,
+      "metrics": {
+        "mesh_count": 5,
+        "vertices": 16,
+        "polygons": 7,
+        "edges": 10,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.0,
+            -0.3182620108127594
+          ],
+          [
+            0.45719999074935913,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 224,
+  "item_types": {
+    "schmNode": 80,
+    "cmMathBasic": 27,
+    "translation": 10,
+    "cmLogic": 9,
+    "index.selop.item": 7,
+    "polyop.selop": 7,
+    "poly.bevel.item": 6,
+    "rotation": 6,
+    "scale": 6,
+    "backdropSchm": 5,
+    "mesh": 5,
+    "shaderFolder": 5,
+    "shSelectByNormal.item": 4,
+    "edge.chamfer.item": 3,
+    "locator": 3,
+    "loop.selop.item": 3,
+    "pmodel.meshmerge": 3,
+    "poly.julienne.item": 3,
+    "stackOperator": 3,
+    "assembly": 2,
+    "cmMeshInfo": 2,
+    "content.preset.item": 2,
+    "genInfluence": 2,
+    "groupLocator": 2,
+    "growshrink.selop.item": 2,
+    "previous.selop": 2,
+    "xfrm.push.item": 2,
+    "assignselectionset.meshop.item": 1,
+    "curve.sweep": 1,
+    "edgeop.selop": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "mask": 1,
+    "pmodel.profileGenCurve": 1,
+    "poly.loopSlice.item": 1,
+    "polyRender": 1,
+    "prim.cube.item": 1,
+    "scene": 1,
+    "shSelectEdgeByAngle.item": 1,
+    "shSelectEdgeByAxis.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 5,
+      "vertices": 16,
+      "polygons": 7,
+      "edges": 10,
+      "bounding_box": [
+        [
+          -0.45719999074935913,
+          0.0,
+          -0.3182620108127594
+        ],
+        [
+          0.45719999074935913,
+          2.5780999660491943,
+          0.03886199742555618
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh001",
+        "name": "Bookshelf Profile",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            0.0,
+            2.543174982070923,
+            -0.3182620108127594
+          ],
+          [
+            0.0,
+            2.5780999660491943,
+            0.03886199742555618
+          ]
+        ]
+      },
+      {
+        "id": "mesh002",
+        "name": "Shelf Curves",
+        "vertices": 12,
+        "polygons": 6,
+        "edges": 6,
+        "bounding_box": [
+          [
+            -0.45719999074935913,
+            0.4508499503135681,
+            0.0
+          ],
+          [
+            0.45719999074935913,
+            1.9811999797821045,
+            2.250671471415444e-08
+          ]
+        ]
+      },
+      {
+        "id": "mesh150",
+        "name": "Bookcase Output",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh003",
+        "name": "Shelves_Sweep",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh004",
+        "name": "Bookcase_Massing",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 14,
+  "controls": [
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "BackThickness",
+      "user_name": "BackThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02539999969303608,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "BaseboardHeight",
+      "user_name": "BaseboardHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2159000039100647,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "BaseboardOffset",
+      "user_name": "BaseboardOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.044449999928474426,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "CaseFrontOffset",
+      "user_name": "CaseFrontOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10159999877214432,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "HeightOffset",
+      "user_name": "HeightOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.3492499887943268,
+      "forward_links": 3,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "ShelfCurveVisibility",
+      "user_name": "ShelfCurveVisibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "ShelfProfileVisibility",
+      "user_name": "ShelfProfileVisibility",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "SideThickness",
+      "user_name": "SideThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.05278373882174492,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopboardHeight",
+      "user_name": "TopboardHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.15002001821994781,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopboardOffset",
+      "user_name": "TopboardOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.02381250075995922,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopboardThicknessInnerOffset",
+      "user_name": "TopboardThicknessInnerOffset",
+      "channel_type": 2,
+      "storage_type": "float",
+      "eval_type": "float",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopDetailHeight",
+      "user_name": "TopDetailHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.046037498861551285,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopEdgeChamfer",
+      "user_name": "TopEdgeChamfer",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.03492499887943268,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator022",
+      "item_name": "Bookcase Controller",
+      "item_type": "locator",
+      "channel": "TopThickness",
+      "user_name": "TopThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.08929623663425446,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\BookCase_Assembly01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 1018
+  },
+  "responsive_control_count": 0,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "variant_export": {
+    "status": "skipped",
+    "reason": "No tested control changed aggregate mesh metrics."
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.378
+}

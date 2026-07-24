@@ -1,0 +1,56 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\brickWall_OCt11\baseline_v2.obj
+# Units	meters
+
+o groutMesh
+mtllib baseline_v2.mtl
+
+o groutCurve
+mtllib baseline_v2.mtl
+
+o brickHalf_Right
+mtllib baseline_v2.mtl
+
+o brick_Extra
+mtllib baseline_v2.mtl
+
+o brickHalf_Left
+mtllib baseline_v2.mtl
+
+o curves_Duplicated
+mtllib baseline_v2.mtl
+
+o brick
+mtllib baseline_v2.mtl
+
+o plane_repLeft
+mtllib baseline_v2.mtl
+
+o plane_repBase
+mtllib baseline_v2.mtl
+
+o plane_repRight
+mtllib baseline_v2.mtl
+
+o plane_repExtra
+mtllib baseline_v2.mtl
+
+o brickWall_Output
+mtllib baseline_v2.mtl
+
+o brickWall_Mesh
+mtllib baseline_v2.mtl
+
+o repPlanesMerged (3)
+mtllib baseline_v2.mtl
+
+o repPlanesMerged (2)
+mtllib baseline_v2.mtl
+
+o repPlanesMerged (4)
+mtllib baseline_v2.mtl
+
+o repPlanesMerged
+mtllib baseline_v2.mtl
+
+o vertexArray
+mtllib baseline_v2.mtl

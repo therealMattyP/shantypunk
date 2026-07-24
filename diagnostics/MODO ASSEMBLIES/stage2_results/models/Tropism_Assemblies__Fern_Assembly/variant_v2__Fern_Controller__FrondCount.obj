@@ -1,0 +1,41 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Tropism_Assemblies__Fern_Assembly\variant_v2__Fern_Controller__FrondCount.obj
+# Units	meters
+
+o Stem Sweep
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Stem Profile
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Curve Center
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Curve Frond
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Frond Sweep
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Alignment
+v -0.6096 0 -0.403225
+v 0.61595 0 -0.403225
+v 0.61595 0 0.80645
+v -0.6096 0 0.80645
+vn 0 1 0
+vt 0 1
+vt 0 0
+vt 1 0
+vt 1 1
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+usemtl Default
+g Default
+f 1/1/1 4/2/1 3/3/1 2/4/1
+
+o Fern Output
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Curve Stem Second
+mtllib variant_v2__Fern_Controller__FrondCount.mtl
+
+o Curve Constraint Vertex
+mtllib variant_v2__Fern_Controller__FrondCount.mtl

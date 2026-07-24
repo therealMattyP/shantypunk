@@ -1,0 +1,35 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Ring_Light_Assembly\variant_v2__Mount_Controller__MountVisible.obj
+# Units	meters
+
+o Wire Shape
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Mount Wire Sweep
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Mount Ring Curve
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Mount Curves
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Ring Cylinder Mesh
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Wire Mount Cube
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Mount
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Inner Light Mesh
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Pendant Light Output
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Crystal Curve
+mtllib variant_v2__Mount_Controller__MountVisible.mtl
+
+o Crystal Merge In
+mtllib variant_v2__Mount_Controller__MountVisible.mtl

@@ -1,0 +1,179 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Griddler\baseline_v2.obj
+# Units	meters
+
+o Griddler.lxp (mesh)
+mtllib baseline_v2.mtl
+
+o Center Columns
+mtllib baseline_v2.mtl
+
+o Ceiling Borders
+mtllib baseline_v2.mtl
+
+o Ceiling Panel Volumes
+mtllib baseline_v2.mtl
+
+o Center Column Volumes
+mtllib baseline_v2.mtl
+
+o Ceiling Borders Volumes
+mtllib baseline_v2.mtl
+
+o polyOriginal
+v -28.6 0 -1.8339
+v 43.9416 0 -1.8339
+v 43.9416 0 16.9723
+v -28.6 0 16.9723
+vn 0 1 0
+vt 0 1
+vt 0 0.5
+vt 0.5 0.5
+vt 0.5 1
+mtllib baseline_v2.mtl
+usemtl Default
+g Default
+f 1/1/1 4/2/1 3/3/1 2/4/1
+
+o PolyMerged_In
+mtllib baseline_v2.mtl
+
+o Mesh_GridDivided
+mtllib baseline_v2.mtl
+
+o Room Volume_Export
+mtllib baseline_v2.mtl
+
+o Walls_Peeler
+mtllib baseline_v2.mtl
+
+o Wall Output
+mtllib baseline_v2.mtl
+
+o Walls
+mtllib baseline_v2.mtl
+
+o planeGrid_Merged
+mtllib baseline_v2.mtl
+
+o HighPoly Wall
+mtllib baseline_v2.mtl
+
+o High Poly Ceiling Border
+mtllib baseline_v2.mtl
+
+o HighPoly Column
+mtllib baseline_v2.mtl
+
+o Border Volume_Export
+mtllib baseline_v2.mtl
+
+o Column Volume_Export
+mtllib baseline_v2.mtl
+
+o Ceiling Panel Volume_Export
+mtllib baseline_v2.mtl
+
+o Floor Slab Volume Export
+mtllib baseline_v2.mtl
+
+o Floor Border Volume Export
+mtllib baseline_v2.mtl
+
+o Floor Border Polys X
+mtllib baseline_v2.mtl
+
+o Floor Border Polys Z
+mtllib baseline_v2.mtl
+
+o HighPoly_Wall_X
+mtllib baseline_v2.mtl
+
+o HighPoly Floor Border In
+mtllib baseline_v2.mtl
+
+o HighPoly Floor Border X
+mtllib baseline_v2.mtl
+
+o High Poly Ceiling Border X
+mtllib baseline_v2.mtl
+
+o border corners
+mtllib baseline_v2.mtl
+
+o HighPoly Ceiling
+mtllib baseline_v2.mtl
+
+o HighPoly Room Volume
+mtllib baseline_v2.mtl
+
+o HighPoly Floor Panel
+mtllib baseline_v2.mtl
+
+o FloorBorder_Polys
+mtllib baseline_v2.mtl
+
+o CornerColumns
+mtllib baseline_v2.mtl
+
+o BorderVolume_Out
+mtllib baseline_v2.mtl
+
+o Column_Volume_0u1_1
+mtllib baseline_v2.mtl
+
+o Floor Panel Volumes
+mtllib baseline_v2.mtl
+
+o FloorBorders
+mtllib baseline_v2.mtl
+
+o Ceiling Border Perm
+mtllib baseline_v2.mtl
+
+o Room Volume Perm
+mtllib baseline_v2.mtl
+
+o FloorBorders_Flat_Perm
+mtllib baseline_v2.mtl
+
+o FloorBorders_Perm
+mtllib baseline_v2.mtl
+
+o Floor Permanent
+mtllib baseline_v2.mtl
+
+o Ceiling Panel Volumes Perm
+mtllib baseline_v2.mtl
+
+o Walls_Perm
+mtllib baseline_v2.mtl
+
+o Room Volume Peeler
+mtllib baseline_v2.mtl
+
+o Ceiling Border Peeler
+mtllib baseline_v2.mtl
+
+o Floor Peeler
+mtllib baseline_v2.mtl
+
+o Floor Border Peeler
+mtllib baseline_v2.mtl
+
+o Ceiling Peeler
+mtllib baseline_v2.mtl
+
+o Panel_Peeler
+mtllib baseline_v2.mtl
+
+o Border Peeler
+mtllib baseline_v2.mtl
+
+o High Poly Floor Border
+mtllib baseline_v2.mtl
+
+o Column rep Polys
+mtllib baseline_v2.mtl
+
+o Ceiling Rep Polys
+mtllib baseline_v2.mtl

@@ -1,0 +1,29 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\railing_Assembly_01\variant_v2__Railing_Assembly__RailingSpacing1.obj
+# Units	meters
+
+o rail_Bottom
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+
+o railMerge
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+
+o balusterRep_Merged
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+
+o balusterUnit
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+
+o railings_Merged
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+
+o railingMerged
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+
+o railingPolyLine
+v 1.6 0 -3.8
+v 1.7 0 0.5
+vn 0 0 0
+mtllib variant_v2__Railing_Assembly__RailingSpacing1.mtl
+usemtl Default
+g Default
+f 2//1 1//1

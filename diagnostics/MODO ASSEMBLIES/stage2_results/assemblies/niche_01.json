@@ -1,0 +1,721 @@
+{
+  "harness_version": 2,
+  "index": 31,
+  "path": "niche_01.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorEnable",
+      "user_name": "FloorEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 306,
+        "polygons": 300,
+        "edges": 600,
+        "bounding_box": [
+          [
+            -0.512499988079071,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.512499988079071,
+            1.9800000190734863,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 766.9000000953674,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorFrontOffset",
+      "user_name": "FloorFrontOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10499999672174454,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.13124999590218067,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorSidesOffset",
+      "user_name": "FloorSidesOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.36000001430511475,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": -0.45000001788139343,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorThickness",
+      "user_name": "FloorThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.38100000470876694,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheDepth",
+      "user_name": "NicheDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6050000190734863,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.7562500238418579,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 512,
+        "polygons": 472,
+        "edges": 978,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.7562500238418579
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 10.151250004768372,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheEndSize",
+      "user_name": "NicheEndSize",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.625,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheHeight",
+      "user_name": "NicheHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.9800000190734863,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 2.475000023841858,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 426,
+        "polygons": 386,
+        "edges": 802,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -2.4749999046325684,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.4749999046325684,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 358.80999970436096,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheWidth",
+      "user_name": "NicheWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.625,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 512,
+        "polygons": 472,
+        "edges": 978,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 10.0,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "WallDepth",
+      "user_name": "WallDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.8399999737739563,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 1.0499999672174454,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -1.0499999523162842
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.20999997854232788,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "WallHeight",
+      "user_name": "WallHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.1600000858306885,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 2.7000001072883606,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.700000047683716,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.5399999618530273,
+      "restored": true
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "WallWidth",
+      "user_name": "WallWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.7450000047683716,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 2.1812500059604645,
+      "metrics": {
+        "mesh_count": 4,
+        "vertices": 514,
+        "polygons": 474,
+        "edges": 984,
+        "bounding_box": [
+          [
+            -1.0906250476837158,
+            -1.9800000190734863,
+            -0.8399999737739563
+          ],
+          [
+            1.0906250476837158,
+            2.1600000858306885,
+            0.6050000190734863
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.43625009059906006,
+      "restored": true
+    }
+  ],
+  "item_count": 83,
+  "item_types": {
+    "schmNode": 25,
+    "rotation": 7,
+    "scale": 7,
+    "translation": 7,
+    "cmMathBasic": 6,
+    "shaderFolder": 5,
+    "mesh": 4,
+    "stackOperator": 4,
+    "groupLocator": 2,
+    "index.selop.item": 2,
+    "prim.cube.item": 2,
+    "xfrm.push.item": 2,
+    "assembly": 1,
+    "boolean.meshop.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "locator": 1,
+    "mask": 1,
+    "pmodel.meshmerge": 1,
+    "polyRender": 1,
+    "prim.capsule.item": 1,
+    "scene": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 4,
+      "vertices": 514,
+      "polygons": 474,
+      "edges": 984,
+      "bounding_box": [
+        [
+          -0.8725000023841858,
+          -1.9800000190734863,
+          -0.8399999737739563
+        ],
+        [
+          0.8725000023841858,
+          2.1600000858306885,
+          0.6050000190734863
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh060",
+        "name": "wall_Segment_Cube",
+        "vertices": 104,
+        "polygons": 87,
+        "edges": 192,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            0.0,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mesh072",
+        "name": "booleanCapsule_Sub",
+        "vertices": 290,
+        "polygons": 288,
+        "edges": 576,
+        "bounding_box": [
+          [
+            -0.5,
+            -1.9800000190734863,
+            -0.6050000190734863
+          ],
+          [
+            0.5,
+            1.9800000190734863,
+            0.6050000190734863
+          ]
+        ]
+      },
+      {
+        "id": "mesh004",
+        "name": "floorMesh",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.512499988079071,
+            0.0,
+            -0.8399999737739563
+          ],
+          [
+            0.512499988079071,
+            0.30480000376701355,
+            0.10499999672174454
+          ]
+        ]
+      },
+      {
+        "id": "mesh042",
+        "name": "Niche_Output",
+        "vertices": 112,
+        "polygons": 93,
+        "edges": 204,
+        "bounding_box": [
+          [
+            -0.8725000023841858,
+            0.0,
+            -0.8399999737739563
+          ],
+          [
+            0.8725000023841858,
+            2.1600000858306885,
+            0.10499999672174454
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 11,
+  "controls": [
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorEnable",
+      "user_name": "FloorEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorFrontOffset",
+      "user_name": "FloorFrontOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10499999672174454,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorSidesOffset",
+      "user_name": "FloorSidesOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.36000001430511475,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "FloorThickness",
+      "user_name": "FloorThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30480000376701355,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheDepth",
+      "user_name": "NicheDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.6050000190734863,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheEndSize",
+      "user_name": "NicheEndSize",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheHeight",
+      "user_name": "NicheHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.9800000190734863,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "NicheWidth",
+      "user_name": "NicheWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "WallDepth",
+      "user_name": "WallDepth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.8399999737739563,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "WallHeight",
+      "user_name": "WallHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 2.1600000858306885,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "locator046",
+      "item_name": "Niche_Controller",
+      "item_type": "locator",
+      "channel": "WallWidth",
+      "user_name": "WallWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.7450000047683716,
+      "forward_links": 2,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\niche_01\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 318
+  },
+  "responsive_control_count": 7,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "locator046",
+    "item_name": "Niche_Controller",
+    "item_type": "locator",
+    "channel": "FloorEnable",
+    "user_name": "FloorEnable",
+    "channel_type": 1,
+    "storage_type": "boolean",
+    "eval_type": "boolean",
+    "original": 1,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 1,
+    "variant": 0,
+    "responded": true,
+    "response_score": 766.9000000953674,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\niche_01\\variant_v2__Niche_Controller__FloorEnable.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 468
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.343
+}

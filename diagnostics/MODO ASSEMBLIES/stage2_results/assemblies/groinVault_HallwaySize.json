@@ -1,0 +1,1992 @@
+{
+  "harness_version": 2,
+  "index": 27,
+  "path": "groinVault_HallwaySize.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "brickheight",
+      "user_name": "brickheight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30000001192092896,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 0.3750000149011612,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12542,
+        "polygons": 8860,
+        "edges": 18484,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.344029426574707,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 306.036257982254,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "bricklength",
+      "user_name": "bricklength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.24300000071525574,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.30375000089406967,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 10346,
+        "polygons": 7270,
+        "edges": 15172,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.313605785369873,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 6792.005834341049,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "BricksEnable",
+      "user_name": "BricksEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 6524,
+        "polygons": 4457,
+        "edges": 9364,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 19235.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "brickwidth",
+      "user_name": "brickwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5479999780654907,
+      "forward_links": 13,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.6849999725818634,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 11318,
+        "polygons": 8006,
+        "edges": 16690,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3566.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "EdgeBevel",
+      "user_name": "EdgeBevel",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 30714,
+        "polygons": 31212,
+        "edges": 59988,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.297628402709961,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 82334.01014304161,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "GroutOffset",
+      "user_name": "GroutOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.3790000081062317,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 0.4737500101327896,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12450,
+        "polygons": 8806,
+        "edges": 18348,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 24.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "GroutSpacing",
+      "user_name": "GroutSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.05310000106692314,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": -0.06637500133365393,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12354,
+        "polygons": 8746,
+        "edges": 18184,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3043832778930664,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 296.0033881664276,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterRotX",
+      "user_name": "JitterRotX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3278205394744873,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.020049095153808594,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterRotY",
+      "user_name": "JitterRotY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterRotZ",
+      "user_name": "JitterRotZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.309842348098755,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.002070903778076172,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterSeed",
+      "user_name": "JitterSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterTransX",
+      "user_name": "JitterTransX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterTransY",
+      "user_name": "JitterTransY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.369532823562622,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.06176137924194336,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterTransZ",
+      "user_name": "JitterTransZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "MortarEnable",
+      "user_name": "MortarEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 11972,
+        "polygons": 8477,
+        "edges": 17547,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1584.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "MortarEndsAdjust",
+      "user_name": "MortarEndsAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.17900000512599945,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": -0.2237500064074993,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "MortarThicknessAdjust",
+      "user_name": "MortarThicknessAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.09080000221729279,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 0.11350000277161598,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12446,
+        "polygons": 8804,
+        "edges": 18342,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 12.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "RibStoneLength",
+      "user_name": "RibStoneLength",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 34,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 35,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12474,
+        "polygons": 8826,
+        "edges": 18384,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 104.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "RibStoneThickness",
+      "user_name": "RibStoneThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20000000298023224,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 0.2500000037252903,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "RibStoneWidth",
+      "user_name": "RibStoneWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.19699999690055847,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 20,
+      "variant": 0.2462499961256981,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "ShowCurves",
+      "user_name": "ShowCurves",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 21,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "vaultlength",
+      "user_name": "vaultlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 7.5,
+      "forward_links": 10,
+      "reverse_links": 0,
+      "index": 22,
+      "variant": 9.375,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 14774,
+        "polygons": 10514,
+        "edges": 21772,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 7480.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VaultLengthX",
+      "user_name": "VaultLengthX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 7.260000228881836,
+      "forward_links": 5,
+      "reverse_links": 0,
+      "index": 23,
+      "variant": 9.075000286102295,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 14454,
+        "polygons": 10274,
+        "edges": 21292,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 6440.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeEnable",
+      "user_name": "VolumeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 24,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12598,
+        "polygons": 8882,
+        "edges": 18570,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            6.559039115905762,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 473.2512676715851,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeOffsetX",
+      "user_name": "VolumeOffsetX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10000000149011612,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 25,
+      "variant": 0.12500000186264515,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeOffsetY",
+      "user_name": "VolumeOffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 3.25,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 26,
+      "variant": 4.0625,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeOffsetZ",
+      "user_name": "VolumeOffsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 27,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 28,
+        "vertices": 12442,
+        "polygons": 8802,
+        "edges": 18336,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -17.221200942993164,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            3.3077714443206787,
+            245.8625030517578
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    }
+  ],
+  "item_count": 622,
+  "item_types": {
+    "schmNode": 221,
+    "cmMathBasic": 66,
+    "rotation": 48,
+    "scale": 48,
+    "translation": 48,
+    "mesh": 28,
+    "stackOperator": 27,
+    "pmodel.meshmerge": 16,
+    "groupLocator": 11,
+    "prim.cube.item": 10,
+    "boolean.meshop.item": 7,
+    "effector.clone.item": 7,
+    "poly.smshift.item": 6,
+    "delete.meshop.item": 5,
+    "pmodel.linear": 5,
+    "shaderFolder": 5,
+    "cmLogic": 4,
+    "cmMath": 4,
+    "cmMeshInfo": 4,
+    "curvePtGen": 4,
+    "previous.selop": 4,
+    "replicator": 4,
+    "curve.sweep": 3,
+    "cmCurveProbe": 2,
+    "cmCurveToArray": 2,
+    "pmodel.createPolygons": 2,
+    "pmodel.edgeToCurve.item": 2,
+    "poly.knife.item": 2,
+    "polyop.selop": 2,
+    "xfrm.jitter.item": 2,
+    "assembly": 1,
+    "backdropSchm": 1,
+    "cmArrayOperator": 1,
+    "cmMathMulti": 1,
+    "cmRangeToArray": 1,
+    "cRebuild.mOp": 1,
+    "curvefill": 1,
+    "edge.bevel.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "genInfluence": 1,
+    "locator": 1,
+    "mask": 1,
+    "pattern.selop.item": 1,
+    "pmodel.helix": 1,
+    "pmodel.splitEdges.item": 1,
+    "poly.julienne.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "shSelectByNormal.item": 1,
+    "shSelectNGons.item": 1,
+    "shSelectPolyByArea.item": 1,
+    "xfrm.push.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 28,
+      "vertices": 12442,
+      "polygons": 8802,
+      "edges": 18336,
+      "bounding_box": [
+        [
+          -149.1750030517578,
+          -17.221200942993164,
+          -162.9875030517578
+        ],
+        [
+          58.01250076293945,
+          3.3077714443206787,
+          245.8625030517578
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh004",
+        "name": "groinVault_01.lxp (mesh)",
+        "vertices": 2924,
+        "polygons": 2156,
+        "edges": 4387,
+        "bounding_box": [
+          [
+            -2.5622849464416504,
+            -4.163336342344337e-17,
+            -6.275449752807617
+          ],
+          [
+            2.71535325050354,
+            3.3077714443206787,
+            0.79544997215271
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_Z",
+        "name": "arch_Curve_Z",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -2.418159246444702,
+            -0.1457650065422058,
+            0.0
+          ],
+          [
+            2.5739998817443848,
+            3.163274049758911,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_Z_In",
+        "name": "arch_Curve_Z_In",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -2.418159246444702,
+            -0.1457650065422058,
+            0.0
+          ],
+          [
+            2.5739998817443848,
+            3.163274049758911,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_X",
+        "name": "arch_Curve_X",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            0.06409800052642822,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            0.06409800052642822,
+            2.860931158065796,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "archCurve_X_In",
+        "name": "archCurve_X_In",
+        "vertices": 13,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            0.06409800052642822,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            0.06409800052642822,
+            2.860931158065796,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "alignmentMesh",
+        "name": "alignmentMesh",
+        "vertices": 8,
+        "polygons": 2,
+        "edges": 8,
+        "bounding_box": [
+          [
+            -149.1750030517578,
+            -1.0,
+            -162.9875030517578
+          ],
+          [
+            58.01250076293945,
+            0.0,
+            245.8625030517578
+          ]
+        ]
+      },
+      {
+        "id": "Ribbing_Stones",
+        "name": "Ribbing_Stones",
+        "vertices": 544,
+        "polygons": 408,
+        "edges": 816,
+        "bounding_box": [
+          [
+            -2.635165214538574,
+            -0.16807949542999268,
+            -2.2025089263916016
+          ],
+          [
+            2.635165214538574,
+            2.9053943157196045,
+            2.2028207778930664
+          ]
+        ]
+      },
+      {
+        "id": "brickArch_XMerged",
+        "name": "brickArch_XMerged",
+        "vertices": 1980,
+        "polygons": 1456,
+        "edges": 2980,
+        "bounding_box": [
+          [
+            -6.21135139465332,
+            0.0,
+            -2.2057602405548096
+          ],
+          [
+            0.8595479726791382,
+            3.0371103286743164,
+            2.2079086303710938
+          ]
+        ]
+      },
+      {
+        "id": "brick_X2",
+        "name": "brick_X2",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.24744999408721924,
+            -0.15000000596046448,
+            -0.09494999796152115
+          ],
+          [
+            0.24744999408721924,
+            0.15000000596046448,
+            0.09494999796152115
+          ]
+        ]
+      },
+      {
+        "id": "brick_Z",
+        "name": "brick_Z",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            0.0,
+            -0.24744999408721924,
+            -0.15000000596046448
+          ],
+          [
+            0.1898999959230423,
+            0.24744999408721924,
+            0.15000000596046448
+          ]
+        ]
+      },
+      {
+        "id": "brick_X",
+        "name": "brick_X",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.24744999408721924,
+            -0.15000000596046448,
+            0.05505000799894333
+          ],
+          [
+            0.24744999408721924,
+            0.15000000596046448,
+            0.24495001137256622
+          ]
+        ]
+      },
+      {
+        "id": "brick_Z2",
+        "name": "brick_Z2",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.09494999796152115,
+            -0.24744999408721924,
+            -0.15000000596046448
+          ],
+          [
+            0.09494999796152115,
+            0.24744999408721924,
+            0.15000000596046448
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_ReplicatorZ2",
+        "name": "arch_Curve_ReplicatorZ2",
+        "vertices": 91,
+        "polygons": 7,
+        "edges": 28,
+        "bounding_box": [
+          [
+            -2.418159246444702,
+            -0.1457650065422058,
+            -6.575999736785889
+          ],
+          [
+            2.5739998817443848,
+            3.163274049758911,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_ReplicatorZ",
+        "name": "arch_Curve_ReplicatorZ",
+        "vertices": 78,
+        "polygons": 6,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -2.418159246444702,
+            -0.1457650065422058,
+            -5.479999542236328
+          ],
+          [
+            2.5739998817443848,
+            3.163274049758911,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_ReplicatorX",
+        "name": "arch_Curve_ReplicatorX",
+        "vertices": 78,
+        "polygons": 6,
+        "edges": 24,
+        "bounding_box": [
+          [
+            -5.4159016609191895,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            0.06409800052642822,
+            2.860931158065796,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "arch_Curve_ReplicatorX_2",
+        "name": "arch_Curve_ReplicatorX_2",
+        "vertices": 91,
+        "polygons": 7,
+        "edges": 28,
+        "bounding_box": [
+          [
+            -6.511901378631592,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            0.06409800052642822,
+            2.860931158065796,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "Mesh_BoolSub_X",
+        "name": "Mesh_BoolSub_X",
+        "vertices": 40,
+        "polygons": 22,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -3.5659022331237793,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            3.6940979957580566,
+            2.8056671619415283,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "Mesh_BoolSub_Z",
+        "name": "Mesh_BoolSub_Z",
+        "vertices": 40,
+        "polygons": 22,
+        "edges": 60,
+        "bounding_box": [
+          [
+            -2.418159246444702,
+            -0.1457650065422058,
+            -3.75
+          ],
+          [
+            2.5739998817443848,
+            3.1175377368927,
+            3.75
+          ]
+        ]
+      },
+      {
+        "id": "RIb_Curves",
+        "name": "RIb_Curves",
+        "vertices": 40,
+        "polygons": 2,
+        "edges": 38,
+        "bounding_box": [
+          [
+            -2.496079444885254,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            2.496079444885254,
+            2.8056671619415283,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "intersectionCurve_X2",
+        "name": "intersectionCurve_X2",
+        "vertices": 20,
+        "polygons": 1,
+        "edges": 19,
+        "bounding_box": [
+          [
+            -2.496079444885254,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            2.496079444885254,
+            2.8056671619415283,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "intersectionCurve_X",
+        "name": "intersectionCurve_X",
+        "vertices": 20,
+        "polygons": 1,
+        "edges": 19,
+        "bounding_box": [
+          [
+            -2.496079444885254,
+            -0.15105260908603668,
+            -2.063805341720581
+          ],
+          [
+            2.496079444885254,
+            2.8056671619415283,
+            2.063805341720581
+          ]
+        ]
+      },
+      {
+        "id": "boolean_SubY",
+        "name": "boolean_SubY",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -7.5,
+            -17.221200942993164,
+            -7.5
+          ],
+          [
+            7.5,
+            0.0,
+            7.5
+          ]
+        ]
+      },
+      {
+        "id": "Bricks_Output",
+        "name": "Bricks_Output",
+        "vertices": 5918,
+        "polygons": 4345,
+        "edges": 8972,
+        "bounding_box": [
+          [
+            -3.4713516235351562,
+            -0.16807949542999268,
+            -3.535449981689453
+          ],
+          [
+            3.599547863006592,
+            3.3077714443206787,
+            3.535449981689453
+          ]
+        ]
+      },
+      {
+        "id": "Volume_Cube",
+        "name": "Volume_Cube",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Mortar_X",
+        "name": "Mortar_X",
+        "vertices": 240,
+        "polygons": 166,
+        "edges": 402,
+        "bounding_box": [
+          [
+            -3.4084019660949707,
+            -2.7755575615628914e-16,
+            -2.1304829120635986
+          ],
+          [
+            3.536597967147827,
+            2.926440477371216,
+            2.138777017593384
+          ]
+        ]
+      },
+      {
+        "id": "Mortar_Z",
+        "name": "Mortar_Z",
+        "vertices": 230,
+        "polygons": 159,
+        "edges": 387,
+        "bounding_box": [
+          [
+            -2.512232542037964,
+            -7.544231905853849e-09,
+            -3.4724998474121094
+          ],
+          [
+            2.65923810005188,
+            3.2494261264801025,
+            3.4724998474121094
+          ]
+        ]
+      },
+      {
+        "id": "mortarExtrudeCube_X",
+        "name": "mortarExtrudeCube_X",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -3.4724998474121094,
+            0.0,
+            -0.08489999920129776
+          ],
+          [
+            3.4724998474121094,
+            0.0,
+            0.08489999920129776
+          ]
+        ]
+      },
+      {
+        "id": "mortarExtrudeCube_Z",
+        "name": "mortarExtrudeCube_Z",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -0.10460000485181808,
+            0.0,
+            -3.4724998474121094
+          ],
+          [
+            0.10460000485181808,
+            0.0,
+            3.4724998474121094
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 27,
+  "controls": [
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "brickheight",
+      "user_name": "brickheight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.30000001192092896,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "bricklength",
+      "user_name": "bricklength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.24300000071525574,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "BricksEnable",
+      "user_name": "BricksEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "brickwidth",
+      "user_name": "brickwidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.5479999780654907,
+      "forward_links": 13,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "EdgeBevel",
+      "user_name": "EdgeBevel",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "GroutOffset",
+      "user_name": "GroutOffset",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.3790000081062317,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "GroutSpacing",
+      "user_name": "GroutSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.05310000106692314,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterRotX",
+      "user_name": "JitterRotX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterRotY",
+      "user_name": "JitterRotY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterRotZ",
+      "user_name": "JitterRotZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterSeed",
+      "user_name": "JitterSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterTransX",
+      "user_name": "JitterTransX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterTransY",
+      "user_name": "JitterTransY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "JitterTransZ",
+      "user_name": "JitterTransZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "MortarEnable",
+      "user_name": "MortarEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "MortarEndsAdjust",
+      "user_name": "MortarEndsAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.17900000512599945,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "MortarThicknessAdjust",
+      "user_name": "MortarThicknessAdjust",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.09080000221729279,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "RibStoneLength",
+      "user_name": "RibStoneLength",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 34,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "RibStoneThickness",
+      "user_name": "RibStoneThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.20000000298023224,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "RibStoneWidth",
+      "user_name": "RibStoneWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.19699999690055847,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "ShowCurves",
+      "user_name": "ShowCurves",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "vaultlength",
+      "user_name": "vaultlength",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 7.5,
+      "forward_links": 10,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VaultLengthX",
+      "user_name": "VaultLengthX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 7.260000228881836,
+      "forward_links": 5,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeEnable",
+      "user_name": "VolumeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeOffsetX",
+      "user_name": "VolumeOffsetX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.10000000149011612,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeOffsetY",
+      "user_name": "VolumeOffsetY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 3.25,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GroinVaultControls",
+      "item_name": "Groin Vault Controls",
+      "item_type": "locator",
+      "channel": "VolumeOffsetZ",
+      "user_name": "VolumeOffsetZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\groinVault_HallwaySize\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 2870
+  },
+  "responsive_control_count": 16,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "GroinVaultControls",
+    "item_name": "Groin Vault Controls",
+    "item_type": "locator",
+    "channel": "EdgeBevel",
+    "user_name": "EdgeBevel",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.0,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 5,
+    "variant": 0.1,
+    "responded": true,
+    "response_score": 82334.01014304161,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\groinVault_HallwaySize\\variant_v2__Groin_Vault_Controls__EdgeBevel.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 3798
+  },
+  "close_error": null,
+  "elapsed_seconds": 16.583
+}

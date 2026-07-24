@@ -1,0 +1,2 @@
+@D:\Documents\GitHub\shantypunk\diagnostics\modo_stage2_mutation_probe.py
+app.quit

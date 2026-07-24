@@ -1,0 +1,2644 @@
+{
+  "harness_version": 2,
+  "index": 25,
+  "path": "Griddler.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "BorderVolumeDistance",
+      "user_name": "BorderVolumeDistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2573000192642212,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 1.5716250240802765,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "BorderVolumeEnable",
+      "user_name": "BorderVolumeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 4944,
+        "polygons": 3191,
+        "edges": 6976,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1378.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingBorderUnitVisible",
+      "user_name": "CeilingBorderUnitVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5384,
+        "polygons": 3521,
+        "edges": 7636,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -2.926556348800659
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 53.09265697002411,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingGridEnable",
+      "user_name": "CeilingGridEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5096,
+        "polygons": 3305,
+        "edges": 7204,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.283199787139893,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 884.6064248085022,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingHeight",
+      "user_name": "CeilingHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.283199787139893,
+      "forward_links": 11,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 6.603999733924866,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            7.210424900054932,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.3208003044128418,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingPanelThickness",
+      "user_name": "CeilingPanelThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.6064249873161316,
+      "forward_links": 2,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": -0.7580312341451645,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            6.041231155395508,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.15160655975341797,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ColumnGridEnable",
+      "user_name": "ColumnGridEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5208,
+        "polygons": 3389,
+        "edges": 7372,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 520.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ColumnWidth",
+      "user_name": "ColumnWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2428874969482422,
+      "forward_links": 15,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 0.30360937118530273,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5366,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 2.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorBorderEnable",
+      "user_name": "FloorBorderEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 4792,
+        "polygons": 3077,
+        "edges": 6748,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1872.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorBorderUnit",
+      "user_name": "FloorBorderUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorPanelEnable",
+      "user_name": "FloorPanelEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5104,
+        "polygons": 3311,
+        "edges": 7216,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 858.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorPanelThickness",
+      "user_name": "FloorPanelThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.22859999537467957,
+      "forward_links": 4,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 0.28574999421834946,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.28575000166893005,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 0.05715000629425049,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorSlabUnit",
+      "user_name": "FloorSlabUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5376,
+        "polygons": 3515,
+        "edges": 7624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -2.9265565872192383
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 27.092657208442688,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridFlat",
+      "user_name": "GridFlat",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 14,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5500,
+        "polygons": 3614,
+        "edges": 7848,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 473.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridFlip",
+      "user_name": "GridFlip",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 15,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridSizeX",
+      "user_name": "GridSizeX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.0960001945495605,
+      "forward_links": 7,
+      "reverse_links": 0,
+      "index": 16,
+      "variant": 7.620000243186951,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 3850,
+        "polygons": 2531,
+        "edges": 5491,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 4617.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridSizeZ",
+      "user_name": "GridSizeZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.0960001945495605,
+      "forward_links": 6,
+      "reverse_links": 0,
+      "index": 17,
+      "variant": 7.620000243186951,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 3341,
+        "polygons": 2183,
+        "edges": 4745,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 6220.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyCeilingBorderEnable",
+      "user_name": "HighPolyCeilingBorderEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 18,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyCeilingEnable",
+      "user_name": "HighPolyCeilingEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 19,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyColumnEnable",
+      "user_name": "HighPolyColumnEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 20,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyFloorBorderEnable",
+      "user_name": "HighPolyFloorBorderEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 21,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyFloorSlabEnable",
+      "user_name": "HighPolyFloorSlabEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 22,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyRoomVolumeEnable",
+      "user_name": "HighPolyRoomVolumeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 23,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyWallEnable",
+      "user_name": "HighPolyWallEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 24,
+      "variant": 0,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "PolyControlVisible",
+      "user_name": "PolyControlVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 25,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5368,
+        "polygons": 3509,
+        "edges": 7612,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "RoomUnitVisible",
+      "user_name": "RoomUnitVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 26,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5376,
+        "polygons": 3515,
+        "edges": 7624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -2.926556348800659
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 27.09265697002411,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ShowCeilingUnit",
+      "user_name": "ShowCeilingUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 27,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5376,
+        "polygons": 3515,
+        "edges": 7624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.3032124936580658,
+            -2.9265565872192383
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 27.167269706726074,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ShowColumnUnit",
+      "user_name": "ShowColumnUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 28,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5384,
+        "polygons": 3521,
+        "edges": 7636,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 52.0,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ShowWallUnit",
+      "user_name": "ShowWallUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 29,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5376,
+        "polygons": 3515,
+        "edges": 7624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -2.926556348800659
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 27.09265697002411,
+      "restored": true
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "WallsEnable",
+      "user_name": "WallsEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 30,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 55,
+        "vertices": 5784,
+        "polygons": 3821,
+        "edges": 8236,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            5.88962459564209,
+            16.972299575805664
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1352.0,
+      "restored": true
+    }
+  ],
+  "item_count": 749,
+  "item_types": {
+    "schmNode": 161,
+    "rotation": 79,
+    "scale": 79,
+    "translation": 79,
+    "mesh": 55,
+    "stackOperator": 55,
+    "pmodel.meshmerge": 39,
+    "cmMathBasic": 31,
+    "delete.meshop.item": 21,
+    "backdropSchm": 12,
+    "groupLocator": 12,
+    "poly.smshift.item": 12,
+    "replicator": 11,
+    "cmLogic": 10,
+    "pmodel.materialTag.item": 10,
+    "cmMeshInfo": 8,
+    "pmodel.invertPolys.item": 8,
+    "polyop.selop": 8,
+    "prim.cube.item": 8,
+    "shSelectByPart.item": 8,
+    "shaderFolder": 5,
+    "genInfluence": 3,
+    "mask": 3,
+    "advancedMaterial": 2,
+    "boundaryedges.selop.item": 2,
+    "convert.selop.item": 2,
+    "edge.chamfer.item": 2,
+    "pmodel.splitEdges.item": 2,
+    "poly.bevel.item": 2,
+    "poly.spikey.item": 2,
+    "previous.selop": 2,
+    "shSelectEdgeByAxis.item": 2,
+    "shSelectEdgeByLength.item": 2,
+    "assembly": 1,
+    "connect.selop.item": 1,
+    "effector.clone.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "locator": 1,
+    "occlusion": 1,
+    "pmodel.mergePolygons.item": 1,
+    "poly.julienne.item": 1,
+    "polyRender": 1,
+    "scene": 1,
+    "vert.split.meshop.item": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 55,
+      "vertices": 5368,
+      "polygons": 3509,
+      "edges": 7612,
+      "bounding_box": [
+        [
+          -28.600011825561523,
+          -0.22859999537467957,
+          -1.8338993787765503
+        ],
+        [
+          43.941612243652344,
+          5.88962459564209,
+          16.972299575805664
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh028",
+        "name": "Griddler.lxp (mesh)",
+        "vertices": 132,
+        "polygons": 33,
+        "edges": 132,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "CenterColumns",
+        "name": "Center Columns",
+        "vertices": 80,
+        "polygons": 20,
+        "edges": 80,
+        "bounding_box": [
+          [
+            -22.746898651123047,
+            0.0,
+            4.0192131996154785
+          ],
+          [
+            32.602874755859375,
+            0.0,
+            10.600988388061523
+          ]
+        ]
+      },
+      {
+        "id": "CeilingBorders",
+        "name": "Ceiling Borders",
+        "vertices": 208,
+        "polygons": 52,
+        "edges": 208,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "CeilingPanelVolumes",
+        "name": "Ceiling Panel Volumes",
+        "vertices": 264,
+        "polygons": 198,
+        "edges": 396,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.6064249873161316,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "CenterColumnVolumes",
+        "name": "Center Column Volumes",
+        "vertices": 160,
+        "polygons": 120,
+        "edges": 240,
+        "bounding_box": [
+          [
+            -22.746898651123047,
+            -8.881784197001252e-16,
+            4.0192131996154785
+          ],
+          [
+            32.602874755859375,
+            5.283199787139893,
+            10.600988388061523
+          ]
+        ]
+      },
+      {
+        "id": "CeilingBordersVolumes",
+        "name": "Ceiling Borders Volumes",
+        "vertices": 416,
+        "polygons": 312,
+        "edges": 624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            4.025899887084961,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            5.283199787139893,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "polyOriginal",
+        "name": "polyOriginal",
+        "vertices": 4,
+        "polygons": 1,
+        "edges": 4,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            43.941612243652344,
+            0.0,
+            16.972299575805664
+          ]
+        ]
+      },
+      {
+        "id": "PolyMerged_In",
+        "name": "PolyMerged_In",
+        "vertices": 340,
+        "polygons": 297,
+        "edges": 636,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "Mesh_GridDivided",
+        "name": "Mesh_GridDivided",
+        "vertices": 132,
+        "polygons": 105,
+        "edges": 236,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "RoomVolume_Export",
+        "name": "Room Volume_Export",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Walls_Peeler",
+        "name": "Walls_Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            13.8291015625,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            14.314876556396484,
+            5.283199787139893,
+            4.0192131996154785
+          ]
+        ]
+      },
+      {
+        "id": "WallOutput",
+        "name": "Wall Output",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Walls",
+        "name": "Walls",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "planeGrid_Merged",
+        "name": "planeGrid_Merged",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyWall",
+        "name": "HighPoly Wall",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyCeilingBorder",
+        "name": "High Poly Ceiling Border",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyColumn",
+        "name": "HighPoly Column",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "BorderVolume_Export",
+        "name": "Border Volume_Export",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ColumnVolume_Export",
+        "name": "Column Volume_Export",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "CeilingPanelVolume_Export",
+        "name": "Ceiling Panel Volume_Export",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "FloorSlabVolumeExport",
+        "name": "Floor Slab Volume Export",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorderVolumeExport",
+        "name": "Floor Border Volume Export",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorderPolysX",
+        "name": "Floor Border Polys X",
+        "vertices": 22,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            -25.67345428466797,
+            0.0,
+            4.262100696563721
+          ],
+          [
+            35.52943420410156,
+            0.0,
+            10.358100891113281
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorderPolysZ",
+        "name": "Floor Border Polys Z",
+        "vertices": 30,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            -22.504011154174805,
+            0.0,
+            1.0926568508148193
+          ],
+          [
+            32.359989166259766,
+            0.0,
+            13.527544975280762
+          ]
+        ]
+      },
+      {
+        "id": "HighPoly_Wall_X",
+        "name": "HighPoly_Wall_X",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyFloorBorderIn",
+        "name": "HighPoly Floor Border In",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyFloorBorderX",
+        "name": "HighPoly Floor Border X",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyCeilingBorderX",
+        "name": "High Poly Ceiling Border X",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bordercorners",
+        "name": "border corners",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyCeiling",
+        "name": "HighPoly Ceiling",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyRoomVolume",
+        "name": "HighPoly Room Volume",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyFloorPanel",
+        "name": "HighPoly Floor Panel",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorder_Polys",
+        "name": "FloorBorder_Polys",
+        "vertices": 208,
+        "polygons": 52,
+        "edges": 208,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "CornerColumns",
+        "name": "CornerColumns",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          [
+            0.5,
+            5.283199787139893,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "BorderVolume_Out",
+        "name": "BorderVolume_Out",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "Column_Volume_0u1_1",
+        "name": "Column_Volume_0u1_1",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "FloorPanelVolumes",
+        "name": "Floor Panel Volumes",
+        "vertices": 264,
+        "polygons": 198,
+        "edges": 396,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorders",
+        "name": "FloorBorders",
+        "vertices": 576,
+        "polygons": 432,
+        "edges": 864,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "CeilingBorderPerm",
+        "name": "Ceiling Border Perm",
+        "vertices": 416,
+        "polygons": 312,
+        "edges": 624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            4.025899887084961,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            5.283199787139893,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "RoomVolumePerm",
+        "name": "Room Volume Perm",
+        "vertices": 264,
+        "polygons": 198,
+        "edges": 396,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            5.283199787139893,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorders_Flat_Perm",
+        "name": "FloorBorders_Flat_Perm",
+        "vertices": 208,
+        "polygons": 52,
+        "edges": 208,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorders_Perm",
+        "name": "FloorBorders_Perm",
+        "vertices": 416,
+        "polygons": 312,
+        "edges": 624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.22859999537467957,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "FloorPermanent",
+        "name": "Floor Permanent",
+        "vertices": 264,
+        "polygons": 198,
+        "edges": 396,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            -0.22859999537467957,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "CeilingPanelVolumesPerm",
+        "name": "Ceiling Panel Volumes Perm",
+        "vertices": 264,
+        "polygons": 198,
+        "edges": 396,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.6064249873161316,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "Walls_Perm",
+        "name": "Walls_Perm",
+        "vertices": 416,
+        "polygons": 312,
+        "edges": 624,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            5.283199787139893,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "RoomVolumePeeler",
+        "name": "Room Volume Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            -22.746898651123047,
+            5.283199787139893,
+            4.0192131996154785
+          ]
+        ]
+      },
+      {
+        "id": "CeilingBorderPeeler",
+        "name": "Ceiling Border Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            32.117103576660156,
+            4.025899887084961,
+            -1.8338993787765503
+          ],
+          [
+            32.602874755859375,
+            5.283199787139893,
+            4.0192131996154785
+          ]
+        ]
+      },
+      {
+        "id": "FloorPeeler",
+        "name": "Floor Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            8.218876838684082,
+            -0.22859999537467957,
+            10.600988388061523
+          ],
+          [
+            13.8291015625,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "FloorBorderPeeler",
+        "name": "Floor Border Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            13.8291015625,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            14.314876556396484,
+            0.22859999537467957,
+            4.0192131996154785
+          ]
+        ]
+      },
+      {
+        "id": "CeilingPeeler",
+        "name": "Ceiling Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            8.218876838684082,
+            0.0,
+            10.600988388061523
+          ],
+          [
+            13.8291015625,
+            0.6064249873161316,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "Panel_Peeler",
+        "name": "Panel_Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            8.218876838684082,
+            5.283199787139893,
+            10.600988388061523
+          ],
+          [
+            13.8291015625,
+            5.88962459564209,
+            16.4541015625
+          ]
+        ]
+      },
+      {
+        "id": "BorderPeeler",
+        "name": "Border Peeler",
+        "vertices": 8,
+        "polygons": 6,
+        "edges": 12,
+        "bounding_box": [
+          [
+            -10.554899215698242,
+            4.005770206451416,
+            -1.8338993787765503
+          ],
+          [
+            -10.069124221801758,
+            5.256783962249756,
+            4.0192131996154785
+          ]
+        ]
+      },
+      {
+        "id": "HighPolyFloorBorder",
+        "name": "High Poly Floor Border",
+        "vertices": 0,
+        "polygons": 0,
+        "edges": 0,
+        "bounding_box": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ColumnrepPolys",
+        "name": "Column rep Polys",
+        "vertices": 80,
+        "polygons": 20,
+        "edges": 80,
+        "bounding_box": [
+          [
+            -22.746898651123047,
+            0.0,
+            4.0192131996154785
+          ],
+          [
+            32.602874755859375,
+            0.0,
+            10.600988388061523
+          ]
+        ]
+      },
+      {
+        "id": "CeilingRepPolys",
+        "name": "Ceiling Rep Polys",
+        "vertices": 132,
+        "polygons": 33,
+        "edges": 132,
+        "bounding_box": [
+          [
+            -28.600011825561523,
+            0.0,
+            -1.8338993787765503
+          ],
+          [
+            38.455989837646484,
+            0.0,
+            16.4541015625
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 30,
+  "controls": [
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "BorderVolumeDistance",
+      "user_name": "BorderVolumeDistance",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.2573000192642212,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "BorderVolumeEnable",
+      "user_name": "BorderVolumeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingBorderUnitVisible",
+      "user_name": "CeilingBorderUnitVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingGridEnable",
+      "user_name": "CeilingGridEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingHeight",
+      "user_name": "CeilingHeight",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 5.283199787139893,
+      "forward_links": 11,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "CeilingPanelThickness",
+      "user_name": "CeilingPanelThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": -0.6064249873161316,
+      "forward_links": 2,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ColumnGridEnable",
+      "user_name": "ColumnGridEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ColumnWidth",
+      "user_name": "ColumnWidth",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.2428874969482422,
+      "forward_links": 15,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorBorderEnable",
+      "user_name": "FloorBorderEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorBorderUnit",
+      "user_name": "FloorBorderUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorPanelEnable",
+      "user_name": "FloorPanelEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorPanelThickness",
+      "user_name": "FloorPanelThickness",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.22859999537467957,
+      "forward_links": 4,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "FloorSlabUnit",
+      "user_name": "FloorSlabUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridFlat",
+      "user_name": "GridFlat",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridFlip",
+      "user_name": "GridFlip",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridSizeX",
+      "user_name": "GridSizeX",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.0960001945495605,
+      "forward_links": 7,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "GridSizeZ",
+      "user_name": "GridSizeZ",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 6.0960001945495605,
+      "forward_links": 6,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyCeilingBorderEnable",
+      "user_name": "HighPolyCeilingBorderEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyCeilingEnable",
+      "user_name": "HighPolyCeilingEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyColumnEnable",
+      "user_name": "HighPolyColumnEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyFloorBorderEnable",
+      "user_name": "HighPolyFloorBorderEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyFloorSlabEnable",
+      "user_name": "HighPolyFloorSlabEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyRoomVolumeEnable",
+      "user_name": "HighPolyRoomVolumeEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "HighPolyWallEnable",
+      "user_name": "HighPolyWallEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 1,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "PolyControlVisible",
+      "user_name": "PolyControlVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "RoomUnitVisible",
+      "user_name": "RoomUnitVisible",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ShowCeilingUnit",
+      "user_name": "ShowCeilingUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ShowColumnUnit",
+      "user_name": "ShowColumnUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "ShowWallUnit",
+      "user_name": "ShowWallUnit",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "GriddlerController",
+      "item_name": "Griddler Controller",
+      "item_type": "locator",
+      "channel": "WallsEnable",
+      "user_name": "WallsEnable",
+      "channel_type": 1,
+      "storage_type": "boolean",
+      "eval_type": "boolean",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Griddler\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 2944
+  },
+  "responsive_control_count": 19,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "GriddlerController",
+    "item_name": "Griddler Controller",
+    "item_type": "locator",
+    "channel": "GridSizeZ",
+    "user_name": "GridSizeZ",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 6.0960001945495605,
+    "forward_links": 6,
+    "reverse_links": 0,
+    "index": 17,
+    "variant": 7.620000243186951,
+    "responded": true,
+    "response_score": 6220.0,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Griddler\\variant_v2__Griddler_Controller__GridSizeZ.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 4680
+  },
+  "close_error": null,
+  "elapsed_seconds": 1.162
+}

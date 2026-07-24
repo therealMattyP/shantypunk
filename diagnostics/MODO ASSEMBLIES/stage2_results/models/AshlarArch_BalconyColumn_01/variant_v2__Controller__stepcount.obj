@@ -1,0 +1,41 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\AshlarArch_BalconyColumn_01\variant_v2__Controller__stepcount.obj
+# Units	meters
+
+o AshlarArch_Main_01.lxp (mesh)
+mtllib variant_v2__Controller__stepcount.mtl
+
+o Arch_Solid
+mtllib variant_v2__Controller__stepcount.mtl
+
+o Arch_Flat
+mtllib variant_v2__Controller__stepcount.mtl
+
+o steps_Polys
+mtllib variant_v2__Controller__stepcount.mtl
+
+o triangleFan
+mtllib variant_v2__Controller__stepcount.mtl
+
+o triangle_Lines
+mtllib variant_v2__Controller__stepcount.mtl
+
+o constraintSurface
+mtllib variant_v2__Controller__stepcount.mtl
+
+o Mesh (23)
+mtllib variant_v2__Controller__stepcount.mtl
+
+o Cylinder (2)
+mtllib variant_v2__Controller__stepcount.mtl
+
+o L_Line
+mtllib variant_v2__Controller__stepcount.mtl
+
+o vertical
+mtllib variant_v2__Controller__stepcount.mtl
+
+o hypoteneuse
+mtllib variant_v2__Controller__stepcount.mtl
+
+o steppedOpen_Line
+mtllib variant_v2__Controller__stepcount.mtl

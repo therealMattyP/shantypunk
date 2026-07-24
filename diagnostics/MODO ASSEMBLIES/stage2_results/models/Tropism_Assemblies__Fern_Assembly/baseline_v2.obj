@@ -1,0 +1,41 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Tropism_Assemblies__Fern_Assembly\baseline_v2.obj
+# Units	meters
+
+o Stem Sweep
+mtllib baseline_v2.mtl
+
+o Stem Profile
+mtllib baseline_v2.mtl
+
+o Curve Center
+mtllib baseline_v2.mtl
+
+o Curve Frond
+mtllib baseline_v2.mtl
+
+o Frond Sweep
+mtllib baseline_v2.mtl
+
+o Alignment
+v -0.6096 0 -0.403225
+v 0.61595 0 -0.403225
+v 0.61595 0 0.80645
+v -0.6096 0 0.80645
+vn 0 1 0
+vt 0 1
+vt 0 0
+vt 1 0
+vt 1 1
+mtllib baseline_v2.mtl
+usemtl Default
+g Default
+f 1/1/1 4/2/1 3/3/1 2/4/1
+
+o Fern Output
+mtllib baseline_v2.mtl
+
+o Curve Stem Second
+mtllib baseline_v2.mtl
+
+o Curve Constraint Vertex
+mtllib baseline_v2.mtl

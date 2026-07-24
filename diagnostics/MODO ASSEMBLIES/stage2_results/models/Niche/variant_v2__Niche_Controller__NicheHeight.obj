@@ -1,0 +1,14 @@
+# OBJ written from D:\Documents\GitHub\shantypunk\diagnostics\MODO ASSEMBLIES\stage2_results\models\Niche\variant_v2__Niche_Controller__NicheHeight.obj
+# Units	meters
+
+o niche_01.lxp (mesh)
+mtllib variant_v2__Niche_Controller__NicheHeight.mtl
+
+o booleanCapsule_Sub
+mtllib variant_v2__Niche_Controller__NicheHeight.mtl
+
+o floorMesh
+mtllib variant_v2__Niche_Controller__NicheHeight.mtl
+
+o Niche_Output
+mtllib variant_v2__Niche_Controller__NicheHeight.mtl

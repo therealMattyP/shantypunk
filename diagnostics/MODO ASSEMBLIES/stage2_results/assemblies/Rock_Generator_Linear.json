@@ -1,0 +1,806 @@
+{
+  "harness_version": 2,
+  "index": 34,
+  "path": "Rock Generator Linear.lxp",
+  "expected_missing_kit": false,
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "mutations": [
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "AverageSpacing",
+      "user_name": "AverageSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.9049999713897705,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 1,
+      "variant": 2.381249964237213,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 741,
+        "polygons": 504,
+        "edges": 1134,
+        "bounding_box": [
+          [
+            -14.090139389038086,
+            0.0,
+            -17.4870662689209
+          ],
+          [
+            12.46828556060791,
+            7.344814777374268,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 152.44852828979492,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferSides",
+      "user_name": "ChamferSides",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 2,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 1969,
+        "polygons": 1952,
+        "edges": 3802,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.33979606628418
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 5192.181827545166,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferSidesSegments",
+      "user_name": "ChamferSidesSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 3,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 789,
+        "polygons": 536,
+        "edges": 1206,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferTop",
+      "user_name": "ChamferTop",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 4,
+      "variant": 0.1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 1143,
+        "polygons": 890,
+        "edges": 1914,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1416.0,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferTopSegments",
+      "user_name": "ChamferTopSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 5,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 789,
+        "polygons": 536,
+        "edges": 1206,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "Density",
+      "user_name": "Density",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 8.0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 6,
+      "variant": 10.0,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 933,
+        "polygons": 632,
+        "edges": 1422,
+        "bounding_box": [
+          [
+            -13.868334770202637,
+            0.0,
+            -17.626022338867188
+          ],
+          [
+            12.729100227355957,
+            7.344814777374268,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 456.37990283966064,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "MinimumSpacing",
+      "user_name": "MinimumSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9143999814987183,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 7,
+      "variant": 1.1429999768733978,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 633,
+        "polygons": 432,
+        "edges": 972,
+        "bounding_box": [
+          [
+            -14.168802261352539,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 494.1346826553345,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ParticleCeiling",
+      "user_name": "ParticleCeiling",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 402,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 8,
+      "variant": 403,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 789,
+        "polygons": 536,
+        "edges": 1206,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ParticleScaleFactor",
+      "user_name": "ParticleScaleFactor",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.1649999618530273,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 9,
+      "variant": 1.4562499523162842,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 789,
+        "polygons": 536,
+        "edges": 1206,
+        "bounding_box": [
+          [
+            -14.427787780761719,
+            0.0,
+            -17.976192474365234
+          ],
+          [
+            13.106534004211426,
+            9.05173397064209,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 3.042309284210205,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "RandomSeed",
+      "user_name": "RandomSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 10,
+      "variant": 402,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 753,
+        "polygons": 512,
+        "edges": 1152,
+        "bounding_box": [
+          [
+            -13.588354110717773,
+            0.0,
+            -17.343616485595703
+          ],
+          [
+            12.410743713378906,
+            7.0931077003479,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 115.08411693572998,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "RockScaleY",
+      "user_name": "RockScaleY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.8445500135421753,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 11,
+      "variant": 1.0556875169277191,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 789,
+        "polygons": 536,
+        "edges": 1206,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            9.05173397064209,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 1.810347080230713,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "SegmentsY",
+      "user_name": "SegmentsY",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 12,
+      "variant": 1,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 789,
+        "polygons": 536,
+        "edges": 1206,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": false,
+      "response_score": 0.0,
+      "restored": true
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "Sides",
+      "user_name": "Sides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 6,
+      "forward_links": 1,
+      "reverse_links": 0,
+      "index": 13,
+      "variant": 7,
+      "metrics": {
+        "mesh_count": 3,
+        "vertices": 907,
+        "polygons": 595,
+        "edges": 1383,
+        "bounding_box": [
+          [
+            -14.232134819030762,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.910881042480469,
+            7.241386890411377,
+            6.740143775939941
+          ]
+        ]
+      },
+      "responded": true,
+      "response_score": 354.38608741760254,
+      "restored": true
+    }
+  ],
+  "item_count": 106,
+  "item_types": {
+    "schmNode": 37,
+    "rotation": 10,
+    "scale": 10,
+    "translation": 10,
+    "shaderFolder": 5,
+    "backdropSchm": 4,
+    "mesh": 3,
+    "stackOperator": 3,
+    "edge.chamfer.item": 2,
+    "falloff.linear": 2,
+    "groupLocator": 2,
+    "setvmap.weight.item": 2,
+    "assembly": 1,
+    "convert.selop.item": 1,
+    "environment": 1,
+    "envMaterial": 1,
+    "locator": 1,
+    "loop.selop.item": 1,
+    "mask": 1,
+    "noteSchm": 1,
+    "pmodel.meshmerge": 1,
+    "polyRender": 1,
+    "previous.selop": 1,
+    "prim.cylinder.item": 1,
+    "replicator": 1,
+    "scene": 1,
+    "shSelectEdgeByAxis.item": 1,
+    "surfGenLoc": 1
+  },
+  "baseline": {
+    "totals": {
+      "mesh_count": 3,
+      "vertices": 789,
+      "polygons": 536,
+      "edges": 1206,
+      "bounding_box": [
+        [
+          -14.034119606018066,
+          0.0,
+          -17.521623611450195
+        ],
+        [
+          12.722808837890625,
+          7.241386890411377,
+          6.740143775939941
+        ]
+      ]
+    },
+    "meshes": [
+      {
+        "id": "mesh028",
+        "name": "Rock Generator.lxp (mesh)",
+        "vertices": 81,
+        "polygons": 64,
+        "edges": 144,
+        "bounding_box": [
+          [
+            -8.536178588867188,
+            0.0,
+            -10.65174388885498
+          ],
+          [
+            7.723377704620361,
+            0.0,
+            6.740143775939941
+          ]
+        ]
+      },
+      {
+        "id": "rock_Cylinder",
+        "name": "rock_Cylinder",
+        "vertices": 12,
+        "polygons": 8,
+        "edges": 18,
+        "bounding_box": [
+          [
+            -0.4330126941204071,
+            0.0,
+            -0.5
+          ],
+          [
+            0.4330126941204071,
+            1.6891000270843506,
+            0.5
+          ]
+        ]
+      },
+      {
+        "id": "RockGenOutput",
+        "name": "Rock Gen Output",
+        "vertices": 696,
+        "polygons": 464,
+        "edges": 1044,
+        "bounding_box": [
+          [
+            -14.034119606018066,
+            0.0,
+            -17.521623611450195
+          ],
+          [
+            12.722808837890625,
+            7.241386890411377,
+            -3.1406238079071045
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate_control_count": 13,
+  "controls": [
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "AverageSpacing",
+      "user_name": "AverageSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 1.9049999713897705,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferSides",
+      "user_name": "ChamferSides",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferSidesSegments",
+      "user_name": "ChamferSidesSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferTop",
+      "user_name": "ChamferTop",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ChamferTopSegments",
+      "user_name": "ChamferTopSegments",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "Density",
+      "user_name": "Density",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 8.0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "MinimumSpacing",
+      "user_name": "MinimumSpacing",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.9143999814987183,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ParticleCeiling",
+      "user_name": "ParticleCeiling",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 402,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "ParticleScaleFactor",
+      "user_name": "ParticleScaleFactor",
+      "channel_type": 2,
+      "storage_type": "percent",
+      "eval_type": "percent",
+      "original": 1.1649999618530273,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "RandomSeed",
+      "user_name": "RandomSeed",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 401,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "RockScaleY",
+      "user_name": "RockScaleY",
+      "channel_type": 2,
+      "storage_type": "distance",
+      "eval_type": "distance",
+      "original": 0.8445500135421753,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "SegmentsY",
+      "user_name": "SegmentsY",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 0,
+      "forward_links": 1,
+      "reverse_links": 0
+    },
+    {
+      "item_id": "Rock_Controller",
+      "item_name": "Rock_Controller",
+      "item_type": "locator",
+      "channel": "Sides",
+      "user_name": "Sides",
+      "channel_type": 1,
+      "storage_type": "integer",
+      "eval_type": "integer",
+      "original": 6,
+      "forward_links": 1,
+      "reverse_links": 0
+    }
+  ],
+  "baseline_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Rock_Generator_Linear\\baseline_v2.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 5396
+  },
+  "responsive_control_count": 9,
+  "mutation_error_count": 0,
+  "restore_failure_count": 0,
+  "strongest_response": {
+    "item_id": "Rock_Controller",
+    "item_name": "Rock_Controller",
+    "item_type": "locator",
+    "channel": "ChamferSides",
+    "user_name": "ChamferSides",
+    "channel_type": 2,
+    "storage_type": "distance",
+    "eval_type": "distance",
+    "original": 0.0,
+    "forward_links": 1,
+    "reverse_links": 0,
+    "index": 2,
+    "variant": 0.1,
+    "responded": true,
+    "response_score": 5192.181827545166,
+    "restored": true
+  },
+  "variant_export": {
+    "status": "ok",
+    "path": "D:\\Documents\\GitHub\\shantypunk\\diagnostics\\MODO ASSEMBLIES\\stage2_results\\models\\Rock_Generator_Linear\\variant_v2__Rock_Controller__ChamferSides.obj",
+    "saver": {
+      "name": "wf_OBJ",
+      "user_name": "Wavefront OBJ",
+      "extension": "obj"
+    },
+    "exists": true,
+    "bytes": 5516
+  },
+  "close_error": null,
+  "elapsed_seconds": 0.341
+}
